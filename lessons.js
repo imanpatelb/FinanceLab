@@ -33,4 +33,90 @@ window.LESSONS = [
  flashcards:[["Real risk-free rate","Pure time value of money with zero expected inflation and no risk."],["Inflation premium","Compensation for expected inflation."],["Default risk premium","Compensation for possible nonpayment."],["Liquidity premium","Compensation for difficulty selling at a fair price."],["Maturity premium","Compensation associated with longer maturity."]],
  quiz:{question:"Real risk-free 2%, inflation 4%, default 1%, liquidity 0.5%, maturity 1.5%. What is the approximate total?",options:["6%","7.5%","9%","10.5%"],correct:2,explanation:"2 + 4 + 1 + 0.5 + 1.5 = 9%."}
  }
+,
+ {
+  "id": "qm-003",
+  "subject": "Quantitative Methods",
+  "title": "Nominal risk-free interest rate",
+  "description": "Understand the Fisher relationship, inflation and purchasing power.",
+  "minutes": 8,
+  "objective": "Distinguish nominal and real risk-free rates; calculate the nominal rate using both the exact and approximate relationships.",
+  "concepts": [
+    {
+      "title": "Nominal versus real",
+      "hook": "Money growth versus purchasing-power growth",
+      "body": "The nominal risk-free rate combines the real risk-free return and compensation for expected inflation. The real rate measures the growth of purchasing power.",
+      "example": "If prices rise 5% and you want purchasing power to rise 2%, the exact nominal rate is 7.10%."
+    },
+    {
+      "title": "Approximate relationship",
+      "hook": "Add the two rates",
+      "body": "For modest rates, the nominal risk-free rate is approximately the real risk-free rate plus expected inflation.",
+      "example": "2% + 5% = 7%."
+    },
+    {
+      "title": "Exact Fisher relationship",
+      "hook": "Multiply growth factors, then subtract one",
+      "body": "Both purchasing power and prices change multiplicatively. Use decimal rates: (1 + nominal) = (1 + real)(1 + inflation).",
+      "example": "Step 1: 2% = 0.02 and 5% = 0.05. Step 2: 1.02 × 1.05 = 1.071. Step 3: 1.071 − 1 = 0.071, or 7.10%."
+    },
+    {
+      "title": "Why the answers differ",
+      "hook": "The interaction term",
+      "body": "Expanding the exact equation gives nominal = real + inflation + real × inflation (all as decimals). The last term is omitted by the approximation.",
+      "example": "0.02 × 0.05 = 0.001, equivalent to 0.10 percentage points. At 10% real and 20% inflation, the approximate rate is 30%, versus 32% exactly."
+    }
+  ],
+  "interactive": "fisher",
+  "formula": "Rₙ = (1 + Rᵣ)(1 + i) − 1 ≈ Rᵣ + i",
+  "symbols": [
+    [
+      "Rₙ",
+      "Nominal risk-free rate"
+    ],
+    [
+      "Rᵣ",
+      "Real risk-free rate"
+    ],
+    [
+      "i",
+      "Expected inflation / inflation premium in the simplified model"
+    ]
+  ],
+  "application": "Short-term government debt, such as Treasury bills issued in their own currency by highly creditworthy governments, is commonly used as a proxy for the nominal risk-free rate. It is not a guarantee of zero risk in every country or circumstance.",
+  "mistake": "Do not add the percentages when the question asks for the exact rate. Expected inflation is not necessarily realized inflation. Convert percentages to decimals before multiplying; 0.10 percentage points is not a 10% rate.",
+  "flashcards": [
+    [
+      "Nominal risk-free rate",
+      "Real risk-free return plus compensation for expected inflation, combined multiplicatively in the exact model."
+    ],
+    [
+      "Approximate Fisher relationship",
+      "Nominal ≈ real + expected inflation."
+    ],
+    [
+      "Exact Fisher relationship",
+      "Nominal = (1 + real)(1 + inflation) − 1."
+    ],
+    [
+      "Why is the approximate answer lower for positive rates?",
+      "It omits the real rate × inflation interaction term."
+    ],
+    [
+      "Common nominal risk-free proxy",
+      "Short-term government debt from a highly creditworthy issuer in the relevant currency."
+    ]
+  ],
+  "quiz": {
+    "question": "The real risk-free rate is 4% and expected inflation is 6%. What is the exact nominal risk-free rate?",
+    "options": [
+      "9.76%",
+      "10.00%",
+      "10.24%",
+      "10.60%"
+    ],
+    "correct": 2,
+    "explanation": "(1.04 × 1.06) − 1 = 0.1024 = 10.24%. The approximation is 10%."
+  }
+}
 ];
