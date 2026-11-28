@@ -119,4 +119,100 @@ window.LESSONS = [
     "explanation": "(1.04 × 1.06) − 1 = 0.1024 = 10.24%. The approximation is 10%."
   }
 }
+,
+ {
+  "id": "qm-004",
+  "subject": "Quantitative Methods",
+  "title": "Holding period return (HPR)",
+  "description": "Measure the total return of an investment, including price changes and income.",
+  "minutes": 8,
+  "objective": "Calculate and interpret a holding period return for any specified investment period, including income received.",
+  "concepts": [
+    {
+      "title": "Holding period return",
+      "hook": "How much did I gain or lose?",
+      "body": "HPR measures the total gain or loss over the time an investment is held, as a proportion of its beginning value. The period may be a day, a month or several years.",
+      "example": "Buy for ₹1,000 and sell for ₹1,150 after receiving ₹50 in dividends. Total profit is ₹200, or 20% of the original investment."
+    },
+    {
+      "title": "Price return",
+      "hook": "Change in the asset’s price",
+      "body": "Subtract the beginning asset value from its ending value. Divide that difference by the beginning value to express it as a return.",
+      "example": "(₹1,150 − ₹1,000) ÷ ₹1,000 = 15%."
+    },
+    {
+      "title": "Income return",
+      "hook": "Cash earned while holding",
+      "body": "Divide dividends, interest or other investment income received during the period by the beginning value.",
+      "example": "₹50 ÷ ₹1,000 = 5%. Adding this to the 15% price return produces a 20% HPR."
+    },
+    {
+      "title": "Negative return",
+      "hook": "Income can soften a loss",
+      "body": "A decline in asset value reduces the total return. Income may offset some or all of the price loss.",
+      "example": "Buy at ₹1,000, sell at ₹900 and receive ₹50. HPR = (−₹100 + ₹50) ÷ ₹1,000 = −5%."
+    },
+    {
+      "title": "Holding period versus annual return",
+      "hook": "The period matters",
+      "body": "HPR is the cumulative return over the specified holding period, not an annualized return. Returns measured over different lengths of time should not be compared as if they were annual rates.",
+      "example": "A 20% HPR over two years is a 20% cumulative gain, not 20% per year."
+    }
+  ],
+  "interactive": "hpr",
+  "formula": "R = [(P₁ − P₀) + I₁] ÷ P₀",
+  "symbols": [
+    [
+      "R",
+      "Holding period return as a decimal; multiply by 100 for percent"
+    ],
+    [
+      "P₀",
+      "Beginning asset value"
+    ],
+    [
+      "P₁",
+      "Ending asset value, excluding separately counted income"
+    ],
+    [
+      "I₁",
+      "Investment income received during the holding period"
+    ]
+  ],
+  "application": "A portfolio manager uses total return rather than price change alone when assessing dividend-paying stocks or interest-paying bonds. For portfolios with external deposits or withdrawals, a simple beginning-to-ending calculation may misstate performance; other return measures are needed.",
+  "mistake": "Do not omit dividends or interest, double-count reinvested income, divide by the ending value, or assume HPR is an annual return. The worked examples assume no external contributions or withdrawals, fees or taxes.",
+  "flashcards": [
+    [
+      "Holding period return",
+      "Total gain or loss over a specified period divided by the beginning value."
+    ],
+    [
+      "HPR formula",
+      "[(Ending value − beginning value) + income] ÷ beginning value."
+    ],
+    [
+      "Price return",
+      "(Ending price − beginning price) ÷ beginning price."
+    ],
+    [
+      "Income return",
+      "Income received ÷ beginning value."
+    ],
+    [
+      "Is HPR annualized?",
+      "No. It measures the entire specified holding period."
+    ]
+  ],
+  "quiz": {
+    "question": "You buy an investment for ₹2,000, sell for ₹1,900 and receive ₹160 in income. What is your holding period return?",
+    "options": [
+      "−5%",
+      "3%",
+      "8%",
+      "13%"
+    ],
+    "correct": 1,
+    "explanation": "(1,900 − 2,000 + 160) ÷ 2,000 = 60 ÷ 2,000 = 3%."
+  }
+}
 ];
