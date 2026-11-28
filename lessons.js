@@ -311,4 +311,100 @@ window.LESSONS = [
     "explanation": "1.25 × 0.80 − 1 = 0%. The gain and loss operate on different starting values."
   }
 }
+,
+ {
+  "id": "qm-006",
+  "subject": "Quantitative Methods",
+  "title": "Holding period return with dividends — worked example",
+  "description": "Translate share-level information into total investment cash flows.",
+  "minutes": 6,
+  "objective": "Calculate a stock investment's cumulative holding period return from share count, purchase price, price appreciation and repeated dividend payments.",
+  "concepts": [
+    {
+      "title": "Beginning investment",
+      "hook": "Shares × purchase price",
+      "body": "First calculate the original capital invested.",
+      "example": "An investor buys 200 shares for $40 each. Beginning value = 200 × $40 = $8,000."
+    },
+    {
+      "title": "Ending investment value",
+      "hook": "Apply the percentage price change",
+      "body": "Multiply the purchase price by one plus the price return, expressed as a decimal. Then multiply by the share count.",
+      "example": "The share price rises 25% to $50. Ending share value = 200 × $50 = $10,000."
+    },
+    {
+      "title": "Total cash dividends",
+      "hook": "Shares × payments × dividend per share",
+      "body": "Repeated dividend payments are counted across every share held. Assume dividends are received as cash, not reinvested.",
+      "example": "Eight payments of $1 per share generate 200 × 8 × $1 = $1,600."
+    },
+    {
+      "title": "Calculate total return",
+      "hook": "Price gains plus income",
+      "body": "Subtract beginning value from ending value, add cash income, and divide by beginning value.",
+      "example": "($10,000 − $8,000 + $1,600) ÷ $8,000 = 45%. Price return is 25% and dividend return is 20%."
+    },
+    {
+      "title": "Shortcut using per-share amounts",
+      "hook": "The share count cancels",
+      "body": "If the number of shares stays constant, the same return can be computed using per-share figures.",
+      "example": "($50 − $40 + $8) ÷ $40 = 45%."
+    }
+  ],
+  "interactive": "dividend",
+  "formula": "R = [(P₁ − P₀) + I₁] ÷ P₀",
+  "symbols": [
+    [
+      "P₀",
+      "Beginning investment value (or purchase price per share)"
+    ],
+    [
+      "P₁",
+      "Ending investment value (or ending price per share)"
+    ],
+    [
+      "I₁",
+      "Cash income, measured on the same basis as the prices"
+    ],
+    [
+      "R",
+      "Cumulative holding period return"
+    ]
+  ],
+  "application": "Evaluate the total return of income-paying equities. A price chart alone can understate the investor's return. Use consistent share-level or portfolio-level inputs. For compounded or annualized performance with reinvestment, dividend timing and reinvestment assumptions matter.",
+  "mistake": "Do not use the current share price as the denominator, count only one dividend payment, or mix per-share income with total portfolio prices. This example excludes taxes, fees and dividend reinvestment.",
+  "flashcards": [
+    [
+      "Beginning stock investment value",
+      "Shares × purchase price."
+    ],
+    [
+      "Ending share price after a 25% gain",
+      "Purchase price × 1.25."
+    ],
+    [
+      "Total repeated dividends",
+      "Shares × number of payments × dividend per share."
+    ],
+    [
+      "When can you calculate HPR per share?",
+      "When share count stays constant and all inputs use the per-share basis."
+    ],
+    [
+      "Is the HPR a yearly rate?",
+      "No, it is cumulative over the entire holding period."
+    ]
+  ],
+  "quiz": {
+    "question": "Buy 100 shares at $50 each. The shares rise 20% and pay six dividends of $0.50 per share. What is total HPR?",
+    "options": [
+      "20%",
+      "23%",
+      "26%",
+      "30%"
+    ],
+    "correct": 2,
+    "explanation": "The price rises to $60, and cash dividends total $3 per share. ($60 − $50 + $3) ÷ $50 = 26%."
+  }
+}
 ];
