@@ -21,4 +21,4 @@ Progress, bookmarks, theme and last lesson are saved locally in each browser, no
 - Three ways to interpret interest rates
 - Components of an interest rate
 
-Deployment test
+Deployment test 1.0
