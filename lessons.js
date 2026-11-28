@@ -407,4 +407,102 @@ window.LESSONS = [
     "explanation": "The price rises to $60, and cash dividends total $3 per share. ($60 − $50 + $3) ÷ $50 = 26%."
   }
 }
+,
+ {
+  "id": "qm-007",
+  "subject": "Quantitative Methods",
+  "title": "Arithmetic mean return",
+  "description": "Find the simple average of periodic returns and understand summation notation.",
+  "minutes": 8,
+  "objective": "Calculate and interpret the arithmetic mean of holding period returns for equal-length periods, and distinguish it from cumulative compounded performance.",
+  "concepts": [
+    {
+      "title": "Arithmetic mean",
+      "hook": "Add, then divide",
+      "body": "The arithmetic mean gives each observed period equal weight. Add the returns and divide by their count.",
+      "example": "Returns of 20%, −10%, 30%, 5% and 15% add to 60%. Divide by five to obtain a 12% arithmetic mean."
+    },
+    {
+      "title": "Understand sigma notation",
+      "hook": "Σ means add the terms",
+      "body": "In (1/T) Σ Rᵢₜ, the summation index t runs from 1 through T. Rᵢₜ is the return of asset i in period t. Multiplying the sum by 1/T is equivalent to dividing by T.",
+      "example": "For T = 3, the summation is Rᵢ₁ + Rᵢ₂ + Rᵢ₃. Divide that sum by three."
+    },
+    {
+      "title": "Arithmetic mean versus cumulative return",
+      "hook": "Average observation versus linked growth",
+      "body": "The arithmetic mean is not the rate at which wealth grew each period. Cumulative return multiplies the growth factors instead.",
+      "example": "A 20% gain followed by a 20% loss has an arithmetic mean of 0%, but a cumulative return of 1.20 × 0.80 − 1 = −4%."
+    },
+    {
+      "title": "When it is useful",
+      "hook": "A single-period return estimate",
+      "body": "The sample arithmetic mean describes the average observed return for a single period and can estimate an expected one-period return if historical observations are representative. It is not a prediction guarantee.",
+      "example": "The arithmetic average of monthly returns describes the typical return per month in the sample. Use compounded measures to describe realized wealth growth."
+    }
+  ],
+  "interactive": "arithmetic",
+  "formula": "R̄ᵢ = (Rᵢ₁ + Rᵢ₂ + … + RᵢT) ÷ T = (1/T) Σ Rᵢₜ (t = 1 to T)",
+  "symbols": [
+    [
+      "R̄ᵢ",
+      "Arithmetic mean return of asset i"
+    ],
+    [
+      "Rᵢₜ",
+      "Return of asset i in period t"
+    ],
+    [
+      "i",
+      "Index identifying the asset"
+    ],
+    [
+      "t",
+      "Time-period index, from 1 through T"
+    ],
+    [
+      "T",
+      "Number of observations"
+    ],
+    [
+      "Σ",
+      "Summation: add the indicated terms"
+    ]
+  ],
+  "application": "In strategy research, the mean of historical daily returns estimates a one-day expected return under suitable assumptions. To assess cumulative portfolio performance, link returns multiplicatively. Use equal-length observations and consistent return definitions.",
+  "mistake": "Do not confuse the mean with a cumulative or annualized compounded return, ignore negative observations, divide by the wrong count, or compare averages across different time intervals without adjustment.",
+  "flashcards": [
+    [
+      "Arithmetic mean formula",
+      "Sum the observed returns and divide by the number of observations."
+    ],
+    [
+      "What does Σ mean?",
+      "Sum all indicated terms over the index range."
+    ],
+    [
+      "What does T represent?",
+      "The number of periods or observations."
+    ],
+    [
+      "When is arithmetic mean useful?",
+      "Describing an average single-period return or estimating expected one-period return from representative observations."
+    ],
+    [
+      "Does arithmetic mean capture compounding?",
+      "No. Multiply growth factors for cumulative HPR."
+    ]
+  ],
+  "quiz": {
+    "question": "A strategy returns 18%, −12%, 6% and 4% over four equal-length periods. What is its arithmetic mean return?",
+    "options": [
+      "2%",
+      "4%",
+      "8%",
+      "16%"
+    ],
+    "correct": 1,
+    "explanation": "(18 − 12 + 6 + 4) ÷ 4 = 16 ÷ 4 = 4%."
+  }
+}
 ];
