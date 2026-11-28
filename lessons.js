@@ -215,4 +215,100 @@ window.LESSONS = [
     "explanation": "(1,900 − 2,000 + 160) ÷ 2,000 = 60 ÷ 2,000 = 3%."
   }
 }
+,
+ {
+  "id": "qm-005",
+  "subject": "Quantitative Methods",
+  "title": "Holding period return across multiple periods",
+  "description": "Compound successive returns to measure cumulative investment performance.",
+  "minutes": 8,
+  "objective": "Calculate the cumulative holding period return from successive annual or other non-overlapping periodic returns.",
+  "concepts": [
+    {
+      "title": "Compound, do not add",
+      "hook": "Each return acts on the latest value",
+      "body": "When you know returns for consecutive periods, multiply their growth factors and subtract one to obtain the cumulative return. This assumes gains and income are reinvested, or that each return is a properly calculated total return.",
+      "example": "₹10,000 earning 10% annually for five years grows to ₹16,105.10. HPR = 1.10⁵ − 1 = 61.051%, not 50%."
+    },
+    {
+      "title": "Convert returns to growth factors",
+      "hook": "1 represents the original 100%",
+      "body": "Express each return as a decimal and add one. Positive returns produce factors above one; negative returns produce factors below one.",
+      "example": "20% → 1.20; −20% → 0.80; 0% → 1.00."
+    },
+    {
+      "title": "Losses and gains",
+      "hook": "Equal opposite returns do not cancel",
+      "body": "A gain increases the base on which the next loss is calculated. Multiplying growth factors captures this effect.",
+      "example": "₹10,000 → ₹12,000 (+20%) → ₹9,600 (−20%). HPR = 1.20 × 0.80 − 1 = −4%, not zero."
+    },
+    {
+      "title": "Different annual returns",
+      "hook": "Multiply every growth factor",
+      "body": "A five-year HPR can include a mixture of positive, negative and zero returns.",
+      "example": "For +10%, −5%, +20%, −10%, +15%, the factors are 1.10 × 0.95 × 1.20 × 0.90 × 1.15 = 1.29789. Cumulative HPR = 29.789% (approximately 29.79%)."
+    },
+    {
+      "title": "Cumulative versus annualized return",
+      "hook": "Total over the whole period",
+      "body": "The compounded HPR is a total return, not a per-year average. Annualization is a different calculation.",
+      "example": "A five-year HPR of 61.051% is the total over five years; its equivalent constant annual compound return is 10%."
+    }
+  ],
+  "interactive": "compound",
+  "formula": "R = (1 + R₁)(1 + R₂) … (1 + Rₙ) − 1",
+  "symbols": [
+    [
+      "R",
+      "Cumulative holding period return"
+    ],
+    [
+      "R₁, R₂, …, Rₙ",
+      "Returns of successive non-overlapping periods, in decimals"
+    ],
+    [
+      "n",
+      "Number of periods"
+    ],
+    [
+      "1 + Rₜ",
+      "Growth factor in period t"
+    ]
+  ],
+  "application": "Link successive monthly returns to measure a strategy's cumulative performance. For example, +10% followed by −10% produces −1% overall. Where there are contributions or withdrawals, use properly calculated subperiod returns rather than treating deposits as investment gains.",
+  "mistake": "Do not add periodic returns, multiply percentages directly, omit the final subtraction of one, or call cumulative return annualized return. Avoid double-counting income already incorporated in total returns.",
+  "flashcards": [
+    [
+      "How do you combine consecutive returns?",
+      "Multiply all growth factors (1 + return), then subtract one."
+    ],
+    [
+      "Growth factor of a 15% gain",
+      "1.15"
+    ],
+    [
+      "Growth factor of a 15% loss",
+      "0.85"
+    ],
+    [
+      "+20% followed by −20%",
+      "−4% compounded HPR."
+    ],
+    [
+      "Is multi-period HPR annualized?",
+      "No. It is the cumulative return over the entire period."
+    ]
+  ],
+  "quiz": {
+    "question": "A portfolio earns 25% in year one and loses 20% in year two. What is its two-year HPR?",
+    "options": [
+      "−5%",
+      "0%",
+      "5%",
+      "10%"
+    ],
+    "correct": 1,
+    "explanation": "1.25 × 0.80 − 1 = 0%. The gain and loss operate on different starting values."
+  }
+}
 ];
