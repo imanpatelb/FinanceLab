@@ -709,4 +709,104 @@ window.LESSONS = [
     "explanation": "The investor purchases 20 shares and 10 shares. Total cost ₹1,200 ÷ 30 = ₹40. Equivalently, 2 ÷ (1/30 + 1/60) = 40."
   }
 }
+,
+ {
+  "id": "qm-010",
+  "subject": "Quantitative Methods",
+  "title": "Weighted harmonic mean — unequal investments",
+  "description": "Calculate the true average purchase price when different cash amounts are invested.",
+  "minutes": 8,
+  "objective": "Recognize when the ordinary harmonic mean is inappropriate; calculate a cash-weighted harmonic mean using total expenditure and shares acquired.",
+  "concepts": [
+    {
+      "title": "Unequal cash purchases",
+      "hook": "Total cash ÷ total shares",
+      "body": "When different amounts are spent at different prices, the actual average purchase price is the total cash spent divided by the total shares acquired. The unweighted harmonic mean generally does not give the correct cost.",
+      "example": "Spend $1,000 at $10, $2,400 at $12, and $3,000 at $15. This buys 100, 200 and 200 shares. Total cash $6,400 divided by 500 shares gives $12.80."
+    },
+    {
+      "title": "Calculate cash weights",
+      "hook": "Each expenditure as a fraction of total cash",
+      "body": "For purchase i, its cash weight is wᵢ = Cᵢ/ΣCᵢ. The weights sum to one. Divide each weight by its corresponding price.",
+      "example": "The three cash weights are 1000/6400 = 15.625%, 2400/6400 = 37.5%, and 3000/6400 = 46.875%."
+    },
+    {
+      "title": "Weighted harmonic mean",
+      "hook": "Invert the sum of weighted reciprocals",
+      "body": "With positive prices and nonnegative cash weights summing to one, H = 1/Σ(wᵢ/Pᵢ). This equals total expenditure divided by Σ(Cᵢ/Pᵢ).",
+      "example": "1 ÷ [(0.15625/10) + (0.375/12) + (0.46875/15)] = $12.80."
+    },
+    {
+      "title": "Why the ordinary harmonic mean fails",
+      "hook": "Equal cash weights are a special case",
+      "body": "The ordinary harmonic mean gives every price equal cash weight. It is correct for equal cash expenditures, but unequal expenditures generally require explicit weights.",
+      "example": "For prices $10, $12 and $15, the ordinary harmonic mean is 3 ÷ (1/10 + 1/12 + 1/15) = $12. It does not match the $12.80 cost from the unequal expenditures above."
+    },
+    {
+      "title": "Alternative using share weights",
+      "hook": "Weight prices by shares acquired",
+      "body": "The same true average cost is a weighted arithmetic mean of purchase prices when the weights are each purchase's share quantity divided by total shares. Do not confuse cash weights and share weights.",
+      "example": "The share weights are 100/500, 200/500 and 200/500. Average cost = 0.2 × $10 + 0.4 × $12 + 0.4 × $15 = $12.80."
+    }
+  ],
+  "interactive": "weightedHarmonic",
+  "formula": "H = 1/Σ(wᵢ/Pᵢ) = ΣCᵢ / Σ(Cᵢ/Pᵢ)",
+  "symbols": [
+    [
+      "H",
+      "Weighted harmonic mean purchase price"
+    ],
+    [
+      "Cᵢ",
+      "Cash spent on purchase i"
+    ],
+    [
+      "Pᵢ",
+      "Positive share price at purchase i"
+    ],
+    [
+      "wᵢ",
+      "Cash weight Cᵢ/ΣCᵢ, with weights summing to one"
+    ],
+    [
+      "Σ",
+      "Sum over purchases"
+    ]
+  ],
+  "application": "For irregular stock purchases, calculate actual average cost from the cash spent and shares acquired, rather than averaging quoted prices. For portfolios with positive constituent P/E ratios, the weighted harmonic mean uses market-value weights to obtain aggregate P/E.",
+  "mistake": "Never ignore unequal investment amounts merely because there are an equal number of time periods. An ordinary harmonic mean assumes equal cash expenditure. Distinguish cash weights from quantity weights, and use actual acquired quantities if fees or whole-share restrictions apply.",
+  "flashcards": [
+    [
+      "When is a weighted harmonic mean needed?",
+      "When positive prices or ratios have unequal appropriate cash/value weights."
+    ],
+    [
+      "Weighted harmonic formula",
+      "1 ÷ Σ(wᵢ/Xᵢ), where the weights sum to one."
+    ],
+    [
+      "How to obtain cash weights?",
+      "Individual cash expenditure divided by total expenditure."
+    ],
+    [
+      "Average purchase cost shortcut",
+      "Total cash spent divided by total shares acquired."
+    ],
+    [
+      "When does ordinary harmonic mean apply to purchases?",
+      "Equal cash amounts, positive prices, fractional shares and no fees."
+    ]
+  ],
+  "quiz": {
+    "question": "You spend $600 at $30 per share and $1,200 at $60 per share. What is the average price actually paid?",
+    "options": [
+      "$40",
+      "$45",
+      "$50",
+      "$60"
+    ],
+    "correct": 1,
+    "explanation": "You buy 20 shares each time, for 40 shares in total. $1,800 ÷ 40 = $45. The ordinary harmonic mean of $30 and $60 would be $40, which assumes equal cash expenditures."
+  }
+}
 ];
