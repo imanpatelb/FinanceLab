@@ -1013,4 +1013,104 @@ window.LESSONS = [
     "explanation": "The modified observations are 4, 4, 6, 8 and 8. Their sum is 30; divide by the original five observations to get 6."
   }
 }
+,
+ {
+  "id": "qm-013",
+  "subject": "Quantitative Methods",
+  "title": "Money-weighted rate of return (MWRR)",
+  "description": "Measure the investor's return while accounting for the size and timing of cash flows.",
+  "minutes": 10,
+  "objective": "Interpret money-weighted return as IRR, assign cash-flow signs and understand how the timing of contributions affects portfolio performance.",
+  "concepts": [
+    {
+      "title": "Money-weighted return",
+      "hook": "Your money, your timing",
+      "body": "MWRR is the internal rate of return of the investor's cash flows. It reflects both the underlying investment returns and the amount and timing of contributions and withdrawals.",
+      "example": "A $10,000 portfolio earns 20% in year one and loses 10% in year two. Without extra deposits it ends at $10,800, giving an annual MWRR of approximately 3.92%. Adding $20,000 after year one instead produces $28,800 at the end and an annual MWRR of approximately −3.02%."
+    },
+    {
+      "title": "Cash-flow signs and timeline",
+      "hook": "Money out is negative; money in is positive",
+      "body": "From the investor's perspective, contributions are negative cash flows, withdrawals and distributed income are positive, and the final portfolio value is treated as a positive liquidation cash flow. Income retained in the portfolio is already reflected in its value.",
+      "example": "For the additional-deposit example, CF₀ = −$10,000, CF₁ = −$20,000, and CF₂ = +$28,800."
+    },
+    {
+      "title": "Internal rate of return",
+      "hook": "Find the discount rate that makes NPV zero",
+      "body": "Discount each cash flow to time zero using a common rate per period. The IRR is a rate at which their net present value equals zero. In general, use numerical methods or a financial calculator.",
+      "example": "−10,000 − 20,000/(1+r) + 28,800/(1+r)² = 0. Solving gives r ≈ −3.02284% per year."
+    },
+    {
+      "title": "Money-weighted versus time-weighted return",
+      "hook": "Investor experience versus strategy performance",
+      "body": "Time-weighted return links subperiod total returns separated at external cash flows, removing the direct effect of contribution and withdrawal timing. Money-weighted return reflects the investor's cash-flow timing. Compare annualized measures over the same horizon.",
+      "example": "The strategy's cumulative TWR is 1.20 × 0.90 − 1 = 8%; annualized TWR is √1.08 − 1 ≈ 3.92% for either investor."
+    },
+    {
+      "title": "Interpretation and limitations",
+      "hook": "A useful rate, not a universal solution",
+      "body": "The standard IRR equation uses equally spaced periods. Irregular dates require a date-aware calculation such as XIRR. Cash flows that change sign repeatedly can produce multiple IRRs or no meaningful IRR.",
+      "example": "A deposit-heavy two-year cash-flow sequence with one positive final value has a unique IRR above −100% when the ending value is positive."
+    }
+  ],
+  "interactive": "moneyWeighted",
+  "formula": "Σ [CFₜ / (1 + IRR)ᵗ] = 0, t = 0 to T",
+  "symbols": [
+    [
+      "CFₜ",
+      "Investor cash flow at time t"
+    ],
+    [
+      "t",
+      "Period index; t = 0 is today"
+    ],
+    [
+      "T",
+      "Total number of periods"
+    ],
+    [
+      "IRR",
+      "Internal rate of return per period"
+    ],
+    [
+      "Σ",
+      "Sum all discounted cash flows"
+    ]
+  ],
+  "application": "MWRR helps an investor assess their personal investment experience, including allocation decisions. TWR is often preferable for assessing a manager whose clients control external contributions and withdrawals. Use the same time horizon, currency and fee treatment when comparing returns.",
+  "mistake": "Do not treat deposits as investment gains, omit the ending portfolio value, double-count retained income, or compare a cumulative return with an annual rate. Do not assume every cash-flow pattern has a unique IRR.",
+  "flashcards": [
+    [
+      "What does MWRR account for?",
+      "The size and timing of investor cash flows and investment performance."
+    ],
+    [
+      "What is the IRR equation solving for?",
+      "A discount rate that makes the net present value of investor cash flows zero."
+    ],
+    [
+      "What sign does a contribution have?",
+      "Negative from the investor's perspective."
+    ],
+    [
+      "What sign does the ending portfolio value have?",
+      "Positive, treated as a final liquidation cash flow."
+    ],
+    [
+      "Which return removes the direct effect of external cash-flow timing?",
+      "Time-weighted return, calculated by linking subperiod returns."
+    ]
+  ],
+  "quiz": {
+    "question": "You invest $1,000 today, contribute another $1,000 after one year, and receive $2,310 at the end of year two. What is the annual MWRR?",
+    "options": [
+      "5%",
+      "10%",
+      "15.5%",
+      "31%"
+    ],
+    "correct": 1,
+    "explanation": "At 10%, $1,000 × 1.10² + $1,000 × 1.10 = $2,310. Equivalently, −1,000 − 1,000/1.10 + 2,310/1.10² = 0."
+  }
+}
 ];
