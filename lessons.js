@@ -505,4 +505,108 @@ window.LESSONS = [
     "explanation": "(18 − 12 + 6 + 4) ÷ 4 = 16 ÷ 4 = 4%."
   }
 }
+,
+ {
+  "id": "qm-008",
+  "subject": "Quantitative Methods",
+  "title": "Geometric mean return",
+  "description": "Calculate the equivalent constant compounded return per period.",
+  "minutes": 9,
+  "objective": "Calculate and interpret geometric mean return over equal-length periods, understand product and root notation, and distinguish geometric mean from arithmetic mean and cumulative HPR.",
+  "concepts": [
+    {
+      "title": "Equivalent constant growth",
+      "hook": "Same starting and ending wealth",
+      "body": "The geometric mean is the constant compounded rate per period that reproduces the final wealth of a sequence of periodic total returns.",
+      "example": "₹10,000 grows to ₹15,000 after a 50% gain, then falls to ₹12,000 after a 20% loss. A constant return of √1.20 − 1 ≈ 9.54% per year produces the same final value."
+    },
+    {
+      "title": "Calculate the geometric mean",
+      "hook": "Multiply, take the root, subtract one",
+      "body": "Convert each return to a decimal, add one to get its growth factor, multiply the factors, take the root corresponding to the number of periods, and subtract one.",
+      "example": "For +50% and −20%, the growth factors are 1.50 and 0.80. Their product is 1.20. Taking the square root gives 1.095445; subtracting one gives 9.5445%."
+    },
+    {
+      "title": "Product and root notation",
+      "hook": "Π means multiply",
+      "body": "The product symbol Π links growth factors across the indicated index range. The T-th root is equivalent to raising the product to the power 1/T.",
+      "example": "For three periods, multiply (1 + R₁)(1 + R₂)(1 + R₃), then raise the result to the power 1/3 and subtract one."
+    },
+    {
+      "title": "Geometric versus arithmetic mean",
+      "hook": "Compound growth versus simple average",
+      "body": "For equal-length observations with nonnegative growth factors, the geometric mean cannot exceed the arithmetic mean; they are equal when all returns are identical. Greater dispersion at a fixed arithmetic mean can reduce compounded growth.",
+      "example": "The arithmetic mean of +50% and −20% is 15%, but the geometric mean is 9.54%. A constant 15% for two years would produce ₹13,225 rather than ₹12,000."
+    },
+    {
+      "title": "Connect geometric mean to HPR",
+      "hook": "Cumulative return converted to a per-period rate",
+      "body": "If cumulative HPR is known, geometric mean = (1 + HPR)^(1/T) − 1. With annual periods, this is the equivalent annual compound rate, or CAGR. With monthly periods, it is a monthly compound rate.",
+      "example": "A total return of 20% over two years gives an annual compound rate of (1.20)^(1/2) − 1 ≈ 9.54%."
+    }
+  ],
+  "interactive": "geometric",
+  "formula": "R̄G = [(1 + R₁)(1 + R₂)…(1 + RT)]^(1/T) − 1 = (1 + HPR)^(1/T) − 1",
+  "symbols": [
+    [
+      "R̄G",
+      "Geometric mean return per period"
+    ],
+    [
+      "Rt",
+      "Return in period t, in decimal form"
+    ],
+    [
+      "T",
+      "Number of equal-length periods"
+    ],
+    [
+      "Π",
+      "Product: multiply the indicated growth factors"
+    ],
+    [
+      "1/T",
+      "Exponent equivalent to taking the T-th root"
+    ],
+    [
+      "HPR",
+      "Cumulative holding period return in decimal form"
+    ]
+  ],
+  "application": "Use geometric mean or CAGR to describe realized compound growth in a portfolio with properly linked total returns. Arithmetic mean is useful for estimating expected single-period returns under suitable assumptions. Account for external cash flows before linking portfolio returns.",
+  "mistake": "Do not take the geometric mean of raw percentage returns; take the root of the product of 1 + each decimal return. Subtract one after taking the root. A −100% return gives a zero growth factor and a −100% geometric mean; returns below −100% are outside the standard nonnegative wealth-factor framework.",
+  "flashcards": [
+    [
+      "What does geometric mean measure?",
+      "The constant compounded return per period producing the same final wealth."
+    ],
+    [
+      "Geometric mean calculation steps",
+      "Add one to each decimal return, multiply, take the T-th root, subtract one."
+    ],
+    [
+      "What does Π mean?",
+      "Multiply the indicated terms."
+    ],
+    [
+      "When do arithmetic and geometric mean coincide?",
+      "When all periodic returns are equal (for nonnegative growth factors)."
+    ],
+    [
+      "How do you convert cumulative HPR to geometric mean?",
+      "(1 + HPR)^(1/T) − 1."
+    ]
+  ],
+  "quiz": {
+    "question": "A portfolio gains 44% in year one and loses 19% in year two. What is its geometric mean annual return?",
+    "options": [
+      "8.00%",
+      "12.50%",
+      "16.64%",
+      "25.00%"
+    ],
+    "correct": 0,
+    "explanation": "√(1.44 × 0.81) − 1 = √1.1664 − 1 = 1.08 − 1 = 8%. The arithmetic mean is 12.5%."
+  }
+}
 ];
