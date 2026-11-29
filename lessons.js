@@ -909,4 +909,108 @@ window.LESSONS = [
     "explanation": "The retained values are 3, 5, 7 and 9. Their sum is 24; divide by four to get 6."
   }
 }
+,
+ {
+  "id": "qm-012",
+  "subject": "Quantitative Methods",
+  "title": "Winsorized mean",
+  "description": "Cap extreme observations while preserving the sample size, and compare with trimming.",
+  "minutes": 8,
+  "objective": "Calculate a winsorized mean, distinguish replacement from deletion, and interpret its limitations when analyzing financial data.",
+  "concepts": [
+    {
+      "title": "Winsorized mean",
+      "hook": "Cap both tails, then average",
+      "body": "Replace unusually low and high observations with specified lower and upper boundary values. Calculate the arithmetic mean of the modified observations. Unlike trimming, winsorization retains the original sample size.",
+      "example": "For −10, 3, 4, 5, 6, 8, 9, 12, 15 and 80, replace −10 with 3 and 80 with 15. The modified sample sums to 80, giving a winsorized mean of 8."
+    },
+    {
+      "title": "Determine the boundaries",
+      "hook": "Sort and choose the tail rule",
+      "body": "Under a common whole-observation convention, set k = floor(n × p), where p is the fraction capped at each end. The lower boundary is the (k+1)-th sorted observation and the upper boundary is the (n−k)-th. Replace observations beyond those boundaries. Percentile interpolation may use different cutoffs.",
+      "example": "For ten observations and 10% per tail, k = 1. Use the second-smallest and second-largest observations as boundaries."
+    },
+    {
+      "title": "Compare ordinary, trimmed and winsorized means",
+      "hook": "All observations, delete tails, or cap tails",
+      "body": "The arithmetic mean uses every original observation. The trimmed mean deletes the specified tail observations. The winsorized mean replaces them and retains the original denominator.",
+      "example": "In the ten-observation example, the arithmetic mean is 13.2, the trimmed mean is 62/8 = 7.75, and the winsorized mean is 80/10 = 8."
+    },
+    {
+      "title": "Outlier sensitivity",
+      "hook": "Extreme magnitudes have limited influence after capping",
+      "body": "An increasingly extreme observation beyond a fixed cap does not increase the winsorized mean. However, changing the sample or tail rule can change the boundaries.",
+      "example": "Replace 80 with 250 in the example. The arithmetic mean becomes 30.2, while the winsorized mean remains 8."
+    },
+    {
+      "title": "Financial interpretation",
+      "hook": "Robust estimate, not realized performance",
+      "body": "Winsorization can reduce the influence of extreme financial ratios or noisy data on statistical models. It does not erase actual investment losses or gains. State the convention and keep the original data for risk analysis.",
+      "example": "An unusually large return can be capped for a robust descriptive statistic, but it must still appear in calculations of actual compound performance."
+    }
+  ],
+  "interactive": "winsorized",
+  "formula": "W = (1/n) Σ min(U, max(L, Xᵢ))",
+  "symbols": [
+    [
+      "W",
+      "Winsorized mean"
+    ],
+    [
+      "n",
+      "Original number of observations"
+    ],
+    [
+      "Xᵢ",
+      "Original observation"
+    ],
+    [
+      "L, U",
+      "Lower and upper capping boundaries"
+    ],
+    [
+      "k",
+      "Number of observations assigned to each tail under the whole-observation rule"
+    ],
+    [
+      "Σ",
+      "Sum all modified observations"
+    ]
+  ],
+  "application": "Use a documented winsorization rule for robust summaries or financial research models, especially when extreme observations distort estimates. Compare with original data and avoid choosing cutoffs simply to improve apparent performance.",
+  "mistake": "Do not delete observations when winsorizing, divide by the trimmed sample size, or use inconsistent caps. Percentile interpolation and whole-observation conventions can differ; follow the specified method and verify the arithmetic.",
+  "flashcards": [
+    [
+      "What is winsorization?",
+      "Replace observations beyond specified bounds with the boundary values."
+    ],
+    [
+      "Winsorized versus trimmed mean",
+      "Winsorized mean caps tails and retains n observations; trimmed mean deletes tails."
+    ],
+    [
+      "What is the winsorized mean denominator?",
+      "The original number of observations, n."
+    ],
+    [
+      "How do you calculate whole-observation tail count?",
+      "k = floor(n × per-tail fraction)."
+    ],
+    [
+      "Should winsorized returns replace actual performance?",
+      "No. Keep uncapped returns for actual performance and risk analysis."
+    ]
+  ],
+  "quiz": {
+    "question": "For 2, 4, 6, 8, 30, replace the smallest and largest observations with the nearest retained values. What is the winsorized mean?",
+    "options": [
+      "6",
+      "7.2",
+      "10",
+      "12"
+    ],
+    "correct": 0,
+    "explanation": "The modified observations are 4, 4, 6, 8 and 8. Their sum is 30; divide by the original five observations to get 6."
+  }
+}
 ];
