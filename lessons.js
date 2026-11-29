@@ -609,4 +609,104 @@ window.LESSONS = [
     "explanation": "√(1.44 × 0.81) − 1 = √1.1664 − 1 = 1.08 − 1 = 8%. The arithmetic mean is 12.5%."
   }
 }
+,
+ {
+  "id": "qm-009",
+  "subject": "Quantitative Methods",
+  "title": "Harmonic mean",
+  "description": "Understand reciprocal averages and when to use them for positive rates, prices and ratios.",
+  "minutes": 8,
+  "objective": "Calculate the harmonic mean of strictly positive observations and identify appropriate ratio and equal-investment applications.",
+  "concepts": [
+    {
+      "title": "Harmonic mean",
+      "hook": "Average the reciprocals, then invert",
+      "body": "For positive observations, the harmonic mean is the reciprocal of their arithmetic mean of reciprocals. Smaller values contribute larger reciprocals.",
+      "example": "For 100 and 50, H = 2 ÷ (1/100 + 1/50) = 2 ÷ 0.03 = 66.67."
+    },
+    {
+      "title": "Equal cash purchases",
+      "hook": "Total cash divided by total shares",
+      "body": "When the same amount of money is spent on each purchase, the average cost per share equals the harmonic mean of the purchase prices, assuming fractional shares and no fees.",
+      "example": "Spend ₹1,000 at ₹100 per share, buying 10 shares, and ₹1,000 at ₹50, buying 20 shares. Average cost = ₹2,000 ÷ 30 = ₹66.67, not ₹75."
+    },
+    {
+      "title": "Reciprocal notation",
+      "hook": "1 divided by the observation",
+      "body": "Convert each positive observation Xᵢ to 1/Xᵢ, add the reciprocals, and divide the count by their sum.",
+      "example": "1/100 = 0.01 and 1/50 = 0.02. Their sum is 0.03; the observation count is two."
+    },
+    {
+      "title": "Portfolio P/E ratio",
+      "hook": "Average earnings yields, then invert",
+      "body": "For a portfolio with positive earnings and equal market-value weights, aggregate P/E is the harmonic mean of constituent P/Es. With unequal market-value weights, use the weighted harmonic mean 1 / Σ(wᵢ / PEᵢ).",
+      "example": "Equal investments of ₹1,000 in stocks with P/Es of 10 and 20 imply earnings of ₹100 and ₹50 respectively. Combined P/E = ₹2,000 ÷ ₹150 = 13.33."
+    },
+    {
+      "title": "Compare the three means",
+      "hook": "Harmonic ≤ geometric ≤ arithmetic",
+      "body": "For the same strictly positive observations, the harmonic mean cannot exceed the geometric mean, which cannot exceed the arithmetic mean. All three coincide if every observation is equal. This ordering does not imply that one is always the appropriate measure.",
+      "example": "For positive observations 50 and 100, harmonic ≈ 66.67, geometric ≈ 70.71 and arithmetic = 75."
+    }
+  ],
+  "interactive": "harmonic",
+  "formula": "H = n ÷ Σ(1/Xᵢ),  i = 1 to n; Xᵢ > 0",
+  "symbols": [
+    [
+      "H",
+      "Harmonic mean"
+    ],
+    [
+      "n",
+      "Number of observations"
+    ],
+    [
+      "Xᵢ",
+      "Positive observation at index i"
+    ],
+    [
+      "1/Xᵢ",
+      "Reciprocal of observation i"
+    ],
+    [
+      "Σ",
+      "Sum the reciprocals"
+    ]
+  ],
+  "application": "Use the harmonic mean to calculate the average cost per share for equal cash investments, or the aggregate P/E of an equal-market-value portfolio with positive earnings. Use a weighted harmonic mean for unequal cash amounts or portfolio weights. It is not a general replacement for arithmetic or geometric averages of investment returns.",
+  "mistake": "Do not use the standard positive-observation formula on zero or negative numbers. Do not apply it to every ratio without examining the weighting. Equal share purchases, rather than equal cash purchases, have an arithmetic average price.",
+  "flashcards": [
+    [
+      "Harmonic mean formula",
+      "n divided by the sum of reciprocals of n positive observations."
+    ],
+    [
+      "What is a reciprocal?",
+      "1 divided by a nonzero number."
+    ],
+    [
+      "Why do low prices influence harmonic mean more?",
+      "Their reciprocals are larger; equal cash purchases buy more shares at lower prices."
+    ],
+    [
+      "When does the harmonic mean equal the arithmetic mean?",
+      "When all the positive observations are identical."
+    ],
+    [
+      "When is harmonic mean appropriate for average cost per share?",
+      "When equal cash amounts are spent at different positive prices."
+    ]
+  ],
+  "quiz": {
+    "question": "An investor spends ₹600 at ₹30 per share and another ₹600 at ₹60 per share. What is the average cost per share?",
+    "options": [
+      "₹30",
+      "₹40",
+      "₹45",
+      "₹50"
+    ],
+    "correct": 1,
+    "explanation": "The investor purchases 20 shares and 10 shares. Total cost ₹1,200 ÷ 30 = ₹40. Equivalently, 2 ÷ (1/30 + 1/60) = 40."
+  }
+}
 ];
