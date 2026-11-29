@@ -809,4 +809,104 @@ window.LESSONS = [
     "explanation": "You buy 20 shares each time, for 40 shares in total. $1,800 ÷ 40 = $45. The ordinary harmonic mean of $30 and $60 would be $40, which assumes equal cash expenditures."
   }
 }
+,
+ {
+  "id": "qm-011",
+  "subject": "Quantitative Methods",
+  "title": "Trimmed mean",
+  "description": "Reduce the influence of extreme observations by averaging the central portion of a sorted sample.",
+  "minutes": 7,
+  "objective": "Calculate a symmetric trimmed mean, interpret the trimming percentage and explain when the measure is useful.",
+  "concepts": [
+    {
+      "title": "Trimmed mean",
+      "hook": "Remove both tails, then average",
+      "body": "Sort observations, remove an equal number of the lowest and highest values, then compute the arithmetic mean of what remains. This reduces the influence of extreme observations.",
+      "example": "For −8, 2, 4, 5, 6, 7, 8, 9, 11 and 60, remove −8 and 60. The remaining eight sum to 52, so the trimmed mean is 6.5. The ordinary mean is 10.4."
+    },
+    {
+      "title": "Trimming percentage",
+      "hook": "Distinguish per-tail and total removal",
+      "body": "With ten observations and one removed at each end, trimming is 10% per tail, or 20% in total. Always check how a question defines its percentage.",
+      "example": "With 40 observations, trimming 2.5% from each tail removes one from each end and leaves 38 observations."
+    },
+    {
+      "title": "Number of observations retained",
+      "hook": "n minus 2k",
+      "body": "If k observations are removed from each end of n sorted observations, the retained sample has n−2k elements. Divide by the retained count, not the original count.",
+      "example": "Ten observations minus two removed leaves eight. A retained sum of 52 gives 52/8 = 6.5."
+    },
+    {
+      "title": "Why trimming helps",
+      "hook": "Less sensitivity to unusually large or small values",
+      "body": "Changing a removed extreme observation can leave the trimmed mean unchanged, even when the ordinary mean changes considerably. Trimming can help summarize central behavior in a dataset.",
+      "example": "Replace the largest observation 60 with 250 in the example. The ordinary mean rises from 10.4 to 29.4, while the trimmed mean remains 6.5."
+    },
+    {
+      "title": "Limitations",
+      "hook": "Extreme returns can be economically important",
+      "body": "Trimming discards observations, including potentially genuine gains or losses. A trimmed mean is a descriptive statistic, not the return actually earned by a portfolio. Choose a trimming rule before examining results, and disclose it.",
+      "example": "A rare market crash should still be considered in risk analysis even if excluded from a robust estimate of typical returns."
+    }
+  ],
+  "interactive": "trimmed",
+  "formula": "Trimmed mean = Σ retained observations / (n − 2k)",
+  "symbols": [
+    [
+      "n",
+      "Original number of observations"
+    ],
+    [
+      "k",
+      "Number removed from each tail"
+    ],
+    [
+      "X_(i)",
+      "i-th observation in ascending sorted order"
+    ],
+    [
+      "n − 2k",
+      "Number of retained observations"
+    ],
+    [
+      "Σ",
+      "Sum over retained observations"
+    ]
+  ],
+  "application": "Use a trimmed mean as a robust descriptive measure when studying typical periodic returns or valuation ratios that contain extreme observations. Report the trimming rule, compare with the ordinary mean, and retain the full sample for cumulative performance and risk analysis.",
+  "mistake": "Do not remove only the largest value in a symmetric trimmed mean; sort first, remove the specified count at both ends, and divide by the retained count. The simulator uses floor(n × percentage per tail) for whole observations; other conventions may differ. Do not confuse trimming (deletion) with winsorization (replacement).",
+  "flashcards": [
+    [
+      "What is a trimmed mean?",
+      "The arithmetic mean of observations remaining after removing a specified number from both sorted tails."
+    ],
+    [
+      "Why use a trimmed mean?",
+      "To reduce sensitivity to extreme observations."
+    ],
+    [
+      "If one observation is removed from each end of a ten-point dataset, what is the per-tail trim?",
+      "10% per tail, 20% total."
+    ],
+    [
+      "How many values remain after removing k from each end of n?",
+      "n − 2k."
+    ],
+    [
+      "Does trimming measure actual portfolio performance?",
+      "No. It is a descriptive statistic that excludes observations."
+    ]
+  ],
+  "quiz": {
+    "question": "For observations 1, 3, 5, 7, 9 and 35, remove the smallest and largest observation. What is the trimmed mean?",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "15"
+    ],
+    "correct": 0,
+    "explanation": "The retained values are 3, 5, 7 and 9. Their sum is 24; divide by four to get 6."
+  }
+}
 ];
