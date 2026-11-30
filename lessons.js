@@ -1313,6 +1313,208 @@ window.LESSONS = [
   }
 },
 {
+  "subject": "Quantitative Methods",
+  "id": "qm-016",
+  "title": "Annualized returns and compounding frequency",
+  "description": "Compare returns on an equivalent annual basis.",
+  "minutes": 10,
+  "objective": "Annualize holding-period returns and distinguish nominal and effective rates.",
+  "concepts": [
+    {
+      "title": "Annualized return",
+      "hook": "One common time basis",
+      "body": "Raise the holding-period growth factor to one divided by the elapsed years, then subtract one. This equivalent compound rate is not a forecast.",
+      "example": "A 0.8% monthly gain annualizes to (1.008)^12 − 1 = 10.03%."
+    },
+    {
+      "title": "Choose the exponent",
+      "hook": "One year divided by the holding period",
+      "body": "Use 12/m for m months, 365/d for d calendar days under a 365-day convention, or 1/Y for Y years. A 252-trading-day convention is common for trading days.",
+      "example": "A 25% gain over two years gives √1.25 − 1 ≈ 11.80% annually."
+    },
+    {
+      "title": "Compare investments",
+      "hook": "Keep time units consistent",
+      "body": "Annualization does not adjust for risk. State day-count assumptions and use comparable measurement periods where possible.",
+      "example": "A 3% return over 150 calendar days annualizes to 7.46%; a 5% gain over nine months to 6.72%."
+    },
+    {
+      "title": "Quoted versus effective rates",
+      "hook": "Compounding frequency matters",
+      "body": "For quoted nominal annual rate Rs and m periods per year, periodic rate is Rs/m and effective annual rate is (1+Rs/m)^m−1.",
+      "example": "A quoted 12% compounded monthly gives (1.01)^12 − 1 ≈ 12.68%."
+    },
+    {
+      "title": "Present and future values",
+      "hook": "Grow forward, discount backward",
+      "body": "FV = PV(1+Rs/m)^(mN); PV = FV(1+Rs/m)^(−mN).",
+      "example": "$1,000 for two years at a quoted annual 6% compounded semiannually grows to $1,125.51."
+    }
+  ],
+  "interactive": "annualized",
+  "formula": "Rannual = (1 + Rperiod)^(1/Y) − 1; EAR = (1 + Rs/m)^m − 1",
+  "symbols": [
+    [
+      "Rperiod",
+      "Holding-period return as a decimal"
+    ],
+    [
+      "Y",
+      "Elapsed years"
+    ],
+    [
+      "Rs",
+      "Quoted nominal annual rate"
+    ],
+    [
+      "m",
+      "Compounding periods per year"
+    ],
+    [
+      "N",
+      "Number of years"
+    ]
+  ],
+  "application": "Compare flow-adjusted strategy returns on a consistent fee, currency and risk basis. Short-period annualized returns can be misleading and are not forecasts.",
+  "mistake": "Do not simply multiply a periodic rate when a compound annual equivalent is requested. Do not mix day-count conventions or nominal and effective rates.",
+  "flashcards": [
+    [
+      "Annualization formula",
+      "(1 + R)^(1/Y) − 1."
+    ],
+    [
+      "Exponent for 15 months",
+      "12/15."
+    ],
+    [
+      "Exponent for three years",
+      "1/3."
+    ],
+    [
+      "Effective annual rate",
+      "(1 + Rs/m)^m − 1."
+    ],
+    [
+      "Is annualization a forecast?",
+      "No."
+    ]
+  ],
+  "quiz": {
+    "question": "An investment gains 21% over two years. What is its annualized compound return?",
+    "options": [
+      "10%",
+      "10.5%",
+      "21%",
+      "46.41%"
+    ],
+    "correct": 0,
+    "explanation": "√1.21 − 1 = 10%."
+  }
+},
+{
+  "subject": "Quantitative Methods",
+  "id": "qm-017",
+  "title": "Continuously compounded returns (log returns)",
+  "description": "Convert simple returns into log returns and add them across time.",
+  "minutes": 11,
+  "objective": "Calculate log returns, interpret ln and e, and recover equivalent wealth.",
+  "concepts": [
+    {
+      "title": "Two representations of growth",
+      "hook": "Same wealth, different notation",
+      "body": "Log return r = ln(1+R). With positive prices and no distributions, r = ln(Pend/Pstart). Use linked total-return factors for income-paying investments.",
+      "example": "A 2% simple return equals ln(1.02) ≈ 1.9803% log return."
+    },
+    {
+      "title": "Natural logarithm and exponential",
+      "hook": "Inverse operations",
+      "body": "ln(x) asks what power of e gives x, where e ≈ 2.71828. The inverse is exp(r) = e^r. Simple return = exp(r) − 1.",
+      "example": "ln(1.20) ≈ 0.182322; exp(0.182322) ≈ 1.20."
+    },
+    {
+      "title": "Recover wealth",
+      "hook": "Initial wealth times exponential of cumulative log return",
+      "body": "Ending wealth = beginning wealth × exp(r). For an annual continuous rate q over Y years, use exp(qY).",
+      "example": "$100 at a cumulative log return of ln(1.20) becomes $120."
+    },
+    {
+      "title": "Additivity across time",
+      "hook": "Simple growth factors multiply, log returns add",
+      "body": "ln(ab)=ln(a)+ln(b). Sum consecutive log returns to find cumulative log return, then exponentiate and subtract one to get cumulative simple return.",
+      "example": "A 20% gain and 20% loss give ln(1.2)+ln(0.8)=ln(0.96)≈−0.040822; cumulative simple return is −4%."
+    },
+    {
+      "title": "Continuous compounding and annualization",
+      "hook": "Scale log rates by elapsed time",
+      "body": "An annualized log rate is cumulative log return divided by elapsed years. A constant nominal continuous annual rate q has effective annual return exp(q)−1; discrete compounding (1+q/m)^m approaches exp(q) as m increases.",
+      "example": "A continuous annual rate of 10% gives an effective annual return of exp(0.10)−1≈10.52%."
+    }
+  ],
+  "interactive": "logReturn",
+  "formula": "r = ln(1+R); R = exp(r) − 1; rtotal = Σrᵢ; FV = PV × exp(qY)",
+  "symbols": [
+    [
+      "r",
+      "Log return over a period"
+    ],
+    [
+      "R",
+      "Simple return in decimal form"
+    ],
+    [
+      "ln",
+      "Natural logarithm"
+    ],
+    [
+      "e",
+      "Euler's number, approximately 2.71828"
+    ],
+    [
+      "q",
+      "Continuous annual rate"
+    ],
+    [
+      "Y",
+      "Elapsed years"
+    ]
+  ],
+  "application": "Log returns simplify time-series aggregation and many quantitative models. Calculate using adjusted prices or flow-neutral total-return factors; do not assume log returns can be averaged across assets to obtain portfolio return.",
+  "mistake": "Do not add simple returns across time, use log base 10, confuse a cumulative log return with an annual rate, or apply ln to zero or negative growth factors. A −100% simple return has no finite log return.",
+  "flashcards": [
+    [
+      "Simple to log return",
+      "ln(1+R)."
+    ],
+    [
+      "Log to simple return",
+      "exp(r)−1."
+    ],
+    [
+      "Why use log returns?",
+      "They add across consecutive time periods."
+    ],
+    [
+      "Ending wealth",
+      "Beginning wealth × exp(cumulative log return)."
+    ],
+    [
+      "What if simple return is −100%?",
+      "No finite log return."
+    ]
+  ],
+  "quiz": {
+    "question": "A stock gains 25% and then loses 20%. What is its cumulative log return?",
+    "options": [
+      "0%",
+      "5%",
+      "−5%",
+      "22.31%"
+    ],
+    "correct": 0,
+    "explanation": "ln(1.25)+ln(0.8)=ln(1)=0."
+  }
+},
+{
   "id": "mit-18642-w1-01",
   "collection": "MIT",
   "courseId": "mit-18642",
