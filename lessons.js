@@ -1115,6 +1115,105 @@ window.LESSONS = [
 }
 ,
 {
+  "id": "qm-014",
+  "subject": "Quantitative Methods",
+  "title": "Money-weighted return — deposits and withdrawals",
+  "description": "Build a four-year investor cash-flow timeline and solve IRR using net present value.",
+  "minutes": 8,
+  "objective": "Assign cash flows to correct period boundaries, calculate annual IRR with contributions and withdrawals, and distinguish cash profit from a money-weighted rate.",
+  "concepts": [
+    {
+      "title": "Map the cash-flow timeline",
+      "hook": "Beginning of next year = end of current year",
+      "body": "Use t=0 for the initial contribution, t=1 for the beginning of year two, and so on. Enter contributions as negatives and distributions and liquidation proceeds as positives from the investor's perspective.",
+      "example": "Invest $100 today, add $200 at t=1 and $100 at t=2, receive $200 at t=3, and liquidate for $313.61 at t=4."
+    },
+    {
+      "title": "Build the IRR equation",
+      "hook": "Discount each cash flow to today",
+      "body": "The annual money-weighted rate is the discount rate making the present value of all investor cash flows sum to zero.",
+      "example": "−100 − 200/(1+r) − 100/(1+r)² + 200/(1+r)³ + 313.61/(1+r)⁴ = 0. The solution is 10%."
+    },
+    {
+      "title": "Check by growing cash flows",
+      "hook": "Each amount compounds for a different duration",
+      "body": "Multiplying the equation by (1+r)⁴ lets us check the final value by compounding each contribution and subtracting the accumulated value of the earlier withdrawal.",
+      "example": "At 10%: 100(1.10)⁴ + 200(1.10)³ + 100(1.10)² − 200(1.10) = $313.61."
+    },
+    {
+      "title": "Cash profit is not annual IRR",
+      "hook": "Timing changes the rate",
+      "body": "Total cash receipts minus contributions gives the net dollar gain. Dividing that gain by contributions ignores timing and is not an annualized money-weighted rate.",
+      "example": "The investor receives $513.61 and contributes $400. Net cash gain is $113.61; gain relative to contributions is 28.4025%, while annual IRR is 10%."
+    },
+    {
+      "title": "Calculate with a spreadsheet",
+      "hook": "Enter cash flows in chronological order",
+      "body": "For equally spaced annual flows, use IRR on the complete signed cash-flow series, including zero entries for periods with no cash flow. Use XIRR for irregular dates. Intermediate fund returns are not needed if investor cash flows and ending value are known.",
+      "example": "Enter −100, −200, −100, 200, 313.61 in A1:A5; =IRR(A1:A5) gives 10%."
+    }
+  ],
+  "interactive": "multiCashIRR",
+  "formula": "Σ CFₜ/(1+r)ᵗ = 0, t = 0 to T",
+  "symbols": [
+    [
+      "CFₜ",
+      "Signed investor cash flow at time t"
+    ],
+    [
+      "r",
+      "Money-weighted return per period (IRR)"
+    ],
+    [
+      "t",
+      "Elapsed number of periods"
+    ],
+    [
+      "T",
+      "Final period"
+    ],
+    [
+      "NPV",
+      "Net present value at the trial rate"
+    ]
+  ],
+  "application": "Track dated contributions, withdrawals and final portfolio valuation to measure investor experience. Individual period returns can reconstruct portfolio balances but are not required for IRR given the complete investor cash-flow series.",
+  "mistake": "Do not enter beginning-of-year cash flows one period too late, count internal gains as withdrawals, or divide net cash profit by years to estimate IRR. General cash-flow patterns with multiple sign changes can have multiple or no IRRs.",
+  "flashcards": [
+    [
+      "Beginning of year three",
+      "t=2"
+    ],
+    [
+      "Sign of a withdrawal",
+      "Positive from investor perspective"
+    ],
+    [
+      "IRR condition",
+      "NPV of signed cash flows equals zero"
+    ],
+    [
+      "Do we need individual fund returns for IRR?",
+      "No, if all external cash flows and final value are known."
+    ],
+    [
+      "Irregular dates",
+      "Use date-aware XIRR."
+    ]
+  ],
+  "quiz": {
+    "question": "An investor contributes $100 at t=0 and $100 at t=1, withdraws $50 at t=2 and receives $199.10 at t=3. What is annual IRR?",
+    "options": [
+      "5%",
+      "10%",
+      "15%",
+      "27.85%"
+    ],
+    "correct": 1,
+    "explanation": "At 10%, 100(1.1)^3 + 100(1.1)^2 − 50(1.1) = $199.10."
+  }
+},
+{
   "id": "mit-18642-w1-01",
   "collection": "MIT",
   "courseId": "mit-18642",
