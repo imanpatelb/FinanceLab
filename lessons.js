@@ -1214,6 +1214,105 @@ window.LESSONS = [
   }
 },
 {
+  "id": "qm-015",
+  "subject": "Quantitative Methods",
+  "title": "Time-weighted rate of return (TWRR)",
+  "description": "Separate strategy performance from investor cash-flow timing, link subperiod returns and annualize correctly.",
+  "minutes": 12,
+  "objective": "Calculate cumulative and annualized time-weighted returns, account for dividends and external flows, and compare TWRR with MWRR for portfolio evaluation.",
+  "concepts": [
+    {
+      "title": "Measure the strategy, not the cash flows",
+      "hook": "Follow the growth of one invested dollar",
+      "body": "Time-weighted return links investment returns across subperiods. External deposits and withdrawals are excluded from gains and losses, allowing comparison of managers whose clients control cash flows.",
+      "example": "A $10,000 portfolio earns 15%, receives a $5,000 deposit, then loses 20%. Ending wealth is $13,200, but cumulative TWRR is 1.15 × 0.80 − 1 = −8%."
+    },
+    {
+      "title": "Split the portfolio at external flows",
+      "hook": "Value immediately before and after the cash flow",
+      "body": "For an exact TWRR, value the portfolio at external cash-flow boundaries. Each subperiod begins after the preceding flow and ends before the next flow. Calculate the total return within each interval, including investment income without double-counting.",
+      "example": "Year one starts at $10,000 and ends at $11,500. The deposit raises the starting value for year two to $16,500. The ending value is $13,200, so the subperiod returns are +15% and −20%."
+    },
+    {
+      "title": "Link and annualize",
+      "hook": "Multiply growth factors, then take the appropriate root",
+      "body": "Cumulative TWRR equals the product of all subperiod growth factors minus one. Annualized TWRR equals the linked growth factor raised to 1/Y minus one, where Y is elapsed years, not the number of arbitrary subperiods.",
+      "example": "Two annual returns of +15% and −20% give cumulative TWRR −8% and annualized TWRR √0.92 − 1 ≈ −4.08%. Twelve monthly returns covering a year are linked without taking a twelfth root to obtain the annual return."
+    },
+    {
+      "title": "Share purchases and dividends",
+      "hook": "Calculate total return per share within each period",
+      "body": "If holdings are constant within each period, use per-share prices and dividends to calculate holding period returns. Additional purchases at a period boundary do not change that period's return. This simplified approach assumes the dividend is included in period-end total return; exact portfolio TWR may need valuation at an earlier external distribution.",
+      "example": "Buy shares at $40, receive $2 per share in dividends during year one, and end year one at $42. Add shares at $42 and sell at $50 after year two with no further dividend. Year one return = 10%; year two = 8/42 ≈ 19.05%. Cumulative linked return = 30.95%; annualized ≈ 14.43%."
+    },
+    {
+      "title": "Money-weighted versus time-weighted",
+      "hook": "Investor timing versus investment performance",
+      "body": "MWRR solves the IRR equation for signed investor cash flows. TWRR links subperiod total returns. MWRR is useful for personal investment experience; TWRR is often preferable for comparing managers when investors control external flows. If the manager controls capital allocation timing, MWRR may also be informative.",
+      "example": "Changing a deposit before a losing year alters personal IRR but does not change the linked strategy returns, provided the strategy's subperiod returns themselves are unchanged. With no external flows, annual MWRR and annualized TWRR coincide under ordinary positive-wealth assumptions."
+    }
+  ],
+  "interactive": "timeWeighted",
+  "formula": "Cumulative TWRR = Π(1 + Rᵢ) − 1; annualized TWRR = [Π(1 + Rᵢ)]^(1/Y) − 1",
+  "symbols": [
+    [
+      "Rᵢ",
+      "Total holding period return of subperiod i, expressed as a decimal"
+    ],
+    [
+      "Π",
+      "Product: multiply each subperiod growth factor"
+    ],
+    [
+      "Y",
+      "Total elapsed time in years"
+    ],
+    [
+      "TWRR",
+      "Time-weighted rate of return"
+    ],
+    [
+      "MWRR",
+      "Money-weighted rate of return (IRR)"
+    ]
+  ],
+  "application": "A portfolio manager can publish flow-neutral linked returns and compare them with a benchmark over the same dates, currency and fee basis. Investors can separately use MWRR to assess their own experience. For exact TWRR, capture valuations at external cash flows; daily or approximate methods require appropriate flow-timing assumptions.",
+  "mistake": "Do not count deposits as performance, count withdrawals as losses, omit dividends or double-count income, add subperiod returns, or annualize using the number of unequal-length subperiods. Report cumulative and annualized figures distinctly.",
+  "flashcards": [
+    [
+      "What does TWRR measure?",
+      "Linked investment performance, removing the direct impact of external cash-flow timing."
+    ],
+    [
+      "How is cumulative TWRR calculated?",
+      "Multiply subperiod growth factors, then subtract one."
+    ],
+    [
+      "How do you annualize cumulative TWRR?",
+      "Raise its growth factor to 1 divided by elapsed years, then subtract one."
+    ],
+    [
+      "Where should a subperiod end?",
+      "Immediately before an external contribution or withdrawal; the next begins after the flow."
+    ],
+    [
+      "TWRR versus MWRR",
+      "TWRR evaluates linked strategy performance; MWRR reflects investor cash-flow timing."
+    ]
+  ],
+  "quiz": {
+    "question": "A portfolio earns 25% in year one, receives an additional deposit at the year boundary, and loses 20% in year two. What is its annualized TWRR?",
+    "options": [
+      "−5%",
+      "0%",
+      "2.5%",
+      "5%"
+    ],
+    "correct": 1,
+    "explanation": "1.25 × 0.80 = 1.00. Cumulative return is 0%, and the annualized rate is also 0%, regardless of the deposit amount."
+  }
+},
+{
   "id": "mit-18642-w1-01",
   "collection": "MIT",
   "courseId": "mit-18642",
