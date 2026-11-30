@@ -1113,4 +1113,721 @@ window.LESSONS = [
     "explanation": "At 10%, $1,000 × 1.10² + $1,000 × 1.10 = $2,310. Equivalently, −1,000 − 1,000/1.10 + 2,310/1.10² = 0."
   }
 }
+,
+{
+  "id": "mit-18642-w1-01",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Introduction to mathematical finance",
+  "description": "Connect mathematical modeling with practical finance and risk.",
+  "minutes": 10,
+  "objective": "Connect mathematical modeling with practical finance and risk.",
+  "interactive": "mitIntro",
+  "sources": [
+    [
+      "Part I transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1VC7-xQiN1AbxqnNnrWE8F4dSO44Baiyd_transcript.pdf"
+    ],
+    [
+      "Part II transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1dSSgPfNjnJiYpzrZbWv3cAB43Ro6KLLl_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Parts I–II; slides 1–5. Position-sizing exercise and workflow are supplemental.",
+  "concepts": [
+    {
+      "title": "What is a quant?",
+      "hook": "Turn a question into a model",
+      "body": "Mathematics and data support financial decisions.",
+      "example": "A trader models the loss from a 10% asset decline instead of relying on intuition."
+    },
+    {
+      "title": "Three modeling tasks",
+      "hook": "Price, risk, strategy",
+      "body": "The lecture connects valuation, risk analysis and systematic decision-making.",
+      "example": "A model can estimate an option value, quantify a portfolio shock, or define a repeatable trading signal."
+    },
+    {
+      "title": "A model is not reality",
+      "hook": "Test assumptions",
+      "body": "Supplement: write assumptions, calculate a prediction, test on unseen data and document failures.",
+      "example": "A $10,000 account with 30% in an asset that falls 10% loses $300 if cash is unchanged."
+    }
+  ],
+  "formula": "Portfolio return = allocation × asset return (cash return assumed zero)",
+  "symbols": [
+    [
+      "allocation",
+      "Fraction invested in risky asset"
+    ],
+    [
+      "asset return",
+      "Price return as a decimal"
+    ]
+  ],
+  "application": "Build a reproducible study journal with a model, test and limitations.",
+  "mistake": "Do not treat a fitted model as a guarantee of future returns.",
+  "flashcards": [
+    [
+      "What is a quant?",
+      "Turn a question into a model: Mathematics and data support financial decisions."
+    ],
+    [
+      "Three modeling tasks",
+      "Price, risk, strategy: The lecture connects valuation, risk analysis and systematic decision-making."
+    ],
+    [
+      "A model is not reality",
+      "Test assumptions: Supplement: write assumptions, calculate a prediction, test on unseen data and document failures."
+    ]
+  ],
+  "quiz": {
+    "question": "A portfolio invests 40% in a stock that falls 15%, with the remainder in unchanged cash. What is the portfolio return?",
+    "options": [
+      "−15%",
+      "−6%",
+      "−9%",
+      "0%"
+    ],
+    "correct": 1,
+    "explanation": "0.4 × −15% = −6%."
+  }
+},
+{
+  "id": "mit-18642-w1-02",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Financial markets, instruments and participants",
+  "description": "Distinguish trading venues, securities and participant objectives.",
+  "minutes": 10,
+  "objective": "Distinguish trading venues, securities and participant objectives.",
+  "interactive": "mitMarkets",
+  "sources": [
+    [
+      "Part II transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1dSSgPfNjnJiYpzrZbWv3cAB43Ro6KLLl_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Part II; slides 6–10. Quote example is original.",
+  "concepts": [
+    {
+      "title": "Venues",
+      "hook": "Where trades meet",
+      "body": "Exchange trading, OTC contracts and electronic networks are different ways of matching transactions.",
+      "example": "A listed share trades on an exchange; a bespoke currency forward may be negotiated OTC."
+    },
+    {
+      "title": "Instruments",
+      "hook": "Ownership, lending and contracts",
+      "body": "Equity gives ownership; bonds represent debt; derivatives depend on underlying variables. Primary issuance differs from subsequent investor-to-investor trading.",
+      "example": "Buying a new bond finances its issuer; buying an existing bond transfers the claim."
+    },
+    {
+      "title": "Participants",
+      "hook": "Different objectives",
+      "body": "Banks, funds, households, central banks and firms participate for different reasons. Hedgers reduce exposures, market makers quote prices, and proprietary traders seek returns.",
+      "example": "An exporter hedges currency exposure; a dealer quotes $99 bid and $101 ask."
+    },
+    {
+      "title": "Market-making risk",
+      "hook": "Spread is not guaranteed profit",
+      "body": "Supplement: execution costs and inventory losses can exceed the quoted spread.",
+      "example": "If both sides execute for 100 shares at $99 and $101, gross spread revenue is $200."
+    }
+  ],
+  "formula": "Spread = ask − bid",
+  "symbols": [
+    [
+      "bid",
+      "Price at which dealer buys"
+    ],
+    [
+      "ask",
+      "Price at which dealer sells"
+    ]
+  ],
+  "application": "Map a trade to the instrument, venue, counterparty and risk before designing a model.",
+  "mistake": "Do not equate a bond with a riskless investment or a market maker with risk-free profit.",
+  "flashcards": [
+    [
+      "Venues",
+      "Where trades meet: Exchange trading, OTC contracts and electronic networks are different ways of matching transactions."
+    ],
+    [
+      "Instruments",
+      "Ownership, lending and contracts: Equity gives ownership; bonds represent debt; derivatives depend on underlying variables. Primary issuance differs from subsequent investor-to-investor trading."
+    ],
+    [
+      "Participants",
+      "Different objectives: Banks, funds, households, central banks and firms participate for different reasons. Hedgers reduce exposures, market makers quote prices, and proprietary traders seek returns."
+    ],
+    [
+      "Market-making risk",
+      "Spread is not guaranteed profit: Supplement: execution costs and inventory losses can exceed the quoted spread."
+    ]
+  ],
+  "quiz": {
+    "question": "Which participant primarily reduces an existing exposure?",
+    "options": [
+      "Hedger",
+      "Market maker",
+      "Speculator",
+      "Exchange"
+    ],
+    "correct": 0,
+    "explanation": "A hedger offsets an existing exposure."
+  }
+},
+{
+  "id": "mit-18642-w1-03",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Investment strategies and the investment game",
+  "description": "Compare strategy design choices and compute a gain-loss score.",
+  "minutes": 10,
+  "objective": "Compare strategy design choices and compute a gain-loss score.",
+  "interactive": "mitStrategy",
+  "sources": [
+    [
+      "Part II transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1dSSgPfNjnJiYpzrZbWv3cAB43Ro6KLLl_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ],
+    [
+      "Official investment game",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/investment-game/"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Part II; slides 11–17 and official game. Four-day example is original; no real-money trading required.",
+  "concepts": [
+    {
+      "title": "Strategy dimensions",
+      "hook": "Choose the rules of the game",
+      "body": "The lecture contrasts direct and external investing, public and private markets, active and passive management, discretionary and systematic methods, trend and reversal approaches.",
+      "example": "A systematic trend rule buys on an upward signal; a reversal rule tests for a rebound after a decline."
+    },
+    {
+      "title": "Evidence and objectives",
+      "hook": "Define a testable edge",
+      "body": "Market efficiency and behavioral finance motivate different explanations for patterns. A strategy must fit its constraints.",
+      "example": "Supplement: specify a holding horizon and test a rule on previously unseen observations."
+    },
+    {
+      "title": "Investment game",
+      "hook": "Track daily P&L",
+      "body": "The MIT exercise uses hypothetical capital and records daily gains and losses, then computes a normalized gain-loss score.",
+      "example": "Original daily P&L: +300, −150, +200, −100. G=500; L=250; net=250; score=1/3."
+    }
+  ],
+  "formula": "Score = (G − L)/(G + L)",
+  "symbols": [
+    [
+      "G",
+      "Sum of positive daily P&L"
+    ],
+    [
+      "L",
+      "Absolute sum of negative daily P&L"
+    ]
+  ],
+  "application": "Keep a paper-trading spreadsheet with date, price, position, daily dollar and percentage P&L and final score. Use historical data for a self-study run; original course dates were in 2024.",
+  "mistake": "A gain-loss score ignores sequence and is undefined when G+L=0. It does not replace drawdown analysis.",
+  "flashcards": [
+    [
+      "Strategy dimensions",
+      "Choose the rules of the game: The lecture contrasts direct and external investing, public and private markets, active and passive management, discretionary and systematic methods, trend and reversal approaches."
+    ],
+    [
+      "Evidence and objectives",
+      "Define a testable edge: Market efficiency and behavioral finance motivate different explanations for patterns. A strategy must fit its constraints."
+    ],
+    [
+      "Investment game",
+      "Track daily P&L: The MIT exercise uses hypothetical capital and records daily gains and losses, then computes a normalized gain-loss score."
+    ]
+  ],
+  "quiz": {
+    "question": "Gross gains are $900 and gross losses are $300. What is the score?",
+    "options": [
+      "0.25",
+      "0.50",
+      "0.75",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "(900−300)/(900+300)=0.5."
+  }
+},
+{
+  "id": "mit-18642-w1-04",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Compounding and discounting",
+  "description": "Understand growth factors, continuous compounding and present value.",
+  "minutes": 10,
+  "objective": "Understand growth factors, continuous compounding and present value.",
+  "interactive": "mitCompound",
+  "sources": [
+    [
+      "Part III transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1GIxB75tCxThFu_KysMDemDijwFPdEN14_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Part III; slide 19. Numerical examples and notation bridge are original.",
+  "concepts": [
+    {
+      "title": "Discrete compounding",
+      "hook": "Interest earns interest",
+      "body": "With nominal annual rate r and m compounding periods each year, use the per-period rate r/m.",
+      "example": "$1,000 at 8% compounded twice annually for one year becomes 1000×1.04²=$1,081.60."
+    },
+    {
+      "title": "Continuous compounding",
+      "hook": "The limit as frequency grows",
+      "body": "As m increases without bound, the growth factor approaches exp(rt). The constant e is about 2.71828.",
+      "example": "At 8% over one year, 1000×exp(0.08)≈$1,083.29."
+    },
+    {
+      "title": "Discounting",
+      "hook": "Reverse the growth",
+      "body": "Discounting converts a future certain cash payment into its present value; the lecture motivates it using no-arbitrage reasoning.",
+      "example": "A certain $1,080 due in one year has present value $1,000 at an effective annual rate of 8%."
+    }
+  ],
+  "formula": "FV = PV(1+r/m)^(mt); continuous FV = PV exp(rt); annual PV = FV/(1+r)^t",
+  "symbols": [
+    [
+      "r",
+      "Nominal annual rate (decimal)"
+    ],
+    [
+      "m",
+      "Compounding periods per year"
+    ],
+    [
+      "t",
+      "Years"
+    ],
+    [
+      "e",
+      "Base of natural exponential"
+    ]
+  ],
+  "application": "Compare growth conventions before comparing quoted interest rates.",
+  "mistake": "Do not use 8 instead of 0.08, or compare continuous and effective annual rates as if identical.",
+  "flashcards": [
+    [
+      "Discrete compounding",
+      "Interest earns interest: With nominal annual rate r and m compounding periods each year, use the per-period rate r/m."
+    ],
+    [
+      "Continuous compounding",
+      "The limit as frequency grows: As m increases without bound, the growth factor approaches exp(rt). The constant e is about 2.71828."
+    ],
+    [
+      "Discounting",
+      "Reverse the growth: Discounting converts a future certain cash payment into its present value; the lecture motivates it using no-arbitrage reasoning."
+    ]
+  ],
+  "quiz": {
+    "question": "What is $1,210 due in two years worth at a 10% effective annual discount rate?",
+    "options": [
+      "$1,100",
+      "$1,000",
+      "$1,210",
+      "$990"
+    ],
+    "correct": 1,
+    "explanation": "1210/1.10²=1000."
+  }
+},
+{
+  "id": "mit-18642-w1-05",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Bond pricing and yield",
+  "description": "Value fixed cash flows and understand the inverse price-yield relationship.",
+  "minutes": 10,
+  "objective": "Value fixed cash flows and understand the inverse price-yield relationship.",
+  "interactive": "mitBond",
+  "sources": [
+    [
+      "Part III transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1GIxB75tCxThFu_KysMDemDijwFPdEN14_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Part III; slides 20–22. Annual fixed-coupon examples are original.",
+  "concepts": [
+    {
+      "title": "Zero-coupon bond",
+      "hook": "One future payment",
+      "body": "Discount the maturity payment using the yield for its term.",
+      "example": "$1,000 due in two years discounted at 5% is worth $907.03."
+    },
+    {
+      "title": "Coupon bond",
+      "hook": "Several future payments",
+      "body": "Add the present value of each coupon and the principal repayment.",
+      "example": "A two-year $1,000 bond with $50 annual coupons at 5% yield has price 50/1.05+1050/1.05²=$1,000."
+    },
+    {
+      "title": "Yield to maturity",
+      "hook": "Solve price for the discount rate",
+      "body": "Yield is the single rate that matches the discounted promised cash flows to market price; coupon bond yields usually require a numerical solver.",
+      "example": "For fixed positive cash flows, increasing the yield from 5% to 6% makes the same two-year bond worth about $981.67."
+    }
+  ],
+  "formula": "P = Σ C/(1+y)^t + N/(1+y)^T",
+  "symbols": [
+    [
+      "P",
+      "Bond price"
+    ],
+    [
+      "C",
+      "Annual coupon cash payment"
+    ],
+    [
+      "N",
+      "Face value"
+    ],
+    [
+      "y",
+      "Annual effective yield"
+    ],
+    [
+      "T",
+      "Years to maturity"
+    ]
+  ],
+  "application": "Separate coupon rate, market price and yield when comparing fixed-income securities.",
+  "mistake": "Yield to maturity is not a guaranteed realized return if default, sale before maturity or different reinvestment rates occur.",
+  "flashcards": [
+    [
+      "Zero-coupon bond",
+      "One future payment: Discount the maturity payment using the yield for its term."
+    ],
+    [
+      "Coupon bond",
+      "Several future payments: Add the present value of each coupon and the principal repayment."
+    ],
+    [
+      "Yield to maturity",
+      "Solve price for the discount rate: Yield is the single rate that matches the discounted promised cash flows to market price; coupon bond yields usually require a numerical solver."
+    ]
+  ],
+  "quiz": {
+    "question": "An option-free fixed-coupon bond is at par. Its yield rises above its coupon rate. What happens to the price?",
+    "options": [
+      "Above par",
+      "Below par",
+      "Unchanged",
+      "Impossible to determine"
+    ],
+    "correct": 1,
+    "explanation": "The higher discount rate reduces the present value of fixed cash flows."
+  }
+},
+{
+  "id": "mit-18642-w1-06",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Yield curves and forward rates",
+  "description": "Read maturity-dependent rates and derive an implied future-period rate.",
+  "minutes": 10,
+  "objective": "Read maturity-dependent rates and derive an implied future-period rate.",
+  "interactive": "mitCurve",
+  "sources": [
+    [
+      "Part III transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1GIxB75tCxThFu_KysMDemDijwFPdEN14_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Part III; slides 23 and 25. Numerical spot-rate example is supplemental.",
+  "concepts": [
+    {
+      "title": "Term structure",
+      "hook": "Rates vary by maturity",
+      "body": "A yield curve describes yields across maturities. Inversion is a possible economic signal, not certainty.",
+      "example": "An illustrative 1-year rate of 5% and 10-year rate of 3% gives a downward-sloping comparison."
+    },
+    {
+      "title": "Discount factors",
+      "hook": "Price today of a future unit",
+      "body": "For annual spot yield s(t), D(t)=(1+s(t))^(−t).",
+      "example": "With one-year spot 4% and two-year spot 5%, D(1)=1/1.04 and D(2)=1/1.05²."
+    },
+    {
+      "title": "Forward rate",
+      "hook": "A rate implied today for a future period",
+      "body": "The slide's forward-period growth factor equals the ratio of discount factors. For a one-year forward period this is also the annual effective forward rate.",
+      "example": "Starting one year from now: f=1.05²/1.04−1≈6.01%."
+    }
+  ],
+  "formula": "F(t,T) = D(t)/D(T) − 1 (effective return over the interval)",
+  "symbols": [
+    [
+      "D(t)",
+      "Discount factor to start date"
+    ],
+    [
+      "D(T)",
+      "Discount factor to end date"
+    ],
+    [
+      "F(t,T)",
+      "Implied effective forward-period rate"
+    ]
+  ],
+  "application": "Use spot discount factors to price cash flows at their respective maturities. Bootstrapping is introduced in the source and developed later.",
+  "mistake": "Do not assume every quoted bond yield is a spot rate, or that a forward rate predicts the realized rate.",
+  "flashcards": [
+    [
+      "Term structure",
+      "Rates vary by maturity: A yield curve describes yields across maturities. Inversion is a possible economic signal, not certainty."
+    ],
+    [
+      "Discount factors",
+      "Price today of a future unit: For annual spot yield s(t), D(t)=(1+s(t))^(−t)."
+    ],
+    [
+      "Forward rate",
+      "A rate implied today for a future period: The slide's forward-period growth factor equals the ratio of discount factors. For a one-year forward period this is also the annual effective forward rate."
+    ]
+  ],
+  "quiz": {
+    "question": "The one-year spot rate is 4% and two-year spot rate is also 4%. What is the implied one-year forward rate?",
+    "options": [
+      "0%",
+      "2%",
+      "4%",
+      "8%"
+    ],
+    "correct": 2,
+    "explanation": "1.04²/1.04−1=4%."
+  }
+},
+{
+  "id": "mit-18642-w1-07",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Duration and convexity",
+  "description": "Quantify first- and second-order bond sensitivity to yield changes.",
+  "minutes": 10,
+  "objective": "Quantify first- and second-order bond sensitivity to yield changes.",
+  "interactive": "mitDuration",
+  "sources": [
+    [
+      "Part III transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1GIxB75tCxThFu_KysMDemDijwFPdEN14_transcript.pdf"
+    ],
+    [
+      "Lecture 1 slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_1.pdf"
+    ]
+  ],
+  "sourceScope": "Lecture 1 Part III; slide 24. The slide prints a minus sign for convexity; the lab explicitly uses conventional positive normalized second derivative. This is a supplementary clarification.",
+  "concepts": [
+    {
+      "title": "Derivatives",
+      "hook": "Measure change in price",
+      "body": "Supplement: a first derivative is a slope, and a second derivative describes how the slope changes.",
+      "example": "For a zero-coupon bond P=N(1+y)^(-T), dP/dy=−TN(1+y)^(-T−1)."
+    },
+    {
+      "title": "Modified duration",
+      "hook": "Relative price sensitivity",
+      "body": "D=−(1/P)dP/dy. For a small yield move, approximate ΔP/P≈−DΔy.",
+      "example": "A bond with duration 4 loses approximately 2% if yield rises 0.50 percentage points."
+    },
+    {
+      "title": "Convexity",
+      "hook": "Correct for curvature",
+      "body": "Using conventional positive convexity C=(1/P)d²P/dy², include the second-order term 0.5C(Δy)². The source slide's sign differs; the transcript identifies convexity as second-derivative sensitivity.",
+      "example": "For D=4, C=20 and a 1 percentage point yield increase, the approximation is −4%+0.1%=−3.9%."
+    }
+  ],
+  "formula": "ΔP/P ≈ −DΔy + ½C(Δy)^2",
+  "symbols": [
+    [
+      "D",
+      "Modified duration"
+    ],
+    [
+      "C",
+      "Conventional normalized convexity"
+    ],
+    [
+      "Δy",
+      "Yield change in decimal form"
+    ],
+    [
+      "P",
+      "Starting price"
+    ]
+  ],
+  "application": "Stress-test a fixed-income position under yield shifts and compare approximate versus exact repricing.",
+  "mistake": "Do not use a yield change of 1 for 1 percentage point. Duration is local; approximation error grows for large shifts.",
+  "flashcards": [
+    [
+      "Derivatives",
+      "Measure change in price: Supplement: a first derivative is a slope, and a second derivative describes how the slope changes."
+    ],
+    [
+      "Modified duration",
+      "Relative price sensitivity: D=−(1/P)dP/dy. For a small yield move, approximate ΔP/P≈−DΔy."
+    ],
+    [
+      "Convexity",
+      "Correct for curvature: Using conventional positive convexity C=(1/P)d²P/dy², include the second-order term 0.5C(Δy)². The source slide's sign differs; the transcript identifies convexity as second-derivative sensitivity."
+    ]
+  ],
+  "quiz": {
+    "question": "Modified duration is 5. Ignoring convexity, a 0.2 percentage point rise in yield implies approximately what price change?",
+    "options": [
+      "−10%",
+      "−1%",
+      "+1%",
+      "−0.1%"
+    ],
+    "correct": 1,
+    "explanation": "−5×0.002=−0.01."
+  }
+},
+{
+  "id": "mit-18642-w1-08",
+  "collection": "MIT",
+  "courseId": "mit-18642",
+  "course": "18.642 — Topics in Mathematics with Applications in Finance",
+  "subject": "MIT 18.642 · Week 1",
+  "title": "Financial time series with R",
+  "description": "Understand the data-to-analysis workflow and practice calculating returns.",
+  "minutes": 10,
+  "objective": "Understand the data-to-analysis workflow and practice calculating returns.",
+  "interactive": "mitData",
+  "sources": [
+    [
+      "Part I transcript",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/1VC7-xQiN1AbxqnNnrWE8F4dSO44Baiyd_transcript.pdf"
+    ],
+    [
+      "R/RStudio slides",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec01_2.pdf"
+    ],
+    [
+      "Week 1 materials and R files",
+      "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-1/"
+    ]
+  ],
+  "sourceScope": "Part I and the separate R/RStudio PDF; original base-R exercise. Official ZIP and current package installation were not executed or verified.",
+  "concepts": [
+    {
+      "title": "Data sources",
+      "hook": "Collect timestamped observations",
+      "body": "MIT introduces financial and macroeconomic data sources, including Yahoo Finance and FRED, accessed with R packages such as tidyquant.",
+      "example": "For practice, use hypothetical closing prices 100, 105 and 102."
+    },
+    {
+      "title": "Time series return",
+      "hook": "Compare consecutive observations",
+      "body": "Supplement: a simple price return is current close divided by previous close, minus one.",
+      "example": "105/100−1=5%; 102/105−1≈−2.857%. Linked price return is 2%."
+    },
+    {
+      "title": "Reproducible notebook",
+      "hook": "Data, code, output together",
+      "body": "The source introduces R Markdown in RStudio as a way to collect and display data reproducibly.",
+      "example": "Run the original exercise in the lab, then save the code and chart with your observations."
+    },
+    {
+      "title": "Data quality",
+      "hook": "Check assumptions before modeling",
+      "body": "Supplement: verify ordering, missing dates and whether prices include corporate-action adjustments. Financial observations can violate model assumptions.",
+      "example": "A stock split can create a misleading apparent loss if unadjusted price data are used."
+    }
+  ],
+  "formula": "r(t) = P(t)/P(t−1) − 1",
+  "symbols": [
+    [
+      "P(t)",
+      "Price at current date"
+    ],
+    [
+      "P(t−1)",
+      "Previous price"
+    ],
+    [
+      "r(t)",
+      "Simple price return"
+    ]
+  ],
+  "application": "Recreate the exercise in R, then consult the official notebook and use adjusted data where appropriate. Keep data acquisition and cleaning steps documented.",
+  "mistake": "Do not treat a sequence of prices as returns or claim a model is validated from an illustrative three-point sample.",
+  "flashcards": [
+    [
+      "Data sources",
+      "Collect timestamped observations: MIT introduces financial and macroeconomic data sources, including Yahoo Finance and FRED, accessed with R packages such as tidyquant."
+    ],
+    [
+      "Time series return",
+      "Compare consecutive observations: Supplement: a simple price return is current close divided by previous close, minus one."
+    ],
+    [
+      "Reproducible notebook",
+      "Data, code, output together: The source introduces R Markdown in RStudio as a way to collect and display data reproducibly."
+    ],
+    [
+      "Data quality",
+      "Check assumptions before modeling: Supplement: verify ordering, missing dates and whether prices include corporate-action adjustments. Financial observations can violate model assumptions."
+    ]
+  ],
+  "quiz": {
+    "question": "A price moves from 80 to 88. What is its simple price return?",
+    "options": [
+      "8%",
+      "9.09%",
+      "10%",
+      "110%"
+    ],
+    "correct": 2,
+    "explanation": "88/80−1=10%."
+  }
+}
 ];
