@@ -1515,6 +1515,380 @@ window.LESSONS = [
   }
 },
 {
+  "subject": "Quantitative Methods",
+  "id": "qm-018",
+  "title": "Real return and purchasing power",
+  "description": "Adjust nominal returns for inflation and taxes.",
+  "minutes": 8,
+  "objective": "Calculate exact and approximate real returns and distinguish nominal wealth from purchasing power.",
+  "concepts": [
+    {
+      "title": "Purchasing power",
+      "hook": "Money growth is not necessarily real wealth growth",
+      "body": "Nominal return measures money growth; real return measures growth in purchasing power over the same period.",
+      "example": "A $10,000 investment gaining 10% with 6% inflation has ending purchasing power of $11,000/1.06 = $10,377.36."
+    },
+    {
+      "title": "Exact real return",
+      "hook": "Divide growth factors",
+      "body": "Real return = (1 + nominal return)/(1 + inflation) − 1. Nominal return minus inflation is only an approximation.",
+      "example": "A nominal gain of 12% with 5% inflation gives 1.12/1.05 − 1 = 6.67%, not 7%."
+    },
+    {
+      "title": "Negative real return",
+      "hook": "Inflation exceeds nominal growth",
+      "body": "Positive nominal returns can coexist with negative real returns.",
+      "example": "A 2% return with 4% inflation gives 1.02/1.04 − 1 ≈ −1.92%."
+    },
+    {
+      "title": "After-tax real return",
+      "hook": "Deduct taxes before adjusting for inflation",
+      "body": "Calculate after-tax nominal return, then divide its growth factor by the inflation factor. Tax is not simply another inflation rate.",
+      "example": "A 10% nominal return taxed at 20% on gains leaves 8%; with 4% inflation, real return is 1.08/1.04 − 1 ≈ 3.85%."
+    },
+    {
+      "title": "International comparison",
+      "hook": "Match currency and inflation basis",
+      "body": "Local real returns use local inflation. Home-currency returns must incorporate currency movements and the relevant inflation measure.",
+      "example": "A foreign asset can gain purchasing power locally while performing differently for a home-currency investor."
+    }
+  ],
+  "interactive": "realReturn",
+  "formula": "Real return = (1 + nominal return)/(1 + inflation) − 1",
+  "symbols": [
+    [
+      "Rnominal",
+      "Nominal total return"
+    ],
+    [
+      "π",
+      "Inflation over the same period"
+    ],
+    [
+      "Rreal",
+      "Purchasing-power return"
+    ]
+  ],
+  "application": "Compare historical investment growth after inflation. For foreign investments match currency, inflation, time horizon and fee basis.",
+  "mistake": "Do not subtract inflation twice or confuse real risk-free return with the nominal total return in the numerator. Subtraction is approximate.",
+  "flashcards": [
+    [
+      "Real return",
+      "Purchasing-power growth."
+    ],
+    [
+      "Exact formula",
+      "(1 + nominal)/(1 + inflation) − 1."
+    ],
+    [
+      "Approximation",
+      "Nominal minus inflation."
+    ],
+    [
+      "When is real return negative?",
+      "When nominal return is below inflation."
+    ],
+    [
+      "After-tax real return",
+      "Inflation-adjusted after-tax nominal return."
+    ]
+  ],
+  "quiz": {
+    "question": "A portfolio earns 12% while inflation is 5%. What is its exact real return?",
+    "options": [
+      "7%",
+      "6.67%",
+      "17%",
+      "5%"
+    ],
+    "correct": 1,
+    "explanation": "1.12/1.05 − 1 = 6.6667%."
+  }
+},
+{
+  "subject": "Quantitative Methods",
+  "id": "qm-019",
+  "title": "Gross, net and after-tax returns",
+  "description": "Understand fees, taxation and the return ultimately retained.",
+  "minutes": 8,
+  "objective": "Calculate gross-to-net and pre-tax-to-after-tax returns using the specified fee and tax bases.",
+  "concepts": [
+    {
+      "title": "Gross versus net",
+      "hook": "Identify what has been deducted",
+      "body": "Gross return is measured before specified fees; net return is after those fees. Check reporting methodology, as trading costs may already be deducted.",
+      "example": "A $40,000 profit subject to a 10% performance fee leaves $36,000."
+    },
+    {
+      "title": "Management fees",
+      "hook": "Fees on assets differ from fees on profit",
+      "body": "A fee on opening capital reduces the return by that fee rate in a simple one-period model. A performance fee instead applies to eligible profits under the contract.",
+      "example": "On $100,000, a 12% gross gain and a 2% opening-capital fee leave $10,000 profit, or 10%."
+    },
+    {
+      "title": "Pre-tax and after-tax",
+      "hook": "Tax the applicable income",
+      "body": "If the entire positive return is taxable at a flat rate t, after-tax return = pre-tax return × (1−t). In practice, dividends, interest and gains may be taxed differently.",
+      "example": "A 16% taxable return at 25% tax gives 12% after tax."
+    },
+    {
+      "title": "Combine fees, tax and inflation",
+      "hook": "Follow the calculation order",
+      "body": "Under the illustrative model, deduct fees, deduct tax on positive net gain, then adjust the ending growth factor for inflation.",
+      "example": "A 12% gross return less a 2% capital fee leaves 10%; tax of 20% leaves 8%; 4% inflation yields about 3.85% real return."
+    }
+  ],
+  "interactive": "feeReturn",
+  "formula": "Rnet = Rgross − fees/opening capital; Rafter-tax = Rpre-tax × (1−t) under flat-tax assumptions",
+  "symbols": [
+    [
+      "Rgross",
+      "Return before specified fees"
+    ],
+    [
+      "Rnet",
+      "Return after specified fees"
+    ],
+    [
+      "t",
+      "Applicable flat tax rate in the simplified model"
+    ]
+  ],
+  "application": "Compare fund returns using consistent fees, taxation, currency and inflation assumptions. Read the fee agreement before calculating.",
+  "mistake": "Do not apply an asset-based fee to profits or treat a performance fee as a percentage of assets. Actual tax rules and fee timing differ.",
+  "flashcards": [
+    [
+      "Gross return",
+      "Before specified fees."
+    ],
+    [
+      "Net return",
+      "After specified fees."
+    ],
+    [
+      "Performance fee base",
+      "Eligible profits according to the fee agreement."
+    ],
+    [
+      "Flat-tax formula",
+      "Rpre-tax × (1−t), when all gains are taxable at t."
+    ],
+    [
+      "After-tax real return",
+      "Adjust after-tax nominal growth for inflation."
+    ]
+  ],
+  "quiz": {
+    "question": "A $100,000 portfolio earns 12% before a 2% fee on opening capital. With no other fees, what is net return?",
+    "options": [
+      "9.6%",
+      "10%",
+      "11.76%",
+      "14%"
+    ],
+    "correct": 1,
+    "explanation": "Gross profit $12,000 less $2,000 fee = $10,000, or 10%."
+  }
+},
+{
+  "subject": "Quantitative Methods",
+  "id": "qm-020",
+  "title": "Leveraged return",
+  "description": "Measure the return on equity when investments are financed by borrowing.",
+  "minutes": 10,
+  "objective": "Calculate leveraged equity returns and distinguish debt-to-assets, debt-to-equity and assets-to-equity ratios.",
+  "concepts": [
+    {
+      "title": "Leverage",
+      "hook": "Invest more than your own capital",
+      "body": "Borrowing increases asset exposure relative to initial equity. Financing costs reduce the profit available to equity investors; leverage magnifies both gains and losses.",
+      "example": "$8,000 equity plus $4,000 debt finances $12,000 of assets."
+    },
+    {
+      "title": "Return on equity",
+      "hook": "Asset profit less interest, divided by equity",
+      "body": "RL = [RP(E+B)−B rD]/E = RP + (B/E)(RP−rD). Rates refer to the same period.",
+      "example": "With $8,000 equity, $4,000 debt, 10% asset return and 4% borrowing cost, equity profit = $1,200−$160 = $1,040, or 13%."
+    },
+    {
+      "title": "Debt percentage versus leverage",
+      "hook": "Check the denominator",
+      "body": "Debt/assets = B/(E+B), debt/equity = B/E, and asset leverage = (E+B)/E.",
+      "example": "Debt finances 40% of assets. Equity finances 60%; debt/equity = 40/60 = 0.6667; assets/equity = 1.6667×."
+    },
+    {
+      "title": "When does leverage help?",
+      "hook": "Compare asset return to borrowing cost",
+      "body": "For positive debt, leverage increases equity return relative to unleveraged asset return only when asset return exceeds borrowing cost. The break-even equity return of zero is a separate threshold.",
+      "example": "If asset return equals borrowing cost at 5%, equity return also equals 5%, regardless of debt ratio in this model."
+    },
+    {
+      "title": "Downside and liquidation",
+      "hook": "Losses can exceed equity",
+      "body": "A static loan-funded model can produce losses greater than initial equity. Real trading may face margin calls, forced liquidation, changing financing costs, nonlinear derivatives exposures and other risks.",
+      "example": "At 5× asset/equity leverage and 0% borrowing cost, a 20% asset loss exhausts opening equity."
+    }
+  ],
+  "interactive": "leveragedReturn",
+  "formula": "RL = RP + (B/E)(RP − rD) = [RP(E+B) − B rD]/E",
+  "symbols": [
+    [
+      "RL",
+      "Return on initial equity"
+    ],
+    [
+      "RP",
+      "Return on total invested assets before borrowing costs"
+    ],
+    [
+      "B",
+      "Initial debt"
+    ],
+    [
+      "E",
+      "Initial equity"
+    ],
+    [
+      "rD",
+      "Borrowing cost per period"
+    ]
+  ],
+  "application": "Analyze borrowing costs, equity exposure and stress scenarios before evaluating leveraged results. Derivative financing and margin arrangements may require different models.",
+  "mistake": "Do not substitute debt/assets for debt/equity. Do not ignore interest or treat leverage as guaranteed extra profit.",
+  "flashcards": [
+    [
+      "Leveraged return",
+      "Asset profit less financing costs, divided by initial equity."
+    ],
+    [
+      "Debt/equity",
+      "Debt divided by equity."
+    ],
+    [
+      "Assets/equity",
+      "1 + debt/equity."
+    ],
+    [
+      "When does leverage improve return?",
+      "When asset return exceeds borrowing cost, in the static model."
+    ],
+    [
+      "Can equity losses exceed 100%?",
+      "Yes, in the loan model; margin rules may liquidate positions earlier."
+    ]
+  ],
+  "quiz": {
+    "question": "A portfolio has $60,000 equity and $30,000 debt. Assets return 8% and debt costs 4%. What is leveraged equity return?",
+    "options": [
+      "8%",
+      "10%",
+      "12%",
+      "6%"
+    ],
+    "correct": 1,
+    "explanation": "8% + (30,000/60,000)(8%−4%) = 10%."
+  }
+},
+{
+  "subject": "Quantitative Methods",
+  "id": "qm-021",
+  "title": "Rates and Returns — module review",
+  "description": "Review all five learning outcomes, choose the right return measure, and test your knowledge.",
+  "minutes": 15,
+  "objective": "Consolidate interest rates, return measurement over time, money- and time-weighted returns, annualization and log returns, and fee-, inflation- and leverage-adjusted measures.",
+  "concepts": [
+    {
+      "title": "LOS 1 — Interpret interest rates",
+      "hook": "Required return, discount rate, opportunity cost",
+      "body": "An interest rate can represent an investment hurdle, a present-value discount rate, or the return forgone on an alternative. The additive decomposition approximates a real risk-free rate plus inflation, default, liquidity and maturity premiums.",
+      "example": "A nominal risk-free growth factor can be modeled as (1+real risk-free rate)(1+expected inflation)."
+    },
+    {
+      "title": "LOS 2 — Measure return over time",
+      "hook": "Choose the mean for the question",
+      "body": "HPR measures total gain including income. Arithmetic means describe average observations; geometric means describe compounded growth; harmonic means handle suitable positive ratios. Trimmed means delete tails; winsorized means cap tails.",
+      "example": "A gain of 25% followed by a loss of 20% gives zero cumulative return despite a 2.5% arithmetic average."
+    },
+    {
+      "title": "LOS 3 — Evaluate portfolio returns",
+      "hook": "Investor experience versus manager performance",
+      "body": "MWRR is investor cash-flow IRR; TWRR links subperiod returns across external flow boundaries. Annualize both consistently for comparison.",
+      "example": "A deposit changes the money-weighted return but not the direct time-weighted measurement when the underlying subperiod returns stay fixed."
+    },
+    {
+      "title": "LOS 4 — Annualization and log returns",
+      "hook": "Use exponents and logarithms",
+      "body": "Annualize a holding-period return with exponent 1/Y. Convert simple returns to ln(1+R); consecutive log returns add and exp(sum)−1 recovers cumulative simple return.",
+      "example": "21% over two years annualizes to 10%; consecutive log returns of 0.03 and −0.01 sum to 0.02."
+    },
+    {
+      "title": "LOS 5 — Major return measures",
+      "hook": "Account for fees, taxes, inflation and borrowing",
+      "body": "Net returns deduct specified fees. After-tax returns deduct applicable tax. Real returns divide nominal growth by inflation growth. Leveraged equity returns deduct debt financing costs before dividing by equity.",
+      "example": "10% nominal with 5% inflation gives 4.76% real; 8% asset return with debt/equity 0.5 and 4% borrowing cost gives 10% equity return."
+    }
+  ],
+  "interactive": "ratesReview",
+  "formula": "HPR = (P1−P0+income)/P0; TWRR = Π(1+Rᵢ)−1; IRR: Σ CFₜ/(1+r)ᵗ=0; annual = (1+R)^(1/Y)−1; log = ln(1+R)",
+  "symbols": [
+    [
+      "HPR",
+      "Holding-period return"
+    ],
+    [
+      "IRR",
+      "Internal rate of return"
+    ],
+    [
+      "TWRR",
+      "Time-weighted return"
+    ],
+    [
+      "Y",
+      "Elapsed years"
+    ],
+    [
+      "CFₜ",
+      "Investor cash flow at time t"
+    ]
+  ],
+  "application": "Choose the return measure based on the question, not whichever metric looks most favorable. Keep assumptions, timing, currency and fees consistent.",
+  "mistake": "Do not confuse cumulative and annualized returns, ignore external flows, combine inconsistent fee or inflation bases, or treat leverage as risk-free.",
+  "flashcards": [
+    [
+      "LOS 1",
+      "Interpret rates and risk premiums."
+    ],
+    [
+      "LOS 2",
+      "Select and calculate the appropriate mean or holding-period return."
+    ],
+    [
+      "LOS 3",
+      "MWRR for investor experience; TWRR for flow-neutral strategy performance."
+    ],
+    [
+      "LOS 4",
+      "Annualize using elapsed time; add log returns across time."
+    ],
+    [
+      "LOS 5",
+      "Account for fees, tax, inflation and leverage."
+    ]
+  ],
+  "quiz": {
+    "question": "Which measure is most suitable to compare fund managers when investors control contributions and withdrawals?",
+    "options": [
+      "Cash profit",
+      "Money-weighted return",
+      "Time-weighted return",
+      "Harmonic mean"
+    ],
+    "correct": 2,
+    "explanation": "TWRR removes the direct effect of external cash-flow timing."
+  }
+},
+{
   "id": "mit-18642-w1-01",
   "collection": "MIT",
   "courseId": "mit-18642",
