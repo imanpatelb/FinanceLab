@@ -4,7 +4,7 @@ A lightweight, interactive personal learning studio. No build step, server, API 
 
 ## Run locally
 
-Download or clone this repository, then open index.html in a browser. The application loads its lessons, styling and logic from the three adjacent files.
+Download or clone this repository, then open index.html in a browser. The application loads its lessons, styling and logic from the adjacent browser assets.
 
 ## Publish with GitHub Pages
 
@@ -22,3 +22,7 @@ Progress, bookmarks, theme and last lesson are saved locally in each browser, no
 - Components of an interest rate
 
 Deployment test 1.0
+
+## Visual mathematics lesson template
+Pre-algebra's original concise rules remain in `prealgebra.js`; the richer learning layer is in `math-visual-data.js`, rendered by `math-visual.js`. For future mathematics lessons, add an entry keyed by the stable lesson ID, then match each concept by its exact title. Each concept has feel (intuitive meaning), visual (diagram model), why (reason), traditional (prompt and worked explanation), real (realistic illustrative prompt and worked explanation), and remember (short memory cue). The existing concept body is the formal reference, and its example is the foundational example. Include three independent practice questions with level, prompt, hint and separately revealable answer. Diagram kinds: flow, table, bars, grid, numberline, tree, inequalities, plot. Extend diagram rendering when needed; use meaningful units, shared scales and accessible labels, not decoration. Keep quick reference mode concise; include real-world assumptions and avoid treating hypothetical finance scenarios as live data. Use stable IDs so existing bookmarks and completion records remain intact.
+Cloudflare's `.assetsignore` is an explicit allowlist: add any new browser asset there and load scripts in dependency order in `index.html`.
