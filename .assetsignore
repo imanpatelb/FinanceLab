@@ -1,6 +1,7 @@
-# Publish only the four intended browser assets. Everything else remains excluded.
+# Publish only the intended browser assets. Everything else remains excluded.
 /*
 !/index.html
 !/style.css
 !/lessons.js
 !/app.js
+!/prealgebra.js
