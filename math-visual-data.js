@@ -1,4 +1,4 @@
-// Original visual learning material. Sources refer to topic coverage, not reproduced text.
+// Original visual learning notes and worked methods.
 window.MATH_VISUAL_DATA = {
   "pa-01": {
     "concepts": {
@@ -36,7 +36,18 @@ window.MATH_VISUAL_DATA = {
           "Budget check: 19 notebooks at ₹48 each",
           "20 × ₹50 ≈ ₹1,000; exact ₹912. The estimate is a sanity check, not an invoice."
         ],
-        "remember": "Place tells value; estimate before trusting a result."
+        "remember": "Place tells value; estimate before trusting a result.",
+        "source": "Goldman §1.6; Blitzer P.1",
+        "steps": [
+          "Round 27.486 to hundredths.",
+          "Keep 27.48; first discarded digit 6.",
+          "Result 27.49."
+        ],
+        "trap": "Do not round intermediate results repeatedly unless a required convention demands it.",
+        "extra": [
+          "Estimate an invoice",
+          "39×₹102≈40×₹100=₹4,000; exact amount ₹3,978."
+        ]
       },
       "Powers": {
         "feel": "An exponent counts repeated factors, like growth branching at each step.",
@@ -191,7 +202,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Membership is about an item; subset is about a collection.",
         "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "A={0,2,4}.",
+          "0∈A, but {0}⊆A.",
+          "∅⊆A and A⊆A; A is not a proper subset of itself."
+        ],
+        "trap": "The braces turn an element into a set; ∅ has no elements, whereas {∅} has one.",
+        "extra": [
+          "Set-builder translation",
+          "{x∈ℤ: −2≤x<2}={−2,−1,0,1}."
+        ]
       },
       "Set union and intersection": {
         "feel": "Imagine two filters on a list: OR keeps either match; AND keeps only shared matches.",
@@ -274,7 +295,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Every integer is rational; not every real number is rational.",
         "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; Goldman §5.1",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "√16=4 → natural, whole, integer, rational, real.",
+          "−12/4=−3 → integer, rational, real.",
+          "√12=2√3 → irrational, real."
+        ],
+        "trap": "A radical is not automatically irrational; a fraction is not automatically noninteger.",
+        "extra": [
+          "Classify 0.121212…",
+          "Repeating decimal: rational, not integer."
+        ]
       }
     },
     "exercises": [
@@ -301,6 +332,12 @@ window.MATH_VISUAL_DATA = {
         "Classify 0, −5, 7/9, √7; write {2,4,6} in set-builder form.",
         "A rational is p/q; distinguish elements and subsets.",
         "0 whole/integer/rational/real; −5 integer/rational/real; 7/9 rational/real; √7 irrational/real. {x∈ℤ: 2≤x≤6 and x even}."
+      ],
+      [
+        "Extended practice",
+        "Classify √49, −8/4, 0.1010010001… (with progressively longer zero blocks).",
+        "Simplify and check whether the decimal eventually repeats.",
+        "7 natural/whole/integer/rational/real; −2 integer/rational/real; last irrational/real."
       ]
     ]
   },
@@ -326,7 +363,18 @@ window.MATH_VISUAL_DATA = {
           "Three deliveries each have ₹80 goods and ₹15 fee, plus one ₹20 charge",
           "3(80+15)+20 = ₹305; adding the fee only once gives the wrong bill."
         ],
-        "remember": "Group → powers → ×/÷ → +/−."
+        "remember": "Group → powers → ×/÷ → +/−.",
+        "source": "Blitzer P.1 printed p. 3; Goldman §1.7",
+        "steps": [
+          "(18−2³)/(2+3)",
+          "=(18−8)/(5)",
+          "=10/5=2."
+        ],
+        "trap": "Do not apply the denominator only to the last term of the numerator.",
+        "extra": [
+          "Evaluate 20−12÷3×2",
+          "20−4×2=12; equal-priority operations go left to right."
+        ]
       },
       "Commutative and associative laws": {
         "feel": "Rearranging identical pieces leaves the total unchanged.",
@@ -470,7 +518,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "An operation must be legal in the chosen number system.",
         "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "0=(1−1)a",
+          "=a+(−1)a",
+          "Thus (−1)a=−a."
+        ],
+        "trap": "A negative sign in front of a variable does not tell you the sign of its value.",
+        "extra": [
+          "If a=−8, find −a",
+          "8."
+        ]
       },
       "Integer exponent laws": {
         "feel": "Powers are counts of repeated multiplication; cancelling repeated factors subtracts their counts.",
@@ -493,7 +551,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Same base: multiply → add exponents; divide → subtract; power of power → multiply.",
         "source": "Kaufmann–Schwitters §0.2; Kaufmann §1.2; Blitzer §P.2",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(6x²y⁻³)/(3x⁻¹y²)",
+          "=(6/3)x^(2−(−1))y^(−3−2)",
+          "=2x³/y⁵, x,y≠0."
+        ],
+        "trap": "Never add exponents when adding terms; x²+x³ is not x⁵.",
+        "extra": [
+          "Simplify (−2a²b⁻¹)³",
+          "−8a⁶/b³, b≠0."
+        ]
       }
     },
     "exercises": [
@@ -520,6 +588,12 @@ window.MATH_VISUAL_DATA = {
         "Simplify (2a⁻³ b²)²/(4a⁻¹ b), a,b≠0.",
         "Use product, quotient and power laws.",
         "b³/a⁵."
+      ],
+      [
+        "Extended practice",
+        "Evaluate (25−3²)/(2+2) and simplify (a⁻²b³)⁻² for a,b≠0.",
+        "Treat the fraction bar as grouping; power of a power.",
+        "4; a⁴/b⁶."
       ]
     ]
   },
@@ -621,7 +695,18 @@ window.MATH_VISUAL_DATA = {
           "A function fee(n)=25+2n models an API bill in rupees",
           "For 150 requests, fee(150)=₹325 under this hypothetical pricing."
         ],
-        "remember": "Substitute with parentheses, then evaluate."
+        "remember": "Substitute with parentheses, then evaluate.",
+        "source": "Blitzer P.1; Kaufmann–Schwitters §0.1",
+        "steps": [
+          "For a=−2, b=3, evaluate (a−b)²/(b+2).",
+          "=(-2−3)²/(3+2)",
+          "=25/5=5."
+        ],
+        "trap": "Substitute the entire signed value inside parentheses.",
+        "extra": [
+          "Undefined input",
+          "f(t)=10/(t−4) cannot be evaluated at t=4."
+        ]
       },
       "Volume": {
         "feel": "Volume is stacking layers of area, like layers of cubes in a box.",
@@ -723,7 +808,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Every term times every term; then collect.",
         "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(3x²−2x+1)−(x²+5x−4)",
+          "=3x²−2x+1−x²−5x+4",
+          "=2x²−7x+5."
+        ],
+        "trap": "FOIL works only for two binomials; general distribution works for every polynomial.",
+        "extra": [
+          "Divide (12x⁴−8x²+4x)/(4x)",
+          "3x³−2x+1, x≠0."
+        ]
       },
       "Special products and Pascal's triangle": {
         "feel": "Squaring a sum creates two squares and two cross-rectangles. The cross terms are real pieces, not optional extras.",
@@ -758,7 +853,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "A square of a sum has cross terms.",
         "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5; binomial expansion emphasized in Kaufmann.",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(x−2)³",
+          "=x³+3x²(−2)+3x(−2)²+(−2)³",
+          "=x³−6x²+12x−8."
+        ],
+        "trap": "A cube of a difference alternates signs; (a−b)³≠a³−b³.",
+        "extra": [
+          "Expand (x+1)⁴",
+          "x⁴+4x³+6x²+4x+1."
+        ]
       },
       "Geometry reference: area, volume and surface area": {
         "feel": "Area counts flat coverage, volume counts stacked layers, and surface area counts the wrapping material.",
@@ -823,6 +928,152 @@ window.MATH_VISUAL_DATA = {
         "remember": "Leading term first; verify quotient times divisor plus remainder.",
         "source": "Goldman §6.5; Blitzer §P.5 fractional powers; college main polynomial division chapters.",
         "priority": "Mixed: fractional-power factoring is core in Blitzer P.5; long division is a preview"
+      },
+      "Polygons, polyhedra and angle sums": {
+        "feel": "A polygon is a boundary; a polyhedron is a solid made of flat boundaries.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Shape",
+              "Vertices",
+              "Edges",
+              "Faces"
+            ],
+            [
+              "Tetrahedron",
+              "4",
+              "6",
+              "4"
+            ],
+            [
+              "Cube",
+              "8",
+              "12",
+              "6"
+            ],
+            [
+              "Octahedron",
+              "6",
+              "12",
+              "8"
+            ]
+          ]
+        },
+        "why": "Each diagonal connects two nonadjacent vertices, so count n(n−3) ordered pairs and divide by two. Splitting a convex n-gon into n−2 triangles yields the angle sum.",
+        "traditional": [
+          "Find diagonals of an octagon",
+          "8×5/2=20."
+        ],
+        "real": [
+          "Computer graphics",
+          "A cube mesh has 8 vertices, 12 edges and 6 quadrilateral faces; Euler's relation checks the basic topology."
+        ],
+        "remember": "Count the structure, not just the shape.",
+        "source": "Goldman §§8.1–8.2 printed pp. 205–213",
+        "priority": "Geometry enrichment",
+        "steps": [
+          "n=8",
+          "Interior sum=(8−2)180=1080°.",
+          "Regular interior angle=135°; exterior turn=45°."
+        ],
+        "trap": "Euler's relation here applies to convex polyhedra, not arbitrary meshes with holes."
+      },
+      "Triangles, quadrilaterals and angle measurement": {
+        "feel": "Shapes can belong to more than one family, just like number sets.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Shape",
+              "Key condition"
+            ],
+            [
+              "Parallelogram",
+              "Two pairs parallel sides"
+            ],
+            [
+              "Rectangle",
+              "Four right angles"
+            ],
+            [
+              "Rhombus",
+              "Four equal sides"
+            ],
+            [
+              "Square",
+              "Four right angles and equal sides"
+            ]
+          ]
+        },
+        "why": "Angle and side constraints define the family; satisfying multiple constraints creates overlapping categories.",
+        "traditional": [
+          "Convert 12°30′36″ to decimal degrees",
+          "12+30/60+36/3600=12.51°."
+        ],
+        "real": [
+          "CAD drawing",
+          "A rectangular panel with equal side lengths is a square; software can preserve both parallelism and right-angle constraints."
+        ],
+        "remember": "Classify by properties, not appearance.",
+        "source": "Goldman §8.2 printed pp. 210–213",
+        "priority": "Geometry enrichment",
+        "steps": [
+          "Triangle angles 35° and 65°.",
+          "Third=180−35−65=80°.",
+          "All acute; angle measures all distinct, so scalene."
+        ],
+        "trap": "A straight angle is not obtuse; a full turn is not an obtuse angle."
+      },
+      "Compare mathematical models against observations": {
+        "feel": "A model is a map of a relationship, not the world itself.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Period",
+              "Observed",
+              "Model 80+12t",
+              "Difference"
+            ],
+            [
+              "1",
+              "90",
+              "92",
+              "−2"
+            ],
+            [
+              "2",
+              "110",
+              "104",
+              "6"
+            ],
+            [
+              "3",
+              "115",
+              "116",
+              "−1"
+            ]
+          ]
+        },
+        "why": "Comparing predictions with observations reveals where a formula works or misses; a model may be useful even when imperfect.",
+        "traditional": [
+          "Compare models 10+3t and 9+4t at t=4 when observed=24",
+          "Predictions 22 and 25; second is closer at that observation."
+        ],
+        "real": [
+          "Trading research",
+          "A cost model predicts ₹104 and realized execution cost is ₹110; the ₹6 residual may reflect omitted slippage."
+        ],
+        "remember": "Define, evaluate, compare, qualify.",
+        "source": "Blitzer P.1 printed pp. 3–4 and Chapter P review",
+        "priority": "Core modelling practice",
+        "steps": [
+          "Identify t and its time origin.",
+          "Substitute the correct t.",
+          "Compute observed minus predicted; interpret in original units."
+        ],
+        "trap": "One accurate prediction does not establish that the model is reliable."
       }
     },
     "exercises": [
@@ -849,6 +1100,18 @@ window.MATH_VISUAL_DATA = {
         "Expand (2x−5)² and (x−3)(x²+3x+9).",
         "Use cross terms and difference of cubes.",
         "4x²−20x+25; x³−27."
+      ],
+      [
+        "Extended practice",
+        "Subtract (2x²−3x+7) from (5x²+x−1). Expand (2x+1)³.",
+        "Distribute the subtraction sign and use cube cross terms.",
+        "3x²+4x−8; 8x³+12x²+6x+1."
+      ],
+      [
+        "Extended practice",
+        "A regular decagon: find the interior-angle sum, each exterior turn and number of diagonals.",
+        "Use n=10 in the three formulas.",
+        "1440°, 36°, 35 diagonals."
       ]
     ]
   },
@@ -1032,7 +1295,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Check the original equation, especially after clearing denominators.",
         "source": "Goldman §§3.2, 5.3–5.7; rational expressions in all college reviews; Blitzer §1.2.",
-        "priority": "Essential bridge practice"
+        "priority": "Essential bridge practice",
+        "steps": [
+          "(2x−1)/3 + x/2 = 4",
+          "Multiply every term by 6: 2(2x−1)+3x=24.",
+          "7x−2=24 ⇒ x=26/7."
+        ],
+        "trap": "An equation can have no solutions or all allowed inputs as solutions, not just a single number.",
+        "extra": [
+          "Classify 3(x+2)=3x+6 and 3(x+2)=3x+7",
+          "Identity for all real x; contradiction, no solution."
+        ]
       },
       "Zero-product rule and quadratic preview": {
         "feel": "A product can be zero only when at least one factor is zero. A quadratic may cross zero twice, touch once, or never cross.",
@@ -1068,7 +1341,18 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Set equal to zero before using the zero-product rule.",
         "source": "Goldman §§6.7, 11.1–11.5; college texts' main equation chapters.",
-        "priority": "Preview — formal mastery in College Algebra"
+        "priority": "Preview — formal mastery in College Algebra",
+        "steps": [
+          "Solve x²+8x−9=0.",
+          "x²+8x=9; add 16 to both sides.",
+          "(x+4)²=25 ⇒ x+4=±5.",
+          "x=1 or −9; verify both."
+        ],
+        "trap": "Taking a square root when solving requires both signs, unlike evaluating a principal radical.",
+        "extra": [
+          "Use formula for 2x²−3x−2=0",
+          "D=25; x=(3±5)/4, so 2 or −1/2."
+        ]
       },
       "Physical models: balance, motion and parallel rates": {
         "feel": "A physical balance compares turning effects, not just weights; parallel paths combine rates rather than raw times or resistances.",
@@ -1149,6 +1433,12 @@ window.MATH_VISUAL_DATA = {
         "Solve 3/(x−1)=2/(x+1). Verify.",
         "Exclude ±1 and clear denominators.",
         "x=−5; substitution gives −1/2 on both sides."
+      ],
+      [
+        "Extended practice",
+        "Solve (x−1)/4+(x+2)/6=3. Then solve x²−10x+9=0 by completing the square.",
+        "LCD 12; add 25 to complete the square in the second.",
+        "x=7; (x−5)²=16 ⇒ x=1,9."
       ]
     ]
   },
@@ -1322,6 +1612,12 @@ window.MATH_VISUAL_DATA = {
         "Compute (4×10⁻⁵)(8×10⁷) and normalize.",
         "Multiply coefficients and add exponents.",
         "3.2×10³."
+      ],
+      [
+        "Extended practice",
+        "Compute (7.2×10⁶)+(4.5×10⁵) and normalize.",
+        "Align powers of ten first.",
+        "7.65×10⁶."
       ]
     ]
   },
@@ -1543,7 +1839,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Expand to check; factor to expose structure.",
         "source": "Kaufmann–Schwitters §0.4; Kaufmann §1.4; Blitzer §P.5; Goldman §6.6",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "3x(x−2)+5(2−x)",
+          "=3x(x−2)−5(x−2)",
+          "=(x−2)(3x−5)."
+        ],
+        "trap": "After grouping, the brackets must match exactly, including signs.",
+        "extra": [
+          "Factor −8x³+12x²",
+          "−4x²(2x−3)."
+        ]
       },
       "Factoring quadratics and special patterns": {
         "feel": "Factoring a quadratic means reconstructing the two sides of its multiplication rectangle.",
@@ -1578,7 +1884,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Check GCF first, then pattern, then trinomial or grouping.",
         "source": "Kaufmann–Schwitters §0.4; Kaufmann §1.4; Blitzer §P.5; Goldman §6.6",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "Factor 18x⁴−32.",
+          "=2(9x⁴−16)",
+          "=2(3x²−4)(3x²+4), complete over integers."
+        ],
+        "trap": "A sum of squares is not a difference of squares. Factor completely, not merely once.",
+        "extra": [
+          "Nonmonic trial method",
+          "8x²+10x+3=(4x+3)(2x+1); cross terms 4x+6x."
+        ]
       }
     },
     "exercises": [
@@ -1605,6 +1921,12 @@ window.MATH_VISUAL_DATA = {
         "Factor 12x²−27 and 6x²−x−2 completely over integers.",
         "Take GCF then difference of squares; split middle term using ac.",
         "3(2x−3)(2x+3); (3x−2)(2x+1)."
+      ],
+      [
+        "Extended practice",
+        "Factor 4x⁴−81 completely over integers and factor 12x²+7x−10.",
+        "Difference of squares; ac method.",
+        "(2x²−9)(2x²+9); (3x−2)(4x+5)."
       ]
     ]
   },
@@ -1872,7 +2194,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Simplify the expression, not its original domain.",
         "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(x²−4)/(2−x)",
+          "=(x−2)(x+2)/[−(x−2)]",
+          "=−(x+2), x≠2."
+        ],
+        "trap": "Cancellation applies to factors, not addends.",
+        "extra": [
+          "Can (x+4)/x reduce to 4?",
+          "No. It equals 1+4/x, x≠0."
+        ]
       }
     },
     "exercises": [
@@ -1899,6 +2231,12 @@ window.MATH_VISUAL_DATA = {
         "Simplify (x²−1)/(x²+x), retaining domain exclusions.",
         "Factor both numerator and denominator.",
         "(x−1)/x, x≠0,−1."
+      ],
+      [
+        "Extended practice",
+        "Simplify (x²−16)/(4−x), preserving the original domain.",
+        "Factor and reverse the sign of the denominator.",
+        "−x−4, x≠4."
       ]
     ]
   },
@@ -2086,7 +2424,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Factor denominators; use the LCD; preserve exclusions.",
         "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(x+2)/(x−1)−(2x−3)/(x−1)",
+          "=[x+2−(2x−3)]/(x−1)",
+          "=(5−x)/(x−1), x≠1."
+        ],
+        "trap": "Subtract every term of the second numerator.",
+        "extra": [
+          "Find LCD of (x−2)² and (x−2)(x+1)",
+          "(x−2)²(x+1)."
+        ]
       }
     },
     "exercises": [
@@ -2113,6 +2461,12 @@ window.MATH_VISUAL_DATA = {
         "Simplify 3/(x−2)+2/(x+2).",
         "Use LCD (x−2)(x+2).",
         "(5x+2)/(x²−4), x≠±2."
+      ],
+      [
+        "Extended practice",
+        "Subtract (3x+2)/(x+1)−(x−4)/(x+1).",
+        "Subtract both terms of second numerator.",
+        "(2x+6)/(x+1), x≠−1."
       ]
     ]
   },
@@ -2238,7 +2592,18 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Clear small denominators together; never cancel terms inside a sum.",
         "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(x²−4)/(x+3) ÷ (x−2)/(x−1)",
+          "Original exclusions: x≠−3,1,2.",
+          "=(x−2)(x+2)(x−1)/[(x+3)(x−2)]",
+          "=(x+2)(x−1)/(x+3), same exclusions."
+        ],
+        "trap": "The divisor must be nonzero before inversion.",
+        "extra": [
+          "Simplify (1+2/x)/(3−1/x)",
+          "(x+2)/(3x−1), x≠0,1/3."
+        ]
       }
     },
     "exercises": [
@@ -2265,6 +2630,12 @@ window.MATH_VISUAL_DATA = {
         "Simplify (1/x+1/3)/(1/x−1/3).",
         "Multiply numerator and denominator by 3x; exclude x=0,3.",
         "(3+x)/(3−x), x≠0,3."
+      ],
+      [
+        "Extended practice",
+        "Simplify (x²−9)/(x+2) ÷ (x−3)/(x−1).",
+        "Exclude all original denominator zeros and the divisor zero.",
+        "(x+3)(x−1)/(x+2), x≠−2,1,3."
       ]
     ]
   },
@@ -2542,6 +2913,12 @@ window.MATH_VISUAL_DATA = {
         "A 6 L container holds liquid of density 1.2 kg/L. Find mass.",
         "Multiply density and volume; cancel litres.",
         "7.2 kg."
+      ],
+      [
+        "Extended practice",
+        "A map is 1:25,000. A route measures 8 cm on the map. How far in km?",
+        "Scale length, convert centimetres to kilometres.",
+        "2 km."
       ]
     ]
   },
@@ -2714,7 +3091,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "A principal square root is nonnegative; solving x²=a may give two roots.",
         "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "√(72x⁶)",
+          "=√(36·2·(x³)²)",
+          "=6|x³|√2."
+        ],
+        "trap": "√(a+b) generally does not equal √a+√b.",
+        "extra": [
+          "Simplify ∛(54x⁶)",
+          "3x²∛2."
+        ]
       },
       "Radical operations and rationalizing": {
         "feel": "Like radicals act like matching variable terms. Conjugates cancel the mixed terms in a product.",
@@ -2738,7 +3125,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Match radicands before adding; conjugate removes cross terms.",
         "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "√2 × ∛2",
+          "=2^(1/2)×2^(1/3)",
+          "=2^(5/6)=sixth root of 32."
+        ],
+        "trap": "Only add radicals with identical indices and radicands after simplification.",
+        "extra": [
+          "Rationalize 3/(√5−√2)",
+          "3(√5+√2)/(5−2)=√5+√2."
+        ]
       },
       "Rational exponents": {
         "feel": "A fractional exponent describes taking a root and then a power; a negative exponent takes a reciprocal.",
@@ -2762,7 +3159,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Denominator is root index; numerator is power.",
         "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
-        "priority": "Core prerequisite"
+        "priority": "Core prerequisite",
+        "steps": [
+          "(x+1)^(3/2)−2(x+1)^(1/2), x>−1",
+          "=(x+1)^(1/2)[(x+1)−2]",
+          "=(x+1)^(1/2)(x−1)."
+        ],
+        "trap": "Do not apply power rules mechanically outside the real domain.",
+        "extra": [
+          "Evaluate (−32)^(3/5)",
+          "(−2)³=−8."
+        ]
       },
       "Complex numbers and conjugates": {
         "feel": "A complex number has two components, like a point with horizontal real and vertical imaginary coordinates.",
@@ -2806,7 +3213,48 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Treat i² as −1; conjugates help divide.",
         "source": "Kaufmann–Schwitters §0.8; Kaufmann §1.8 (Blitzer §1.4)",
-        "priority": "Core for Kaufmann review; before Blitzer §1.4"
+        "priority": "Core for Kaufmann review; before Blitzer §1.4",
+        "steps": [
+          "√(−8)√(−2)",
+          "=(2i√2)(i√2)",
+          "=4i²=−4."
+        ],
+        "trap": "Do not use the real square-root product rule on two negative radicands.",
+        "extra": [
+          "Divide 4/(1−2i)",
+          "4(1+2i)/5=4/5+8i/5."
+        ]
+      },
+      "Estimating and extracting square roots": {
+        "feel": "Root extraction builds the side of a square one digit at a time.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "15 | 21",
+            "3²=9; remainder 6",
+            "Bring down 21 → 621",
+            "69×9=621",
+            "√1521=39"
+          ]
+        },
+        "why": "The new digit adds a strip of area to the existing square; the binomial-square identity gives its exact size.",
+        "traditional": [
+          "Estimate √50 to one decimal place",
+          "7.0²=49; 7.1²=50.41; √50≈7.1."
+        ],
+        "real": [
+          "Numerical programming",
+          "Bracketing a root between two squares is a useful sanity check for a numerical square-root routine; modern algorithms need not use this hand method."
+        ],
+        "remember": "Build digits by fitting the largest valid next square.",
+        "source": "Goldman §§9.5–9.6 printed pp. 268–274",
+        "priority": "Optional manual technique",
+        "steps": [
+          "√2025: 20|25.",
+          "4²=16; remainder 4; bring 25 →425.",
+          "(80+5)5=425 ⇒ 45."
+        ],
+        "trap": "Do not confuse an approximation with an exact equality."
       }
     },
     "exercises": [
@@ -2833,6 +3281,18 @@ window.MATH_VISUAL_DATA = {
         "Simplify √(98x²), 64^(−2/3), 2/(1+√3), and (2+i)(3−i).",
         "Extract squares; root then reciprocal; conjugate; i²=−1.",
         "7|x|√2; 1/16; √3−1; 7+i."
+      ],
+      [
+        "Extended practice",
+        "Simplify √(48x⁴), √(−12)√(−3), and 2/(3+√5).",
+        "Extract squares, use i for negatives, rationalize by conjugate.",
+        "4x²√3; −6; (3−√5)/2."
+      ],
+      [
+        "Extended practice",
+        "Find √2304 using digit pairs, then verify.",
+        "23|04; start with 4, bring down next pair.",
+        "48, since 48²=2304."
       ]
     ]
   },
@@ -3012,7 +3472,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "AND means overlap; OR means union; infinity is never an endpoint you reach.",
         "source": "Kaufmann 3e interval reference and later §2.7; Blitzer P.1 sets and §1.7; Goldman §7.7.",
-        "priority": "Essential bridge practice"
+        "priority": "Essential bridge practice",
+        "steps": [
+          "Solve |2x−3|=7.",
+          "2x−3=7 or 2x−3=−7.",
+          "x=5 or x=−2."
+        ],
+        "trap": "An absolute value cannot equal a negative number.",
+        "extra": [
+          "Solve |x−4|<0",
+          "Empty solution set."
+        ]
       },
       "Counting arrangements: permutations and combinations": {
         "feel": "Selecting two team members is different from naming a first and second place. The same pair can have two orders.",
@@ -3083,7 +3553,17 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Ask who is missing, what denominator is used, and whether the graph is honest.",
         "source": "Goldman §§12.5–12.7; general statistical cautions (original examples).",
-        "priority": "Useful for quantitative finance"
+        "priority": "Useful for quantitative finance",
+        "steps": [
+          "Group A: 12 incidents in 600 hours; group B: 8 in 200 hours.",
+          "A: 2 per 100 hours; B: 4 per 100 hours.",
+          "Raw counts and exposure-adjusted rates rank the groups differently."
+        ],
+        "trap": "A larger raw count is not necessarily a larger risk per unit of exposure.",
+        "extra": [
+          "Backtest comparison",
+          "Strategy A has 10 losing trades in 100; B has 8 in 40. Loss rates 10% vs 20%; compare magnitude and costs too."
+        ]
       },
       "Independent and dependent events": {
         "feel": "Probability travels down branches of a tree: each new observation can change what remains possible.",
@@ -3124,6 +3604,52 @@ window.MATH_VISUAL_DATA = {
         "remember": "AND follows a branch; OR combines branches; at least one is 1 minus none.",
         "priority": "Useful probability foundation",
         "source": "Goldman §12.3; conditional notation and general union formula are supplementary."
+      },
+      "Graph types and reading visual data": {
+        "feel": "Different visual representations answer different questions.",
+        "visual": {
+          "kind": "bars",
+          "data": [
+            [
+              "Food",
+              40,
+              100
+            ],
+            [
+              "Housing",
+              35,
+              100
+            ],
+            [
+              "Transport",
+              15,
+              100
+            ],
+            [
+              "Other",
+              10,
+              100
+            ]
+          ]
+        },
+        "why": "Bars compare sizes against a baseline; lines emphasize temporal ordering; circle sectors relate shares to a total.",
+        "traditional": [
+          "A pie slice covers 72°. What share?",
+          "72/360=20%."
+        ],
+        "real": [
+          "Portfolio reporting",
+          "A weight chart shows sector shares but not rupee exposure without the portfolio value; a time-series chart reveals changes over time."
+        ],
+        "remember": "Read units and total before interpreting the picture.",
+        "source": "Goldman §12.6 printed pp. 351–354",
+        "priority": "Useful statistical foundation",
+        "steps": [
+          "Identify category versus time.",
+          "Read values against the stated scale.",
+          "Check whether the question needs total, share, difference or rate."
+        ],
+        "trap": "A pie chart's largest slice need not be a majority."
       }
     },
     "exercises": [
@@ -3156,6 +3682,12 @@ window.MATH_VISUAL_DATA = {
         "A bag contains 4 green and 6 blue objects. Two are drawn uniformly without replacement. Find P(both green).",
         "After a green draw, 3 green remain out of 9 objects.",
         "4/10 × 3/9 = 2/15."
+      ],
+      [
+        "Extended practice",
+        "Group A has 20 faults over 1,000 tests, B has 12 over 300. Which has higher fault rate?",
+        "Compare counts per test.",
+        "A=2%, B=4%; B higher."
       ]
     ]
   },
@@ -3415,7 +3947,110 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "One pair must satisfy every equation.",
         "source": "Goldman §§7.3, 7.5–7.6, 7.8 optional; college algebra systems chapters.",
-        "priority": "Preview — full study in College Algebra"
+        "priority": "Preview — full study in College Algebra",
+        "steps": [
+          "2x+3y=13; 3x−2y=0.",
+          "Multiply first by 2 and second by 3.",
+          "4x+6y=26; 9x−6y=0.",
+          "13x=26 ⇒ x=2; y=3."
+        ],
+        "trap": "Verify both equations; a zero determinant does not automatically mean no solution.",
+        "extra": [
+          "Solve y=2x−1 and x+y=8",
+          "x=3, y=5."
+        ]
+      },
+      "Quadratic graphs and the vertex": {
+        "feel": "A parabola bends symmetrically around a turning point.",
+        "visual": {
+          "kind": "plot",
+          "data": [
+            "line",
+            [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                -1
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "Sampled points of y=(x−2)²−1; actual curve is smooth."
+          ]
+        },
+        "why": "Completing the square exposes the center because the squared term is smallest at x=h. Equal offsets from h give equal heights.",
+        "traditional": [
+          "Find vertex and intercepts of y=x²+2x−3",
+          "Vertex (−1,−4); x-intercepts −3,1; y-intercept −3."
+        ],
+        "real": [
+          "Hypothetical production",
+          "P(q)=−q²+12q−20 has maximum modelled profit at q=6, provided this quantity is feasible."
+        ],
+        "remember": "The vertex is the turning point; the roots are zero crossings.",
+        "source": "Goldman §11.5 printed pp. 324–328",
+        "priority": "Preview — college algebra",
+        "steps": [
+          "Find h=−b/(2a).",
+          "Evaluate k=f(h).",
+          "Find intercepts and plot symmetric points."
+        ],
+        "trap": "A vertex is not always an x-intercept."
+      },
+      "Linear equation forms and intercepts": {
+        "feel": "A line can be described by a starting point and slope or by constraints on both coordinates.",
+        "visual": {
+          "kind": "plot",
+          "data": [
+            "line",
+            [
+              [
+                0,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "3x+2y=12; intercepts (0,6) and (4,0)"
+          ]
+        },
+        "why": "All equivalent forms represent the same ordered pairs; each form makes a different feature easy to read.",
+        "traditional": [
+          "Line through (2,5) with slope 3",
+          "y−5=3(x−2) ⇒ y=3x−1."
+        ],
+        "real": [
+          "Budget constraint",
+          "Input A costs ₹30 per unit and input B ₹20 per unit; spending exactly ₹1,200 gives 30x+20y=1200. Only nonnegative feasible quantities are relevant."
+        ],
+        "remember": "Choose the form that reveals what you need.",
+        "source": "Goldman §§7.2–7.4; supplementary point-slope notation",
+        "priority": "Bridge practice",
+        "steps": [
+          "Set y=0 in 3x+2y=12 → x=4.",
+          "Set x=0 → y=6.",
+          "Slope=(0−6)/(4−0)=−3/2."
+        ],
+        "trap": "Vertical lines cannot be written as y=mx+b."
       }
     },
     "exercises": [
@@ -3442,6 +4077,18 @@ window.MATH_VISUAL_DATA = {
         "Two lines y=2x+1 and y=−x+7 intersect where?",
         "Equate the two expressions.",
         "(2,5)."
+      ],
+      [
+        "Extended practice",
+        "Find vertex, real roots and y-intercept of y=x²−6x+8.",
+        "Complete square or factor.",
+        "Vertex (3,−1); roots 2,4; y-intercept (0,8)."
+      ],
+      [
+        "Extended practice",
+        "Solve 3x+2y=16 and x−y=2 by elimination.",
+        "Multiply the second by 2 and add.",
+        "x=4,y=2."
       ]
     ]
   }
