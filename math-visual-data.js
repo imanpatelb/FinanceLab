@@ -1,5 +1,4 @@
-// FinanceLab Visual Mathematics Studio — original instructional models and illustrative real-world scenarios.
-// Template: feel → see → why → formal rule → worked examples → memory cue → practice.
+// Original visual learning material. Sources refer to topic coverage, not reproduced text.
 window.MATH_VISUAL_DATA = {
   "pa-01": {
     "concepts": {
@@ -153,6 +152,129 @@ window.MATH_VISUAL_DATA = {
           "The discrepancy is 18, divisible by 9. That is a useful clue, not proof of a transposition error."
         ],
         "remember": "A two-digit reversal changes value by a multiple of nine."
+      },
+      "Sets and mathematical membership": {
+        "feel": "A set is like a collection of unique items. Membership asks whether one item belongs; a subset asks whether a whole collection fits inside another.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Notation",
+              "Meaning",
+              "Example"
+            ],
+            [
+              "∈",
+              "is an element",
+              "3∈{1,3,5}"
+            ],
+            [
+              "⊆",
+              "is a subset",
+              "{1,3}⊆{1,3,5}"
+            ],
+            [
+              "∅",
+              "empty set",
+              "no elements"
+            ]
+          ]
+        },
+        "why": "Set notation specifies exactly which values we are discussing, rather than relying on ambiguous everyday language.",
+        "traditional": [
+          "Write {1,3,5,7} in set-builder notation",
+          "{x∈ℤ : 1≤x≤7 and x is odd}."
+        ],
+        "real": [
+          "Database of trade symbols",
+          "If A={EURUSD,USDJPY}, EURUSD∈A; {EURUSD}⊆A. A duplicate symbol is not a new set member."
+        ],
+        "remember": "Membership is about an item; subset is about a collection.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1",
+        "priority": "Core prerequisite"
+      },
+      "Set union and intersection": {
+        "feel": "Imagine two filters on a list: OR keeps either match; AND keeps only shared matches.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Only A",
+              "Both A and B",
+              "Only B"
+            ],
+            [
+              "1, 2",
+              "3",
+              "4"
+            ],
+            [
+              "← union",
+              "union",
+              "union →"
+            ]
+          ]
+        },
+        "why": "The shared elements would be counted twice if we simply added the sizes; subtract the overlap once.",
+        "traditional": [
+          "A={2,4,6}, B={4,6,8}; union and intersection?",
+          "Union={2,4,6,8}; intersection={4,6}."
+        ],
+        "real": [
+          "Research screen",
+          "40 stocks pass a liquidity filter, 25 pass a valuation filter, and 10 pass both. 55 pass at least one; 10 pass both."
+        ],
+        "remember": "Union is OR; intersection is AND.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1 (union/intersection explicit in Blitzer P.1).",
+        "priority": "Core prerequisite"
+      },
+      "The real number system": {
+        "feel": "Numbers live in nested families, like folders. Irrational numbers live alongside rational numbers within the real-number folder.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Family",
+              "Examples"
+            ],
+            [
+              "Natural",
+              "1, 2, 3"
+            ],
+            [
+              "Whole",
+              "0, 1, 2"
+            ],
+            [
+              "Integer",
+              "−3, 0, 7"
+            ],
+            [
+              "Rational",
+              "−2/3, 0.125"
+            ],
+            [
+              "Irrational",
+              "√2, π"
+            ],
+            [
+              "Real",
+              "all rational and irrational"
+            ]
+          ]
+        },
+        "why": "Every integer can be written n/1. Rational decimals terminate or eventually repeat; irrational decimals never terminate or eventually repeat.",
+        "traditional": [
+          "Classify −7, 3/8, √9, √5",
+          "−7 integer; 3/8 rational noninteger; √9=3 natural; √5 irrational. All real."
+        ],
+        "real": [
+          "Programming",
+          "An integer counter and a real-valued model are mathematically different. Floating-point software represents only approximations to many real numbers."
+        ],
+        "remember": "Every integer is rational; not every real number is rational.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; Goldman §5.1",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -173,6 +295,12 @@ window.MATH_VISUAL_DATA = {
         "Two digits differ by 4. How much larger is the bigger two-digit arrangement?",
         "Compare tens and ones place values.",
         "36."
+      ],
+      [
+        "Bridge",
+        "Classify 0, −5, 7/9, √7; write {2,4,6} in set-builder form.",
+        "A rational is p/q; distinguish elements and subsets.",
+        "0 whole/integer/rational/real; −5 integer/rational/real; 7/9 rational/real; √7 irrational/real. {x∈ℤ: 2≤x≤6 and x even}."
       ]
     ]
   },
@@ -303,6 +431,69 @@ window.MATH_VISUAL_DATA = {
           "Area 20 m²; tile area 0.25 m²; 80 tiles before waste or cuts."
         ],
         "remember": "Expression = value; equation = equality."
+      },
+      "Closure, inverses and equality laws": {
+        "feel": "Closure means the operation stays inside the same number family; inverses undo an operation.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Operation",
+              "Undo",
+              "Identity"
+            ],
+            [
+              "Add a",
+              "Add −a",
+              "0"
+            ],
+            [
+              "Multiply by a≠0",
+              "Multiply by 1/a",
+              "1"
+            ],
+            [
+              "Equality",
+              "Swap sides",
+              "same solution"
+            ]
+          ]
+        },
+        "why": "These properties justify rearrangement and solving, rather than moving terms by an unexplained rule.",
+        "traditional": [
+          "Is ℕ closed under subtraction?",
+          "No: 2−5=−3, which is not natural."
+        ],
+        "real": [
+          "Data pipeline",
+          "An integer-only storage type cannot represent every quotient. Dividing a count of 3 by 2 produces 1.5 mathematically."
+        ],
+        "remember": "An operation must be legal in the chosen number system.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1",
+        "priority": "Core prerequisite"
+      },
+      "Integer exponent laws": {
+        "feel": "Powers are counts of repeated multiplication; cancelling repeated factors subtracts their counts.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "a³ × a²",
+            "(a×a×a) × (a×a)",
+            "a⁵"
+          ]
+        },
+        "why": "When dividing matching powers, paired factors cancel. The zero and negative exponent rules extend this pattern consistently.",
+        "traditional": [
+          "Simplify (3x⁻² y³)² / (9y²)",
+          "x⁻⁴ y⁴=y⁴/x⁴, x,y≠0."
+        ],
+        "real": [
+          "Compute scaling",
+          "A process doubles per round. Moving three rounds backward from a reference amount scales it by 2⁻³=1/8."
+        ],
+        "remember": "Same base: multiply → add exponents; divide → subtract; power of power → multiply.",
+        "source": "Kaufmann–Schwitters §0.2; Kaufmann §1.2; Blitzer §P.2",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -323,6 +514,12 @@ window.MATH_VISUAL_DATA = {
         "Explain why 10−(3−2) differs from (10−3)−2.",
         "Evaluate the brackets.",
         "9 versus 5; subtraction is not associative."
+      ],
+      [
+        "Bridge",
+        "Simplify (2a⁻³ b²)²/(4a⁻¹ b), a,b≠0.",
+        "Use product, quotient and power laws.",
+        "b³/a⁵."
       ]
     ]
   },
@@ -447,6 +644,185 @@ window.MATH_VISUAL_DATA = {
           "0.16 m³ = 160 litres when full; actual usable capacity may be lower."
         ],
         "remember": "Volume = area of a layer × number of layers."
+      },
+      "Monomials, polynomials and degree": {
+        "feel": "A polynomial is a recipe made of constant, linear, square, cube and higher whole-power pieces.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Expression",
+              "Type",
+              "Degree"
+            ],
+            [
+              "7x²",
+              "Monomial",
+              "2"
+            ],
+            [
+              "x²−3",
+              "Binomial",
+              "2"
+            ],
+            [
+              "2x³+x−4",
+              "Trinomial",
+              "3"
+            ],
+            [
+              "1/x + 1",
+              "Not polynomial",
+              "—"
+            ]
+          ]
+        },
+        "why": "Nonnegative whole exponents make polynomial operations finite and predictable.",
+        "traditional": [
+          "Classify 3x²y³−2xy+7",
+          "Three terms; total degree 5."
+        ],
+        "real": [
+          "Modelling",
+          "A hypothetical cost model C(q)=100+4q+0.1q² includes fixed, linear and increasing marginal cost terms."
+        ],
+        "remember": "Polynomial powers are nonnegative whole numbers.",
+        "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5",
+        "priority": "Core prerequisite"
+      },
+      "Polynomial arithmetic and division by monomials": {
+        "feel": "Polynomial multiplication is a grid: every row term must meet every column term.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "×",
+              "x",
+              "−4"
+            ],
+            [
+              "2x",
+              "2x²",
+              "−8x"
+            ],
+            [
+              "3",
+              "3x",
+              "−12"
+            ]
+          ]
+        },
+        "why": "Distributivity generates every product; collecting like terms finishes the computation.",
+        "traditional": [
+          "Expand (x+2)(x²−3x+4)",
+          "x³−x²−2x+8."
+        ],
+        "real": [
+          "Revenue model",
+          "If quantity is q and price per unit is 100−2q, revenue q(100−2q)=100q−2q², for feasible nonnegative q and price."
+        ],
+        "remember": "Every term times every term; then collect.",
+        "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5",
+        "priority": "Core prerequisite"
+      },
+      "Special products and Pascal's triangle": {
+        "feel": "Squaring a sum creates two squares and two cross-rectangles. The cross terms are real pieces, not optional extras.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "×",
+              "a",
+              "b"
+            ],
+            [
+              "a",
+              "a²",
+              "ab"
+            ],
+            [
+              "b",
+              "ab",
+              "b²"
+            ]
+          ]
+        },
+        "why": "The grid explains the two ab terms. Repeated distribution gives binomial coefficients, e.g. row n=4: 1,4,6,4,1.",
+        "traditional": [
+          "Expand (2x−3)²",
+          "4x²−12x+9."
+        ],
+        "real": [
+          "Area planning",
+          "Increasing both sides of a square from 10 m to 12 m adds 2×10×2+2²=44 m², not 4 m²."
+        ],
+        "remember": "A square of a sum has cross terms.",
+        "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5; binomial expansion emphasized in Kaufmann.",
+        "priority": "Core prerequisite"
+      },
+      "Geometry reference: area, volume and surface area": {
+        "feel": "Area counts flat coverage, volume counts stacked layers, and surface area counts the wrapping material.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Measure",
+              "Example",
+              "Units"
+            ],
+            [
+              "Area",
+              "Circle: πr²",
+              "m²"
+            ],
+            [
+              "Volume",
+              "Cylinder: πr²h",
+              "m³"
+            ],
+            [
+              "Surface area",
+              "Closed cylinder: 2πr²+2πrh",
+              "m²"
+            ]
+          ]
+        },
+        "why": "Pyramids and cones occupy one-third of a prism/cylinder with equal base area and height; volume and surface area solve different questions.",
+        "traditional": [
+          "Triangle b=10,h=6; cone r=3,h=4",
+          "Triangle area 30; cone volume 12π."
+        ],
+        "real": [
+          "Manufacturing",
+          "A closed cylinder r=0.5 m,h=2 m holds 0.5π m³ and needs 2.5π m² of material before seam/waste allowances."
+        ],
+        "remember": "Square units cover; cubic units fill.",
+        "source": "Goldman §§8.1–8.8; college-book geometry reference pages.",
+        "priority": "Useful geometry foundation"
+      },
+      "Polynomial long division and fractional-power factoring": {
+        "feel": "Long division removes the biggest remaining term each time; exponent factoring removes the shared repeated power.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "x²+3x+2",
+            "subtract x(x+1) → 2x+2",
+            "subtract 2(x+1) → 0",
+            "quotient x+2"
+          ]
+        },
+        "why": "Each step preserves P=DQ+R while decreasing remainder degree; factoring powers reverses distributivity.",
+        "traditional": [
+          "Divide x²+4x+5 by x+2",
+          "Quotient x+2, remainder 1."
+        ],
+        "real": [
+          "Model simplification",
+          "(q²+5q+6)/(q+2) simplifies to q+3 where q≠−2; useful for reducing symbolic models."
+        ],
+        "remember": "Leading term first; verify quotient times divisor plus remainder.",
+        "source": "Goldman §6.5; Blitzer §P.5 fractional powers; college main polynomial division chapters.",
+        "priority": "Preview — full study in College Algebra"
       }
     },
     "exercises": [
@@ -467,6 +843,12 @@ window.MATH_VISUAL_DATA = {
         "Evaluate 2a²−3b if a=−3,b=−2.",
         "Use parentheses for both inputs.",
         "24."
+      ],
+      [
+        "Bridge",
+        "Expand (2x−5)² and (x−3)(x²+3x+9).",
+        "Use cross terms and difference of cubes.",
+        "4x²−20x+25; x³−27."
       ]
     ]
   },
@@ -627,6 +1009,120 @@ window.MATH_VISUAL_DATA = {
           "C(n)=100+20n; 10 jobs cost ₹300."
         ],
         "remember": "Observe → propose → test."
+      },
+      "Multi-step equations and rational equations": {
+        "feel": "An equation is a balance; clearing denominators is scaling both pans by the same allowed factor.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "2/x + 1/3 = 1",
+            "x≠0; multiply by 3x",
+            "6+x=3x",
+            "x=3; check"
+          ]
+        },
+        "why": "Multiplying by a denominator that might be zero is safe only after excluding its zeros. Equal terms may cancel completely, producing a true or false statement.",
+        "traditional": [
+          "Solve (x²−4)/(x−2)=4",
+          "x≠2; simplifies to x+2=4 ⇒ x=2, excluded; no solution."
+        ],
+        "real": [
+          "Rate planning",
+          "Two independent machines finish jobs at rates 1/6 and 1/3 job/hour. Together 1/t=1/6+1/3, so t=2 hours at constant rates."
+        ],
+        "remember": "Check the original equation, especially after clearing denominators.",
+        "source": "Goldman §§3.2, 5.3–5.7; rational expressions in all college reviews; Blitzer §1.2.",
+        "priority": "Essential bridge practice"
+      },
+      "Zero-product rule and quadratic preview": {
+        "feel": "A product can be zero only when at least one factor is zero. A quadratic may cross zero twice, touch once, or never cross.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "x",
+              "2",
+              "3",
+              "3.5",
+              "4",
+              "5"
+            ],
+            [
+              "(x−3)(x−4)",
+              "2",
+              "0",
+              "−0.25",
+              "0",
+              "2"
+            ]
+          ]
+        },
+        "why": "Completing the square and taking square roots gives the quadratic formula. Factor when easy; use the formula for general quadratics.",
+        "traditional": [
+          "Solve x²+6x+5=0",
+          "(x+1)(x+5)=0 ⇒ x=−1,−5."
+        ],
+        "real": [
+          "Break-even model",
+          "Hypothetical profit P(q)=−q²+10q−16 has zeros at q=2 and q=8. The full graph and optimization are later college-algebra topics."
+        ],
+        "remember": "Set equal to zero before using the zero-product rule.",
+        "source": "Goldman §§6.7, 11.1–11.5; college texts' main equation chapters.",
+        "priority": "Preview — formal mastery in College Algebra"
+      },
+      "Physical models: balance, motion and parallel rates": {
+        "feel": "A physical balance compares turning effects, not just weights; parallel paths combine rates rather than raw times or resistances.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Left side",
+              "Pivot",
+              "Right side"
+            ],
+            [
+              "60 N × 1 m",
+              "balanced",
+              "20 N × 3 m"
+            ]
+          ]
+        },
+        "why": "Equal torques balance; parallel reciprocals add because conductances add. Keep units and assumptions explicit.",
+        "traditional": [
+          "Two ideal resistors of 6 Ω and 3 Ω in parallel",
+          "1/R=1/6+1/3=1/2 ⇒ R=2 Ω."
+        ],
+        "real": [
+          "Motion model",
+          "Two vehicles travel toward each other from 150 km apart at constant speeds 60 and 40 km/h; meet after 150/(60+40)=1.5 h."
+        ],
+        "remember": "Model the relationship first; check units and limiting cases.",
+        "source": "Goldman §§3.3–3.4, 5.8 (electronics optional).",
+        "priority": "Useful modelling enrichment"
+      },
+      "Radical equations and extraneous solutions": {
+        "feel": "Squaring loses sign information; two different numbers can have the same square.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "√(x+5)=x−1",
+            "Square → x²−3x−4=0",
+            "Candidates 4, −1",
+            "Check original → 4 only"
+          ]
+        },
+        "why": "Equality implies equality of squares, but equal squares can come from opposites. Checking recovers the original conditions.",
+        "traditional": [
+          "Solve √(2x+3)=x",
+          "x≥0; x²−2x−3=0 ⇒ x=3 or −1; only 3."
+        ],
+        "real": [
+          "Measurement",
+          "If an inferred physical length is a square root, any negative candidate obtained after squaring must be rejected."
+        ],
+        "remember": "Squaring creates candidates, not guaranteed solutions.",
+        "source": "Goldman §10.6; later college miscellaneous equations.",
+        "priority": "Preview — full study in College Algebra"
       }
     },
     "exercises": [
@@ -647,6 +1143,12 @@ window.MATH_VISUAL_DATA = {
         "A bill doubles after a ₹50 addition, then ₹20 is removed; final ₹280. Original?",
         "Undo actions backward.",
         "₹100."
+      ],
+      [
+        "Bridge",
+        "Solve 3/(x−1)=2/(x+1). Verify.",
+        "Exclude ±1 and clear denominators.",
+        "x=−5; substitution gives −1/2 on both sides."
       ]
     ]
   },
@@ -771,6 +1273,29 @@ window.MATH_VISUAL_DATA = {
           "Total days=20; total alerts=0×3+1×5+2×8+3×4=33."
         ],
         "remember": "Frequency counts observations, not their values."
+      },
+      "Scientific notation calculations and significant scale": {
+        "feel": "Scientific notation separates the size of the number from its leading digits, like a measuring scale.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "3×10⁵ × 4×10⁻²",
+            "12×10³",
+            "1.2×10⁴"
+          ]
+        },
+        "why": "Integer exponent rules manage the powers of ten; aligning powers for sums makes the units comparable.",
+        "traditional": [
+          "Calculate (6×10⁻⁴)/(3×10²)",
+          "2×10⁻⁶."
+        ],
+        "real": [
+          "Backtest storage",
+          "2.5×10⁶ observations at 32 bytes each require 8×10⁷ bytes (80 MB in decimal units), before metadata and overhead."
+        ],
+        "remember": "Normalize at the end; align exponents before adding.",
+        "source": "Kaufmann–Schwitters §0.2; Kaufmann §1.2; Blitzer §P.2",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -791,6 +1316,12 @@ window.MATH_VISUAL_DATA = {
         "Write 0.0000036 in normalized scientific notation.",
         "Move the coefficient to the interval [1,10).",
         "3.6×10⁻⁶."
+      ],
+      [
+        "Bridge",
+        "Compute (4×10⁻⁵)(8×10⁷) and normalize.",
+        "Multiply coefficients and add exponents.",
+        "3.2×10³."
       ]
     ]
   },
@@ -990,6 +1521,64 @@ window.MATH_VISUAL_DATA = {
           "If the increase of 3 continues, week five would be 18; this is a projection, not a certainty."
         ],
         "remember": "Bars compare; patterns predict conditionally."
+      },
+      "Factoring: common factors and grouping": {
+        "feel": "Factoring is unpacking a sum into the repeated pieces that built it.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "xy+2x+3y+6",
+            "x(y+2)+3(y+2)",
+            "(x+3)(y+2)"
+          ]
+        },
+        "why": "Each factored term is a reverse use of distributivity.",
+        "traditional": [
+          "Factor 12a³b−8a²b²",
+          "4a²b(3a−2b)."
+        ],
+        "real": [
+          "Inventory",
+          "A company buys x cartons of 12 units and y cartons of 12 units. Total 12x+12y=12(x+y); shared capacity is explicit."
+        ],
+        "remember": "Expand to check; factor to expose structure.",
+        "source": "Kaufmann–Schwitters §0.4; Kaufmann §1.4; Blitzer §P.5; Goldman §6.6",
+        "priority": "Core prerequisite"
+      },
+      "Factoring quadratics and special patterns": {
+        "feel": "Factoring a quadratic means reconstructing the two sides of its multiplication rectangle.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "×",
+              "2x",
+              "3"
+            ],
+            [
+              "3x",
+              "6x²",
+              "9x"
+            ],
+            [
+              "1",
+              "2x",
+              "3"
+            ]
+          ]
+        },
+        "why": "Middle terms are the sum of cross-products; the product and sum conditions are consequences of multiplication.",
+        "traditional": [
+          "Factor x²−5x+6 and 8x³−27",
+          "(x−2)(x−3); (2x−3)(4x²+6x+9)."
+        ],
+        "real": [
+          "Geometry",
+          "An area A=x²+7x+12 can be modelled by side lengths x+3 and x+4 where both are positive."
+        ],
+        "remember": "Check GCF first, then pattern, then trinomial or grouping.",
+        "source": "Kaufmann–Schwitters §0.4; Kaufmann §1.4; Blitzer §P.5; Goldman §6.6",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -1010,6 +1599,12 @@ window.MATH_VISUAL_DATA = {
         "GCF=4 and LCM=60. One integer is 12. Find the other, then verify.",
         "Use GCF×LCM=ab.",
         "20; GCF(12,20)=4, LCM=60."
+      ],
+      [
+        "Bridge",
+        "Factor 12x²−27 and 6x²−x−2 completely over integers.",
+        "Take GCF then difference of squares; split middle term using ac.",
+        "3(2x−3)(2x+3); (3x−2)(2x+1)."
       ]
     ]
   },
@@ -1035,7 +1630,7 @@ window.MATH_VISUAL_DATA = {
           "A 20-person team has 7 engineers",
           "Engineers are 7/20 of the team, or 35%."
         ],
-        "remember": "Denominator = piece size; numerator = count."
+        "remember": "Denominator = how many equal pieces make one whole; numerator = how many pieces are counted."
       },
       "Mixed number conversion": {
         "feel": "A mixed number is full wholes plus a partial whole.",
@@ -1214,6 +1809,70 @@ window.MATH_VISUAL_DATA = {
           "Mean=60 cups/day; actual demand varies."
         ],
         "remember": "Mean = fair share of total."
+      },
+      "Repeating decimals and exact rational values": {
+        "feel": "The same infinite tail can be aligned and removed, leaving an exact integer equation.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "x = 0.272727…",
+            "100x = 27.272727…",
+            "99x = 27",
+            "x = 3/11"
+          ]
+        },
+        "why": "Subtracting the identical tails preserves equality. For terminating decimals, the denominator must divide some power of 10.",
+        "traditional": [
+          "Convert 0.16666… to a fraction",
+          "10x=1.666… and 100x=16.666…; 90x=15 ⇒ 1/6."
+        ],
+        "real": [
+          "Data precision",
+          "A system displaying 0.3333 rounds the exact ratio 1/3. Repeated use of rounded numbers can introduce accumulated error."
+        ],
+        "remember": "Repeating is exact; rounded is approximate.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; Goldman §§5.1–5.2",
+        "priority": "Core prerequisite"
+      },
+      "Rational expressions and domain restrictions": {
+        "feel": "A simplified rule may look identical to a line except for a missing input; the original denominator tells you which input is forbidden.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Input",
+              "Original (x²−9)/(x−3)",
+              "Simplified x+3"
+            ],
+            [
+              "2",
+              "5",
+              "5"
+            ],
+            [
+              "3",
+              "undefined",
+              "6 (excluded)"
+            ],
+            [
+              "4",
+              "7",
+              "7"
+            ]
+          ]
+        },
+        "why": "Cancellation divides numerator and denominator by a common factor, which is legal only when that factor is nonzero.",
+        "traditional": [
+          "Simplify (x²−4)/(x²+3x+2)",
+          "(x−2)/(x+1), with x≠−1,−2."
+        ],
+        "real": [
+          "Programming",
+          "An average cost C(q)/q is undefined at q=0 even if algebra simplifies the expression. Validate the input before evaluating."
+        ],
+        "remember": "Simplify the expression, not its original domain.",
+        "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -1234,6 +1893,12 @@ window.MATH_VISUAL_DATA = {
         "4 strategies, 3 timeframes and 2 markets; one strategy cannot run in one market, on any timeframe. Count valid configurations.",
         "Subtract invalid combinations from 4×3×2.",
         "21 configurations."
+      ],
+      [
+        "Bridge",
+        "Simplify (x²−1)/(x²+x), retaining domain exclusions.",
+        "Factor both numerator and denominator.",
+        "(x−1)/x, x≠0,−1."
       ]
     ]
   },
@@ -1387,6 +2052,41 @@ window.MATH_VISUAL_DATA = {
           "Medium is the modal size, useful for stock planning alongside other information."
         ],
         "remember": "Mode = most frequent."
+      },
+      "LCD for algebraic fractions": {
+        "feel": "Just as quarters and thirds need equal pieces, algebraic fractions need matching denominator factors.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Fraction",
+              "Missing factor",
+              "Equivalent"
+            ],
+            [
+              "1/x",
+              "x+2",
+              "(x+2)/(x(x+2))"
+            ],
+            [
+              "1/(x+2)",
+              "x",
+              "x/(x(x+2))"
+            ]
+          ]
+        },
+        "why": "Multiplying numerator and denominator by the same nonzero missing factor changes the representation, not the value.",
+        "traditional": [
+          "Simplify 2/(x−1)−1/(x+1)",
+          "(x+3)/((x−1)(x+1)), x≠±1."
+        ],
+        "real": [
+          "Engineering",
+          "Two independent positive flow rates are 1/a and 1/b jobs/min. Combined rate is (a+b)/(ab); a,b>0."
+        ],
+        "remember": "Factor denominators; use the LCD; preserve exclusions.",
+        "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -1407,6 +2107,12 @@ window.MATH_VISUAL_DATA = {
         "Data: 2,4,4,8,12,30. Find median and mode.",
         "Even count: average middle pair.",
         "Median 6; mode 4."
+      ],
+      [
+        "Bridge",
+        "Simplify 3/(x−2)+2/(x+2).",
+        "Use LCD (x−2)(x+2).",
+        "(5x+2)/(x²−4), x≠±2."
       ]
     ]
   },
@@ -1510,6 +2216,29 @@ window.MATH_VISUAL_DATA = {
           "Range=9°C; it doesn't tell us how many hot days occurred."
         ],
         "remember": "Range = max minus min."
+      },
+      "Products, quotients and complex fractions": {
+        "feel": "A large fraction is a division operation even when its parts are fractions themselves.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "(1/x + 1/2) ÷ (1/x)",
+            "Multiply top and bottom by 2x",
+            "(2+x)/2"
+          ]
+        },
+        "why": "Scaling the full numerator and denominator by a nonzero common denominator removes nested divisions without changing the value.",
+        "traditional": [
+          "Simplify (1/x−1/y)/(1/x+1/y)",
+          "(y−x)/(y+x), x,y≠0 and x+y≠0."
+        ],
+        "real": [
+          "Two equal-volume fills",
+          "For travel segments of equal distance at speeds a,b>0, average speed is 2/(1/a+1/b)=2ab/(a+b), not (a+b)/2."
+        ],
+        "remember": "Clear small denominators together; never cancel terms inside a sum.",
+        "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
+        "priority": "Core prerequisite"
       }
     },
     "exercises": [
@@ -1530,6 +2259,12 @@ window.MATH_VISUAL_DATA = {
         "Range is 19 and minimum is −7. Find maximum.",
         "Range=max−min.",
         "12."
+      ],
+      [
+        "Bridge",
+        "Simplify (1/x+1/3)/(1/x−1/3).",
+        "Multiply numerator and denominator by 3x; exclude x=0,3.",
+        "(3+x)/(3−x), x≠0,3."
       ]
     ]
   },
@@ -1721,6 +2456,66 @@ window.MATH_VISUAL_DATA = {
           "₹80,000/₹1,20,000=66.67% gain required, ignoring deposits and withdrawals."
         ],
         "remember": "Recovery uses remaining capital as its base."
+      },
+      "Capture–recapture and model assumptions": {
+        "feel": "The fraction of marked items in a new sample can approximate the marked fraction in the whole population.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Population",
+              "Second sample"
+            ],
+            [
+              "M marked out of N",
+              "R marked out of C"
+            ],
+            [
+              "M/N",
+              "R/C"
+            ],
+            [
+              "≈",
+              "≈"
+            ]
+          ]
+        },
+        "why": "If both fractions are comparable, cross-multiplication estimates N. Small overlaps and unequal sampling probabilities can make the estimate unreliable.",
+        "traditional": [
+          "M=60,C=45,R=15",
+          "N≈180."
+        ],
+        "real": [
+          "Software QA",
+          "Two independent bug discovery efforts find 30 and 20 defects with overlap 5; a rough estimate is 120 total under strong model assumptions, which may not hold."
+        ],
+        "remember": "A proportion estimates only when its sampling assumptions make sense.",
+        "source": "Goldman §1.2.",
+        "priority": "Useful modelling enrichment"
+      },
+      "Rates, units and dimensional analysis": {
+        "feel": "Units are a second language alongside numbers; they tell you whether a computation makes physical sense.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "72 km/h",
+            "× 1000 m/km",
+            "× 1 h/3600 s",
+            "20 m/s"
+          ]
+        },
+        "why": "Conversion factors preserve the same physical quantity. Squared and cubed dimensions must scale in all directions.",
+        "traditional": [
+          "Convert 2.5 m³ to litres",
+          "2500 L (1 m³=1000 L)."
+        ],
+        "real": [
+          "Warehouse",
+          "A liquid of density 0.8 kg/L fills 25 L; mass=20 kg, excluding container weight."
+        ],
+        "remember": "Cancel units before trusting the number.",
+        "source": "Goldman §§3.3, 8.9–8.10.",
+        "priority": "Useful modelling enrichment"
       }
     },
     "exercises": [
@@ -1741,6 +2536,12 @@ window.MATH_VISUAL_DATA = {
         "A portfolio loses 35%. What percentage gain is needed to recover?",
         "Divide the loss by remaining capital.",
         "53.85% approximately."
+      ],
+      [
+        "Applied",
+        "A 6 L container holds liquid of density 1.2 kg/L. Find mass.",
+        "Multiply density and volume; cancel litres.",
+        "7.2 kg."
       ]
     ]
   },
@@ -1865,6 +2666,147 @@ window.MATH_VISUAL_DATA = {
           "A −3 error contributes 9 to squared error; it must not contribute −9."
         ],
         "remember": "Group negative bases before powering."
+      },
+      "Absolute value with variables and distances": {
+        "feel": "Absolute value ignores which direction you travel; only the length matters.",
+        "visual": {
+          "kind": "numberline",
+          "data": {
+            "a": -5,
+            "b": 6,
+            "from": -3,
+            "to": 4,
+            "label": "Distance = 7 units, independent of direction."
+          }
+        },
+        "why": "The magnitude of combined moves cannot exceed the sum of individual travel lengths; opposite moves can cancel.",
+        "traditional": [
+          "Evaluate |a−b| if a=−6,b=2",
+          "8."
+        ],
+        "real": [
+          "Forecasting",
+          "Prediction ₹104 and actual ₹97 give signed error +₹7 and absolute error ₹7. Signed and absolute errors serve different purposes."
+        ],
+        "remember": "Absolute value is magnitude; minus means opposite, not necessarily negative.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; triangle inequality explicit in Blitzer P.1",
+        "priority": "Core prerequisite"
+      },
+      "Principal roots and simplifying radicals": {
+        "feel": "A square root finds the nonnegative side length of a square of given area.",
+        "visual": {
+          "kind": "grid",
+          "data": [
+            6,
+            6,
+            36,
+            "Area 36 square units → side 6 units"
+          ]
+        },
+        "why": "Squaring erases a real number's sign, so principal square root returns its magnitude. Odd powers preserve the sign.",
+        "traditional": [
+          "Simplify √(50x²) for real x",
+          "5|x|√2."
+        ],
+        "real": [
+          "Geometry",
+          "A square tile covering 0.36 m² has side √0.36=0.6 m, not −0.6 m."
+        ],
+        "remember": "A principal square root is nonnegative; solving x²=a may give two roots.",
+        "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
+        "priority": "Core prerequisite"
+      },
+      "Radical operations and rationalizing": {
+        "feel": "Like radicals act like matching variable terms. Conjugates cancel the mixed terms in a product.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "1/(3+√2)",
+            "× (3−√2)/(3−√2)",
+            "(3−√2)/(9−2)",
+            "(3−√2)/7"
+          ]
+        },
+        "why": "Radical multiplication extracts perfect squares; the conjugate turns a difference of two square roots into a rational expression when the terms allow it.",
+        "traditional": [
+          "Simplify 3√8−√18 and 4/√5",
+          "3√2; 4√5/5."
+        ],
+        "real": [
+          "Measurement",
+          "An exact diagonal 5√2 m is more precise than a rounded 7.07 m when used in subsequent symbolic calculations."
+        ],
+        "remember": "Match radicands before adding; conjugate removes cross terms.",
+        "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
+        "priority": "Core prerequisite"
+      },
+      "Rational exponents": {
+        "feel": "A fractional exponent describes taking a root and then a power; a negative exponent takes a reciprocal.",
+        "visual": {
+          "kind": "flow",
+          "data": [
+            "27^(2/3)",
+            "cube root of 27 = 3",
+            "square 3",
+            "9"
+          ]
+        },
+        "why": "The law (a^(1/n))^n=a links roots with powers for positive a; negative exponents invert the result.",
+        "traditional": [
+          "Evaluate 81^(3/4) and 32^(−2/5)",
+          "27 and 1/4."
+        ],
+        "real": [
+          "Finance model",
+          "If a positive wealth factor over four equal periods is 1.4641, constant per-period factor is 1.4641^(1/4)=1.1 (10% per period)."
+        ],
+        "remember": "Denominator is root index; numerator is power.",
+        "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
+        "priority": "Core prerequisite"
+      },
+      "Complex numbers and conjugates": {
+        "feel": "A complex number has two components, like a point with horizontal real and vertical imaginary coordinates.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Power",
+              "Value"
+            ],
+            [
+              "i⁰",
+              "1"
+            ],
+            [
+              "i¹",
+              "i"
+            ],
+            [
+              "i²",
+              "−1"
+            ],
+            [
+              "i³",
+              "−i"
+            ],
+            [
+              "i⁴",
+              "1"
+            ]
+          ]
+        },
+        "why": "Adding i permits roots of negative reals. Conjugate products are real: (a+bi)(a−bi)=a²+b². Ordinary order inequalities do not extend to complex numbers in the same way.",
+        "traditional": [
+          "Simplify i¹⁷ and (3−2i)+(1+4i)",
+          "i; 4+2i."
+        ],
+        "real": [
+          "Signal processing",
+          "A complex representation 3+4i stores two components of a signal; its magnitude is 5. Detailed signal analysis is beyond this course."
+        ],
+        "remember": "Treat i² as −1; conjugates help divide.",
+        "source": "Kaufmann–Schwitters §0.8; Kaufmann §1.8 (Blitzer §1.4)",
+        "priority": "Core for Kaufmann review; before Blitzer §1.4"
       }
     },
     "exercises": [
@@ -1885,6 +2827,12 @@ window.MATH_VISUAL_DATA = {
         "Evaluate −(−3)²+(−2)³.",
         "Apply powers before outer minus.",
         "−17."
+      ],
+      [
+        "Bridge",
+        "Simplify √(98x²), 64^(−2/3), 2/(1+√3), and (2+i)(3−i).",
+        "Extract squares; root then reciprocal; conjugate; i²=−1.",
+        "7|x|√2; 1/16; √3−1; 7+i."
       ]
     ]
   },
@@ -1915,14 +2863,8 @@ window.MATH_VISUAL_DATA = {
       "Inequalities": {
         "feel": "An inequality describes a region of possibilities rather than one exact balance.",
         "visual": {
-          "kind": "numberline",
-          "data": {
-            "a": -3,
-            "b": 7,
-            "from": 2,
-            "to": 6,
-            "label": "x > 2: values to the right, excluding 2"
-          }
+          "kind": "inequalities",
+          "data": 0
         },
         "why": "The relation describes the order of real numbers; equality may or may not be included.",
         "traditional": [
@@ -2031,6 +2973,117 @@ window.MATH_VISUAL_DATA = {
           "Observed win rate 58%; profitability also depends on gain/loss sizes, costs and future conditions."
         ],
         "remember": "Historical rate is evidence, not a promise."
+      },
+      "Compound inequalities and interval notation": {
+        "feel": "A solution set is a region on a number line rather than one answer. Absolute value describes a distance from a center.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Inequality",
+              "Interval",
+              "Endpoint"
+            ],
+            [
+              "−1≤x<3",
+              "[−1,3)",
+              "include −1, exclude 3"
+            ],
+            [
+              "x>2",
+              "(2,∞)",
+              "exclude 2"
+            ],
+            [
+              "x≤0",
+              "(−∞,0]",
+              "include 0"
+            ]
+          ]
+        },
+        "why": "Intersection preserves simultaneous constraints; union preserves alternatives. Distance below a radius means inside the interval; above means outside.",
+        "traditional": [
+          "Solve |x+1|>2",
+          "x<−3 or x>1, (−∞,−3)∪(1,∞)."
+        ],
+        "real": [
+          "Risk constraint",
+          "A model requires deviation from target 100 to be at most 5 units: |x−100|≤5 gives 95≤x≤105."
+        ],
+        "remember": "AND means overlap; OR means union; infinity is never an endpoint you reach.",
+        "source": "Kaufmann 3e interval reference and later §2.7; Blitzer P.1 sets and §1.7; Goldman §7.7.",
+        "priority": "Essential bridge practice"
+      },
+      "Counting arrangements: permutations and combinations": {
+        "feel": "Selecting two team members is different from naming a first and second place. The same pair can have two orders.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Ordered",
+              "Unordered"
+            ],
+            [
+              "AB, BA",
+              "{A,B}"
+            ],
+            [
+              "AC, CA",
+              "{A,C}"
+            ],
+            [
+              "BC, CB",
+              "{B,C}"
+            ]
+          ]
+        },
+        "why": "Each unordered r-element selection has r! orders, so dividing the ordered count by r! removes duplicates.",
+        "traditional": [
+          "How many 3-person teams from 5?",
+          "C(5,3)=10."
+        ],
+        "real": [
+          "Research design",
+          "Choose 3 distinct strategies from 8 to form an unordered portfolio: C(8,3)=56, before considering weights or correlations."
+        ],
+        "remember": "Ask: does order matter? Can items repeat?",
+        "source": "Goldman §§12.1–12.2; later probability/counting in college algebra.",
+        "priority": "Preview — probability foundation"
+      },
+      "Sampling, selection bias and misleading graphs": {
+        "feel": "A statistic is a view through a window; the window may exclude the very observations you need.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Universe",
+              "Included",
+              "Excluded"
+            ],
+            [
+              "All 100 backtests",
+              "20 survivors",
+              "80 failed/retired"
+            ],
+            [
+              "10 winning survivors",
+              "50% of survivors",
+              "not 50% of all"
+            ]
+          ]
+        },
+        "why": "Averages can conceal differences between groups; truncating an axis exaggerates visual changes. A combined mean is valid mathematically but may not describe either subgroup well.",
+        "traditional": [
+          "A survey receives 30 voluntary replies out of 200 invitations. Is it a random sample?",
+          "Not necessarily; nonresponse and self-selection may bias it."
+        ],
+        "real": [
+          "Quant research",
+          "Keep failed strategies and delisted assets in the study universe where appropriate; otherwise estimated historical performance can be distorted."
+        ],
+        "remember": "Ask who is missing, what denominator is used, and whether the graph is honest.",
+        "source": "Goldman §§12.5–12.7; general statistical cautions (original examples).",
+        "priority": "Useful for quantitative finance"
       }
     },
     "exercises": [
@@ -2051,6 +3104,12 @@ window.MATH_VISUAL_DATA = {
         "A fair die is rolled once. P(not rolling 1 or 2)?",
         "Find the complement.",
         "4/6=2/3."
+      ],
+      [
+        "Bridge",
+        "Write solution of −3≤2x+1<7 in interval notation.",
+        "Subtract 1 then divide by positive 2.",
+        "[−2,3)."
       ]
     ]
   },
@@ -2203,6 +3262,114 @@ window.MATH_VISUAL_DATA = {
           "C=199+10g; at 6 extra GB, ₹259. Real plans may have tiers."
         ],
         "remember": "Intercept = start; slope = change per unit."
+      },
+      "Similarity, Pythagoras and distance": {
+        "feel": "Horizontal and vertical differences are the legs of an invisible right triangle joining two points.",
+        "visual": {
+          "kind": "plot",
+          "data": [
+            "slope",
+            [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "Horizontal distance 3, vertical distance 4; diagonal distance 5."
+          ]
+        },
+        "why": "The coordinate grid turns geometry into algebra: the Pythagorean theorem gives the diagonal, while averaging each coordinate gives the midpoint.",
+        "traditional": [
+          "Find distance from (−2,1) to (4,9)",
+          "√(6²+8²)=10."
+        ],
+        "real": [
+          "Robotics",
+          "Moving 6 m east and 8 m north has straight-line displacement 10 m, but travelled path length 14 m."
+        ],
+        "remember": "Distance uses squares; slope uses signed differences.",
+        "source": "Goldman §§9.1–9.2, 9.7–9.8; Blitzer §2.8 (midpoint is later).",
+        "priority": "Useful geometry foundation"
+      },
+      "Right-triangle trigonometry and transformations": {
+        "feel": "Angles control proportions of sides, and transformations move or flip points without stretching them.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Transformation",
+              "Point (2,3) becomes"
+            ],
+            [
+              "Translate (+4,−1)",
+              "(6,2)"
+            ],
+            [
+              "Reflect in x-axis",
+              "(2,−3)"
+            ],
+            [
+              "Rotate 90° CCW",
+              "(−3,2)"
+            ]
+          ]
+        },
+        "why": "Similar right triangles share side ratios. Rigid transformations preserve lengths, unlike a scaling operation.",
+        "traditional": [
+          "For opposite=5 and adjacent=12, find sin and tan",
+          "Hypotenuse=13; sin=5/13, tan=5/12."
+        ],
+        "real": [
+          "Graphics programming",
+          "A point in a 2D game is translated by a movement vector. Rotations/reflections change its coordinates while preserving its distance from the rotation center where applicable."
+        ],
+        "remember": "Trig ratios depend on angle; transformations act on coordinates.",
+        "source": "Goldman §§9.1–9.4, 9.9–9.10.",
+        "priority": "Preview — study fully with trigonometry"
+      },
+      "Systems of two linear equations": {
+        "feel": "Each equation is a line of possible pairs. Only the crossing satisfies both constraints.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Equation",
+              "Eliminate y"
+            ],
+            [
+              "x+y=10",
+              "x+y=10"
+            ],
+            [
+              "x−y=4",
+              "x−y=4"
+            ],
+            [
+              "Add",
+              "2x=14"
+            ],
+            [
+              "Check",
+              "(7,3) satisfies both"
+            ]
+          ]
+        },
+        "why": "Adding equivalent equations removes one variable while retaining necessary conditions; substitute back to verify both.",
+        "traditional": [
+          "Solve 2x+y=11 and x−y=1",
+          "x=4,y=3."
+        ],
+        "real": [
+          "Business",
+          "20 tickets sold, adult ₹100 and student ₹60, revenue ₹1,600. a+s=20 and 100a+60s=1600 ⇒ a=10,s=10."
+        ],
+        "remember": "One pair must satisfy every equation.",
+        "source": "Goldman §§7.3, 7.5–7.6, 7.8 optional; college algebra systems chapters.",
+        "priority": "Preview — full study in College Algebra"
       }
     },
     "exercises": [
@@ -2223,6 +3390,12 @@ window.MATH_VISUAL_DATA = {
         "Find the line through (0,−2) and (3,7).",
         "Use slope and the y-intercept.",
         "y=3x−2."
+      ],
+      [
+        "Preview",
+        "Two lines y=2x+1 and y=−x+7 intersect where?",
+        "Equate the two expressions.",
+        "(2,5)."
       ]
     ]
   }

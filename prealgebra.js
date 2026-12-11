@@ -1,5 +1,4 @@
-// Original FinanceLab study notes aligned to Fearon's Pre-Algebra (1997), Chapters 1–13.
-// Supplemental examples and financial applications are illustrative, not textbook extracts or market data.
+// Original FinanceLab notes: Fearon foundation plus cross-text prerequisite audit. No copied textbook exercises or figures.
 window.LESSONS.push(...[
   {
     "id": "pa-01",
@@ -8,7 +7,7 @@ window.LESSONS.push(...[
     "unit": "01 · Arithmetic and number properties",
     "title": "01 · Whole numbers",
     "description": "Arithmetic, estimation, exponents and logical reasoning. Textbook pp. 2–31.",
-    "minutes": 12,
+    "minutes": 20,
     "objective": "Use arithmetic fluently, check estimates and express relationships without guessing blindly.",
     "concepts": [
       {
@@ -40,6 +39,30 @@ window.LESSONS.push(...[
         "hook": "A reusable algebraic insight",
         "body": "A two-digit number with tens digit a and units digit b equals 10a + b; its reverse equals 10b + a. Their difference is 9(a − b).",
         "example": "75 − 57 = 9(7 − 5) = 18."
+      },
+      {
+        "title": "Sets and mathematical membership",
+        "hook": "Describe a collection precisely",
+        "body": "A set contains distinct elements. Use roster {2,4,6}, set-builder {x∈ℤ : 0<x<7 and x is even}, ∈ for membership, ∉ for nonmembership, ∅ for the empty set, and ⊆ for subset. Equal sets contain exactly the same elements; order and repeats do not matter. ∅ and A are subsets of A.",
+        "example": "2∈{2,4}; {2}⊆{2,4}; {2,4}={4,2}.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Set union and intersection",
+        "hook": "Combine or overlap",
+        "body": "A∪B contains elements in either set (including both); A∩B contains elements in both. Disjoint sets have empty intersection. The number of elements in a finite union is |A|+|B|−|A∩B|.",
+        "example": "A={1,2,3}, B={3,4}; A∪B={1,2,3,4}; A∩B={3}.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1 (union/intersection explicit in Blitzer P.1).",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "The real number system",
+        "hook": "Know which number family you are using",
+        "body": "Natural numbers (here 1,2,…), whole numbers (0,1,2,…), integers ℤ, rational numbers ℚ={p/q : p,q∈ℤ,q≠0}, irrational numbers (not rational), and real numbers ℝ (rational or irrational). ℕ⊆whole⊆ℤ⊆ℚ⊆ℝ. Some authors include 0 in ℕ; follow the stated convention.",
+        "example": "−4 is integer, rational and real; √2 and π are irrational and real; 0.25 is rational.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; Goldman §5.1",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -80,6 +103,18 @@ window.LESSONS.push(...[
       [
         "Reversed digits",
         "A two-digit number with tens digit a and units digit b equals 10a + b; its reverse equals 10b + a. Their difference is 9(a − b)."
+      ],
+      [
+        "Sets and mathematical membership",
+        "A set contains distinct elements. Use roster {2,4,6}, set-builder {x∈ℤ : 0<x<7 and x is even}, ∈ for membership, ∉ for nonmembership, ∅ for the empty set, and ⊆ for subset. Equal sets contain exactly the same elements; order and repeats do not matter. ∅ and A are subsets of A."
+      ],
+      [
+        "Set union and intersection",
+        "A∪B contains elements in either set (including both); A∩B contains elements in both. Disjoint sets have empty intersection. The number of elements in a finite union is |A|+|B|−|A∩B|."
+      ],
+      [
+        "The real number system",
+        "Natural numbers (here 1,2,…), whole numbers (0,1,2,…), integers ℤ, rational numbers ℚ={p/q : p,q∈ℤ,q≠0}, irrational numbers (not rational), and real numbers ℝ (rational or irrational). ℕ⊆whole⊆ℤ⊆ℚ⊆ℝ. Some authors include 0 in ℕ; follow the stated convention."
       ]
     ],
     "quiz": {
@@ -129,7 +164,7 @@ window.LESSONS.push(...[
     "unit": "01 · Arithmetic and number properties",
     "title": "02 · Expressions and mathematical properties",
     "description": "Order of operations, equality and arithmetic laws. Textbook pp. 32–57.",
-    "minutes": 12,
+    "minutes": 18,
     "objective": "Apply the order of operations and explain the properties that justify simplification.",
     "concepts": [
       {
@@ -153,7 +188,7 @@ window.LESSONS.push(...[
       {
         "title": "Identity and zero",
         "hook": "What stays unchanged",
-        "body": "a+0=a; a×1=a; a×0=0; a/1=a. For a≠0, a/a=1 and 0/a=0. Division by zero is undefined.",
+        "body": "a+0=a; a×1=a; a×0=0; a/1=a. For a≠0, a/a=1 and 0/a=0. Division by zero is undefined. Zero has no reciprocal; 0/0 is undefined.",
         "example": "7×0=0, but 7÷0 is undefined."
       },
       {
@@ -161,6 +196,22 @@ window.LESSONS.push(...[
         "hook": "Value versus statement",
         "body": "An expression has a value; an equation asserts equality between expressions. Rectangle area is length × width; square area is side².",
         "example": "3+5 is an expression; 3+5=12−4 is a true equation."
+      },
+      {
+        "title": "Closure, inverses and equality laws",
+        "hook": "Know what makes an algebra step legal",
+        "body": "Real numbers are closed under +, −, ×, and division by a nonzero real number. The additive inverse of a is −a, the multiplicative inverse is 1/a for a≠0. Equality is reflexive (a=a), symmetric (a=b⇒b=a), and transitive (a=b,b=c⇒a=c). Subtraction is addition of the opposite; division is multiplication by the reciprocal.",
+        "example": "3+(-3)=0; 3×(1/3)=1; integers are not closed under division because 1÷2=1/2.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Integer exponent laws",
+        "hook": "Powers combine by counting factors",
+        "body": "For nonzero bases where needed: a^m a^n=a^(m+n); a^m/a^n=a^(m−n); (a^m)^n=a^(mn); (ab)^n=a^n b^n; (a/b)^n=a^n/b^n (b≠0); a^0=1 and a^(−n)=1/a^n for a≠0. Do not use a^0 rule at a=0. A negative exponent means reciprocal, not negative value.",
+        "example": "(2x³y⁻²)²=4x⁶/y⁴ for x,y≠0.",
+        "source": "Kaufmann–Schwitters §0.2; Kaufmann §1.2; Blitzer §P.2",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -188,11 +239,19 @@ window.LESSONS.push(...[
       ],
       [
         "Identity and zero",
-        "a+0=a; a×1=a; a×0=0; a/1=a. For a≠0, a/a=1 and 0/a=0. Division by zero is undefined."
+        "a+0=a; a×1=a; a×0=0; a/1=a. For a≠0, a/a=1 and 0/a=0. Division by zero is undefined. Zero has no reciprocal; 0/0 is undefined."
       ],
       [
         "Expressions, equations and area",
         "An expression has a value; an equation asserts equality between expressions. Rectangle area is length × width; square area is side²."
+      ],
+      [
+        "Closure, inverses and equality laws",
+        "Real numbers are closed under +, −, ×, and division by a nonzero real number. The additive inverse of a is −a, the multiplicative inverse is 1/a for a≠0. Equality is reflexive (a=a), symmetric (a=b⇒b=a), and transitive (a=b,b=c⇒a=c). Subtraction is addition of the opposite; division is multiplication by the reciprocal."
+      ],
+      [
+        "Integer exponent laws",
+        "For nonzero bases where needed: a^m a^n=a^(m+n); a^m/a^n=a^(m−n); (a^m)^n=a^(mn); (ab)^n=a^n b^n; (a/b)^n=a^n/b^n (b≠0); a^0=1 and a^(−n)=1/a^n for a≠0. Do not use a^0 rule at a=0. A negative exponent means reciprocal, not negative value."
       ]
     ],
     "quiz": {
@@ -250,7 +309,7 @@ window.LESSONS.push(...[
     "unit": "02 · Introduction to algebra",
     "title": "03 · Variable expressions",
     "description": "Variables, coefficients, like terms, evaluation and volume. Textbook pp. 60–81.",
-    "minutes": 12,
+    "minutes": 23,
     "objective": "Distinguish expressions from equations, combine like terms and evaluate using substitution.",
     "concepts": [
       {
@@ -276,6 +335,46 @@ window.LESSONS.push(...[
         "hook": "Count cubic units",
         "body": "Volume measures three-dimensional space. A rectangular prism has V=lwh.",
         "example": "A 2×3×4 cuboid has volume 24 cubic units."
+      },
+      {
+        "title": "Monomials, polynomials and degree",
+        "hook": "Build algebra from terms",
+        "body": "A polynomial in x is a finite sum of terms a_k x^k with real coefficients and nonnegative integer powers k. A monomial is one term, binomial two, trinomial three. Degree is highest exponent with nonzero coefficient; the zero polynomial has no ordinary degree. Standard form is descending powers. In multiple variables, a term's total degree is the sum of exponents.",
+        "example": "−2x³+4x−8 has degree 3 and leading coefficient −2; x⁻¹+1 and √x are not polynomials.",
+        "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Polynomial arithmetic and division by monomials",
+        "hook": "Every term participates",
+        "body": "Add/subtract by combining like terms, distribute a minus to the entire subtracted polynomial. Multiply each term of one polynomial by each term of the other. Divide each numerator term by a nonzero monomial; simplify using exponent rules and keep restrictions.",
+        "example": "(2x+3)(x−4)=2x²−5x−12; (6x³−9x²)/(3x)=2x²−3x, x≠0.",
+        "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Special products and Pascal's triangle",
+        "hook": "Recognize expansion patterns",
+        "body": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b². Cubes: (a±b)³=a³±3a²b+3ab²±b³. For (a+b)^n with whole n≥0, coefficients follow Pascal rows; each interior entry is the sum of the two above.",
+        "example": "(x+4)²=x²+8x+16; (x+2)³=x³+6x²+12x+8.",
+        "source": "Kaufmann–Schwitters §0.3; Kaufmann §1.3; Blitzer §P.4; Goldman §§6.1–6.5; binomial expansion emphasized in Kaufmann.",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Geometry reference: area, volume and surface area",
+        "hook": "Measure different dimensions",
+        "body": "Triangle A=bh/2; parallelogram A=bh; trapezoid A=h(b₁+b₂)/2; circle A=πr², circumference 2πr; prism V=Bh, cylinder V=πr²h; pyramid/cone V=Bh/3; closed cylinder S=2πr²+2πrh; cone S=πr²+πrs with slant height s; sphere V=4πr³/3 and S=4πr². Area uses squared units, volume cubed; surface area sums external faces. For right prisms S=2B+perimeter×h; regular right pyramids S=B+perimeter×slant height/2.",
+        "example": "Cylinder with r=2,h=5: V=20π; closed surface area=28π.",
+        "source": "Goldman §§8.1–8.8; college-book geometry reference pages.",
+        "priority": "Useful geometry foundation"
+      },
+      {
+        "title": "Polynomial long division and fractional-power factoring",
+        "hook": "Preview extended algebra techniques",
+        "body": "Polynomial long division: divide leading terms, multiply divisor by quotient term, subtract, repeat until remainder degree < divisor degree. P=DQ+R, D nonzero. Blitzer P.5 also factors expressions with rational exponents: extract the smallest exponent of a common positive base, e.g. x^(−1/2) from x^(1/2)+x^(−1/2) when x>0.",
+        "example": "(x²+3x+2)÷(x+1)=x+2, remainder 0; x^(1/2)+x^(−1/2)=x^(−1/2)(x+1).",
+        "source": "Goldman §6.5; Blitzer §P.5 fractional powers; college main polynomial division chapters.",
+        "priority": "Preview — full study in College Algebra"
       }
     ],
     "interactive": "prealgebra",
@@ -308,6 +407,26 @@ window.LESSONS.push(...[
       [
         "Volume",
         "Volume measures three-dimensional space. A rectangular prism has V=lwh."
+      ],
+      [
+        "Monomials, polynomials and degree",
+        "A polynomial in x is a finite sum of terms a_k x^k with real coefficients and nonnegative integer powers k. A monomial is one term, binomial two, trinomial three. Degree is highest exponent with nonzero coefficient; the zero polynomial has no ordinary degree. Standard form is descending powers. In multiple variables, a term's total degree is the sum of exponents."
+      ],
+      [
+        "Polynomial arithmetic and division by monomials",
+        "Add/subtract by combining like terms, distribute a minus to the entire subtracted polynomial. Multiply each term of one polynomial by each term of the other. Divide each numerator term by a nonzero monomial; simplify using exponent rules and keep restrictions."
+      ],
+      [
+        "Special products and Pascal's triangle",
+        "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b². Cubes: (a±b)³=a³±3a²b+3ab²±b³. For (a+b)^n with whole n≥0, coefficients follow Pascal rows; each interior entry is the sum of the two above."
+      ],
+      [
+        "Geometry reference: area, volume and surface area",
+        "Triangle A=bh/2; parallelogram A=bh; trapezoid A=h(b₁+b₂)/2; circle A=πr², circumference 2πr; prism V=Bh, cylinder V=πr²h; pyramid/cone V=Bh/3; closed cylinder S=2πr²+2πrh; cone S=πr²+πrs with slant height s; sphere V=4πr³/3 and S=4πr². Area uses squared units, volume cubed; surface area sums external faces. For right prisms S=2B+perimeter×h; regular right pyramids S=B+perimeter×slant height/2."
+      ],
+      [
+        "Polynomial long division and fractional-power factoring",
+        "Polynomial long division: divide leading terms, multiply divisor by quotient term, subtract, repeat until remainder degree < divisor degree. P=DQ+R, D nonzero. Blitzer P.5 also factors expressions with rational exponents: extract the smallest exponent of a common positive base, e.g. x^(−1/2) from x^(1/2)+x^(−1/2) when x>0."
       ]
     ],
     "quiz": {
@@ -365,7 +484,7 @@ window.LESSONS.push(...[
     "unit": "02 · Introduction to algebra",
     "title": "04 · Variable equations",
     "description": "Equality, inverse operations, formulas and modelling. Textbook pp. 82–109.",
-    "minutes": 12,
+    "minutes": 23,
     "objective": "Isolate unknowns while preserving equivalent equations and verify the result.",
     "concepts": [
       {
@@ -397,6 +516,38 @@ window.LESSONS.push(...[
         "hook": "Describe a relationship",
         "body": "Observe a pattern, propose an expression and test it. A constant difference suggests a linear rule, although finite observations alone do not prove it.",
         "example": "4,6,8,10 for n=1,2,3,4 can be modelled by 2n+2."
+      },
+      {
+        "title": "Multi-step equations and rational equations",
+        "hook": "Preserve the set of solutions",
+        "body": "Expand, collect variable terms on one side, constants on the other. An identity holds for all allowed inputs; a contradiction has no solution. In rational equations, first exclude zeros of denominators, multiply by LCD on both sides, solve, and substitute into the original to reject invalid roots.",
+        "example": "3(x+4)=2x+19 ⇒ x=7; x/(x−1)=2 ⇒ x=2, with x≠1.",
+        "source": "Goldman §§3.2, 5.3–5.7; rational expressions in all college reviews; Blitzer §1.2.",
+        "priority": "Essential bridge practice"
+      },
+      {
+        "title": "Zero-product rule and quadratic preview",
+        "hook": "Products expose roots",
+        "body": "If real factors u,v have uv=0, then u=0 or v=0. Move everything to one side before factoring a quadratic. Square-root method x²=k gives x=±√k when k>0, x=0 when k=0, no real solution when k<0. Completing the square transforms ax²+bx+c=0 (a≠0) into a square; quadratic formula x=(−b±√(b²−4ac))/(2a). Discriminant gives 2, 1, or 0 real roots for positive, zero, or negative values.",
+        "example": "x²−7x+12=0 ⇒ (x−3)(x−4)=0 ⇒ x=3 or 4.",
+        "source": "Goldman §§6.7, 11.1–11.5; college texts' main equation chapters.",
+        "priority": "Preview — formal mastery in College Algebra"
+      },
+      {
+        "title": "Physical models: balance, motion and parallel rates",
+        "hook": "Translate a real situation into an equation",
+        "body": "For a negligible-weight lever in static equilibrium with perpendicular forces, F₁d₁=F₂d₂ about the pivot. Constant speed uses d=vt; momentum p=mv in one dimension with sign. Positive resistances in series add; parallel resistances obey 1/R=Σ1/Rᵢ. These are models with specific assumptions.",
+        "example": "For a 4 m ideal lever, 60 N at x balances 20 N at 4−x: 60x=20(4−x) ⇒ x=1 m.",
+        "source": "Goldman §§3.3–3.4, 5.8 (electronics optional).",
+        "priority": "Useful modelling enrichment"
+      },
+      {
+        "title": "Radical equations and extraneous solutions",
+        "hook": "Check after squaring",
+        "body": "For real radical equations, require nonnegative even-root radicands and nonnegative isolated even-root side. Isolate a radical, raise both sides to its index, solve and verify every candidate in original equation. Squaring may introduce extra solutions.",
+        "example": "√(x+5)=x−1 ⇒ x≥1; x+5=(x−1)² ⇒ x²−3x−4=0 ⇒ x=4 or −1; only 4 works.",
+        "source": "Goldman §10.6; later college miscellaneous equations.",
+        "priority": "Preview — full study in College Algebra"
       }
     ],
     "interactive": "prealgebra",
@@ -437,6 +588,22 @@ window.LESSONS.push(...[
       [
         "Pattern recognition",
         "Observe a pattern, propose an expression and test it. A constant difference suggests a linear rule, although finite observations alone do not prove it."
+      ],
+      [
+        "Multi-step equations and rational equations",
+        "Expand, collect variable terms on one side, constants on the other. An identity holds for all allowed inputs; a contradiction has no solution. In rational equations, first exclude zeros of denominators, multiply by LCD on both sides, solve, and substitute into the original to reject invalid roots."
+      ],
+      [
+        "Zero-product rule and quadratic preview",
+        "If real factors u,v have uv=0, then u=0 or v=0. Move everything to one side before factoring a quadratic. Square-root method x²=k gives x=±√k when k>0, x=0 when k=0, no real solution when k<0. Completing the square transforms ax²+bx+c=0 (a≠0) into a square; quadratic formula x=(−b±√(b²−4ac))/(2a). Discriminant gives 2, 1, or 0 real roots for positive, zero, or negative values."
+      ],
+      [
+        "Physical models: balance, motion and parallel rates",
+        "For a negligible-weight lever in static equilibrium with perpendicular forces, F₁d₁=F₂d₂ about the pivot. Constant speed uses d=vt; momentum p=mv in one dimension with sign. Positive resistances in series add; parallel resistances obey 1/R=Σ1/Rᵢ. These are models with specific assumptions."
+      ],
+      [
+        "Radical equations and extraneous solutions",
+        "For real radical equations, require nonnegative even-root radicands and nonnegative isolated even-root side. Isolate a radical, raise both sides to its index, solve and verify every candidate in original equation. Squaring may introduce extra solutions."
       ]
     ],
     "quiz": {
@@ -494,7 +661,7 @@ window.LESSONS.push(...[
     "unit": "02 · Introduction to algebra",
     "title": "05 · Decimals and scientific notation",
     "description": "Decimal arithmetic, powers of ten and frequency. Textbook pp. 110–141.",
-    "minutes": 12,
+    "minutes": 13,
     "objective": "Use place value to perform decimal operations and express large and small numbers.",
     "concepts": [
       {
@@ -520,6 +687,14 @@ window.LESSONS.push(...[
         "hook": "Count occurrences",
         "body": "Frequency counts how often a value or event occurs. A frequency table groups observations by value or category.",
         "example": "12 wins, 7 losses, 3 breakeven trades total 22 observations."
+      },
+      {
+        "title": "Scientific notation calculations and significant scale",
+        "hook": "Compute with coefficients and powers separately",
+        "body": "For nonzero signed numbers, write a×10^n with 1≤|a|<10. Multiply/divide coefficients and add/subtract exponents, then renormalize. For addition/subtraction, first express terms using a common power of ten. Zero is ordinarily written 0.",
+        "example": "(3×10⁵)(4×10⁻²)=12×10³=1.2×10⁴.",
+        "source": "Kaufmann–Schwitters §0.2; Kaufmann §1.2; Blitzer §P.2",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -552,6 +727,10 @@ window.LESSONS.push(...[
       [
         "Frequency",
         "Frequency counts how often a value or event occurs. A frequency table groups observations by value or category."
+      ],
+      [
+        "Scientific notation calculations and significant scale",
+        "For nonzero signed numbers, write a×10^n with 1≤|a|<10. Multiply/divide coefficients and add/subtract exponents, then renormalize. For addition/subtraction, first express terms using a common power of ten. Zero is ordinarily written 0."
       ]
     ],
     "quiz": {
@@ -598,7 +777,7 @@ window.LESSONS.push(...[
     "unit": "03 · Factors and fractions",
     "title": "06 · Factors and multiples",
     "description": "Divisibility, prime factorization, GCF/HCF and LCM. Textbook pp. 144–163.",
-    "minutes": 12,
+    "minutes": 20,
     "objective": "Distinguish factors from multiples and find GCF and LCM efficiently.",
     "concepts": [
       {
@@ -636,6 +815,22 @@ window.LESSONS.push(...[
         "hook": "Observe, model and compare",
         "body": "Use tables or bar graphs to compare counts, then propose and verify a pattern.",
         "example": "A pattern 4,6,8,10 at n=1,2,3,4 fits f(n)=2n+2."
+      },
+      {
+        "title": "Factoring: common factors and grouping",
+        "hook": "Reverse distribution",
+        "body": "Factor out the GCF of coefficients and the lowest shared variable powers. Group terms when groups reveal the same binomial factor. Always multiply factors back to verify and factor completely over the intended number system.",
+        "example": "6x²+9x=3x(2x+3); xy+2x+3y+6=(x+3)(y+2).",
+        "source": "Kaufmann–Schwitters §0.4; Kaufmann §1.4; Blitzer §P.5; Goldman §6.6",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Factoring quadratics and special patterns",
+        "hook": "Find the hidden product",
+        "body": "x²+bx+c=(x+r)(x+s) if r+s=b and rs=c. For ax²+bx+c, find integer factors of ac summing to b, split the middle term and group if possible. a²−b²=(a−b)(a+b); a³±b³=(a±b)(a²∓ab+b²). Perfect-square trinomials reverse special products. Not every polynomial factors over integers.",
+        "example": "6x²+11x+3=6x²+9x+2x+3=(3x+1)(2x+3).",
+        "source": "Kaufmann–Schwitters §0.4; Kaufmann §1.4; Blitzer §P.5; Goldman §6.6",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -680,6 +875,14 @@ window.LESSONS.push(...[
       [
         "Patterns and bar graphs",
         "Use tables or bar graphs to compare counts, then propose and verify a pattern."
+      ],
+      [
+        "Factoring: common factors and grouping",
+        "Factor out the GCF of coefficients and the lowest shared variable powers. Group terms when groups reveal the same binomial factor. Always multiply factors back to verify and factor completely over the intended number system."
+      ],
+      [
+        "Factoring quadratics and special patterns",
+        "x²+bx+c=(x+r)(x+s) if r+s=b and rs=c. For ax²+bx+c, find integer factors of ac summing to b, split the middle term and group if possible. a²−b²=(a−b)(a+b); a³±b³=(a±b)(a²∓ab+b²). Perfect-square trinomials reverse special products. Not every polynomial factors over integers."
       ]
     ],
     "quiz": {
@@ -731,13 +934,13 @@ window.LESSONS.push(...[
     "unit": "03 · Factors and fractions",
     "title": "07 · Fractions and mixed numbers",
     "description": "Equivalent fractions, conversion, counting and mean. Textbook pp. 164–189.",
-    "minutes": 12,
+    "minutes": 23,
     "objective": "Represent fractions in multiple forms, simplify and compare them.",
     "concepts": [
       {
         "title": "Fraction meaning",
         "hook": "Equal pieces or division",
-        "body": "a/b=a÷b with b≠0. For nonnegative fractions with positive denominators, proper fractions have a<b; improper fractions have a≥b; mixed numbers combine a whole and proper fraction.",
+        "body": "a/b=a÷b with b≠0. For nonnegative fractions with positive denominators, proper fractions have a<b; improper fractions have a≥b; mixed numbers combine a whole and proper fraction. Denominator gives the number of equal parts in a whole and hence the size 1/b of one part.",
         "example": "3/4 is three of four equal parts; 7/4=1¾."
       },
       {
@@ -775,6 +978,22 @@ window.LESSONS.push(...[
         "hook": "Share total evenly",
         "body": "The arithmetic mean of n>0 observations is their sum divided by n.",
         "example": "(10+20+30+40)/4=25. Also see the existing FinanceLab arithmetic return lesson for investment applications."
+      },
+      {
+        "title": "Repeating decimals and exact rational values",
+        "hook": "Separate exact from approximate",
+        "body": "A terminating decimal or eventually repeating decimal is rational. To convert a repeat, let x be the decimal, multiply by a suitable power of ten, subtract aligned repeating tails, then solve. A reduced fraction terminates in base 10 exactly when its positive denominator has no prime factors other than 2 and 5.",
+        "example": "x=0.272727…; 100x=27.272727…; 99x=27 ⇒ x=3/11.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; Goldman §§5.1–5.2",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Rational expressions and domain restrictions",
+        "hook": "A variable denominator is a condition",
+        "body": "A rational expression P(x)/Q(x) is a quotient of polynomials with Q(x)≠0. Factor first, then cancel common nonzero factors. Retain every restriction from the original expression even after cancellation. A zero numerator is allowed if the denominator is nonzero.",
+        "example": "(x²−9)/(x−3)=x+3, but x≠3; the original is undefined at 3.",
+        "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -798,7 +1017,7 @@ window.LESSONS.push(...[
     "flashcards": [
       [
         "Fraction meaning",
-        "a/b=a÷b with b≠0. For nonnegative fractions with positive denominators, proper fractions have a<b; improper fractions have a≥b; mixed numbers combine a whole and proper fraction."
+        "a/b=a÷b with b≠0. For nonnegative fractions with positive denominators, proper fractions have a<b; improper fractions have a≥b; mixed numbers combine a whole and proper fraction. Denominator gives the number of equal parts in a whole and hence the size 1/b of one part."
       ],
       [
         "Mixed number conversion",
@@ -823,6 +1042,14 @@ window.LESSONS.push(...[
       [
         "Arithmetic mean",
         "The arithmetic mean of n>0 observations is their sum divided by n."
+      ],
+      [
+        "Repeating decimals and exact rational values",
+        "A terminating decimal or eventually repeating decimal is rational. To convert a repeat, let x be the decimal, multiply by a suitable power of ten, subtract aligned repeating tails, then solve. A reduced fraction terminates in base 10 exactly when its positive denominator has no prime factors other than 2 and 5."
+      ],
+      [
+        "Rational expressions and domain restrictions",
+        "A rational expression P(x)/Q(x) is a quotient of polynomials with Q(x)≠0. Factor first, then cancel common nonzero factors. Retain every restriction from the original expression even after cancellation. A zero numerator is allowed if the denominator is nonzero."
       ]
     ],
     "quiz": {
@@ -874,7 +1101,7 @@ window.LESSONS.push(...[
     "unit": "04 · Fraction operations and percentages",
     "title": "08 · Adding and subtracting fractions",
     "description": "Common denominators, mixed numbers, median and mode. Textbook pp. 192–217.",
-    "minutes": 12,
+    "minutes": 15,
     "objective": "Add or subtract fractions using equivalent representations; identify median and mode.",
     "concepts": [
       {
@@ -906,6 +1133,14 @@ window.LESSONS.push(...[
         "hook": "Most frequent value",
         "body": "A mode is a most frequent observation. Under the common introductory convention, equally frequent unique values give no mode; ties at a repeated maximum give multiple modes.",
         "example": "2,4,4,7,8 has mode 4 and mean 5."
+      },
+      {
+        "title": "LCD for algebraic fractions",
+        "hook": "Find the shared denominator in factors",
+        "body": "Factor each denominator. Form the LCD with every distinct factor to its highest required exponent. Convert each fraction to that LCD, combine numerator terms, simplify, and keep all original excluded values.",
+        "example": "1/x+1/(x+2)=(2x+2)/(x(x+2)), x≠0,−2.",
+        "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -942,6 +1177,10 @@ window.LESSONS.push(...[
       [
         "Mode",
         "A mode is a most frequent observation. Under the common introductory convention, equally frequent unique values give no mode; ties at a repeated maximum give multiple modes."
+      ],
+      [
+        "LCD for algebraic fractions",
+        "Factor each denominator. Form the LCD with every distinct factor to its highest required exponent. Convert each fraction to that LCD, combine numerator terms, simplify, and keep all original excluded values."
       ]
     ],
     "quiz": {
@@ -1005,7 +1244,7 @@ window.LESSONS.push(...[
     "unit": "04 · Fraction operations and percentages",
     "title": "09 · Multiplying and dividing fractions",
     "description": "Reciprocals, cancellation and range. Textbook pp. 218–241.",
-    "minutes": 12,
+    "minutes": 13,
     "objective": "Multiply and divide fractions, simplify factors and calculate range.",
     "concepts": [
       {
@@ -1031,6 +1270,14 @@ window.LESSONS.push(...[
         "hook": "Distance between extremes",
         "body": "Minimum is the smallest value; maximum is the largest. Range=maximum−minimum. It measures only the distance between extremes.",
         "example": "200,800,400,1000,600: range=800."
+      },
+      {
+        "title": "Products, quotients and complex fractions",
+        "hook": "Fractions can contain fractions",
+        "body": "For rational expressions, factor and multiply numerators and denominators; for division multiply by the reciprocal of the nonzero divisor. For a complex fraction, either simplify top/bottom separately then divide, or multiply the entire numerator and denominator by the LCD of all small denominators. Keep original exclusions including zeros of the divisor.",
+        "example": "(1/x+1/2)/(1/x)=(x+2)/2, x≠0.",
+        "source": "Kaufmann–Schwitters §0.5; Kaufmann §1.5; Blitzer §P.6",
+        "priority": "Core prerequisite"
       }
     ],
     "interactive": "prealgebra",
@@ -1063,6 +1310,10 @@ window.LESSONS.push(...[
       [
         "Range",
         "Minimum is the smallest value; maximum is the largest. Range=maximum−minimum. It measures only the distance between extremes."
+      ],
+      [
+        "Products, quotients and complex fractions",
+        "For rational expressions, factor and multiply numerators and denominators; for division multiply by the reciprocal of the nonzero divisor. For a complex fraction, either simplify top/bottom separately then divide, or multiply the entire numerator and denominator by the LCD of all small denominators. Keep original exclusions including zeros of the divisor."
       ]
     ],
     "quiz": {
@@ -1126,7 +1377,7 @@ window.LESSONS.push(...[
     "unit": "04 · Fraction operations and percentages",
     "title": "10 · Ratio, proportion and percent",
     "description": "Percentage changes, compounding and loss recovery. Textbook pp. 242–271.",
-    "minutes": 12,
+    "minutes": 20,
     "objective": "Translate between ratios, decimals and percentages and correctly identify the comparison base.",
     "concepts": [
       {
@@ -1164,6 +1415,22 @@ window.LESSONS.push(...[
         "hook": "A smaller base requires a bigger gain",
         "body": "For a fractional loss L with 0≤L<1, recovery rate=L/(1−L). A 100% loss cannot be recovered by a finite percentage gain on zero capital.",
         "example": "20% loss needs 25% gain; 50% loss needs 100%; 80% loss needs 400%."
+      },
+      {
+        "title": "Capture–recapture and model assumptions",
+        "hook": "Estimate an unseen population",
+        "body": "If M items are marked in a population of unknown size N, a well-mixed second sample of C contains R marked items, the simple proportion R/C≈M/N gives N≈MC/R for R>0. This is an approximate estimator, not an exact count. Assumes a closed population, retained marks, representative mixing and comparable capture probability.",
+        "example": "Mark 40 fish; later sample 50, with 10 marked ⇒ estimate 200 fish.",
+        "source": "Goldman §1.2.",
+        "priority": "Useful modelling enrichment"
+      },
+      {
+        "title": "Rates, units and dimensional analysis",
+        "hook": "Units behave like factors",
+        "body": "A rate compares different units. Multiply by conversion factors equal to one so unwanted units cancel. Area scales by the square of a length conversion, volume by the cube. Speed d/t, distance=rate×time for constant rate; mass=density×volume. Weighted average rates require the appropriate base.",
+        "example": "72 km/h × (1000 m/km) × (1 h/3600 s)=20 m/s. 1 m²=10,000 cm².",
+        "source": "Goldman §§3.3, 8.9–8.10.",
+        "priority": "Useful modelling enrichment"
       }
     ],
     "interactive": "prealgebra",
@@ -1204,6 +1471,14 @@ window.LESSONS.push(...[
       [
         "Drawdown recovery",
         "For a fractional loss L with 0≤L<1, recovery rate=L/(1−L). A 100% loss cannot be recovered by a finite percentage gain on zero capital."
+      ],
+      [
+        "Capture–recapture and model assumptions",
+        "If M items are marked in a population of unknown size N, a well-mixed second sample of C contains R marked items, the simple proportion R/C≈M/N gives N≈MC/R for R>0. This is an approximate estimator, not an exact count. Assumes a closed population, retained marks, representative mixing and comparable capture probability."
+      ],
+      [
+        "Rates, units and dimensional analysis",
+        "A rate compares different units. Multiply by conversion factors equal to one so unwanted units cancel. Area scales by the square of a length conversion, volume by the cube. Speed d/t, distance=rate×time for constant rate; mass=density×volume. Weighted average rates require the appropriate base."
       ]
     ],
     "quiz": {
@@ -1256,7 +1531,7 @@ window.LESSONS.push(...[
     "unit": "05 · Integers and coordinate geometry",
     "title": "11 · Integers",
     "description": "Signed numbers, absolute value and sign rules. Textbook pp. 274–297.",
-    "minutes": 12,
+    "minutes": 23,
     "objective": "Interpret positive and negative quantities and perform signed arithmetic.",
     "concepts": [
       {
@@ -1282,6 +1557,46 @@ window.LESSONS.push(...[
         "hook": "Grouping changes meaning",
         "body": "Parentheses determine whether the negative sign belongs to the base. Exponents have precedence over an ungrouped unary minus.",
         "example": "(−3)²=9 but −3²=−9."
+      },
+      {
+        "title": "Absolute value with variables and distances",
+        "hook": "Opposite is not always negative",
+        "body": "For real x, |x|=x if x≥0 and −x if x<0. |a−b|=|b−a| is distance between two points; |ab|=|a||b|; |a/b|=|a|/|b| (b≠0); |a+b|≤|a|+|b| (triangle inequality). −x can be positive, zero or negative.",
+        "example": "If x=−5, then −x=5; distance between −3 and 4 is |−3−4|=7.",
+        "source": "Kaufmann–Schwitters 8e §0.1; Kaufmann 3e §1.1; Blitzer 2e §P.1; triangle inequality explicit in Blitzer P.1",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Principal roots and simplifying radicals",
+        "hook": "Undo powers carefully",
+        "body": "√a is the nonnegative square root of a≥0. For even n, the principal nth root of nonnegative a is nonnegative; negative a has no real even root. Odd roots admit negative radicands. √(x²)=|x|; for odd n, nth root of x^n is x. Simplify by extracting perfect powers; radical product/quotient rules require real expressions and nonzero denominators.",
+        "example": "√72=√(36×2)=6√2; ∛(−27)=−3; √((-5)²)=5.",
+        "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Radical operations and rationalizing",
+        "hook": "Combine like radicals; remove root denominators",
+        "body": "Simplify radicals first and combine only matching indices and radicands. For a,b≥0, √a√b=√(ab); division requires b>0. Rationalize a one-term denominator by multiplying by a matching radical; for a two-term square-root denominator use its conjugate (a+b)(a−b)=a²−b². The same conjugate idea can rationalize a numerator when useful. Keep original domain conditions.",
+        "example": "2√12+√27=7√3; 1/(3+√2)=(3−√2)/7.",
+        "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Rational exponents",
+        "hook": "Roots are fractional powers",
+        "body": "For a>0, a^(m/n)=(nth root of a)^m=nth root of a^m for integers m and positive n. For negative bases, real roots with odd reduced denominator may exist; even denominators do not give real roots. Zero cannot have zero or negative powers under these rules. Apply exponent laws only when expressions are defined.",
+        "example": "27^(2/3)=3²=9; 16^(−3/4)=1/8.",
+        "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
+        "priority": "Core prerequisite"
+      },
+      {
+        "title": "Complex numbers and conjugates",
+        "hook": "Extend beyond real roots",
+        "body": "Define i by i²=−1. Complex numbers are a+bi with real a,b; equality requires equal real and imaginary parts. Add/subtract componentwise; multiply using distributivity and i²=−1. For division by nonzero c+di, multiply by c−di to make denominator c²+d². Powers of i cycle i,−1,−i,1. For real t>0, principal √(−t)=i√t.",
+        "example": "(2+3i)(1−i)=5+i; (1+i)/(2−i)=(1+3i)/5.",
+        "source": "Kaufmann–Schwitters §0.8; Kaufmann §1.8 (Blitzer §1.4)",
+        "priority": "Core for Kaufmann review; before Blitzer §1.4"
       }
     ],
     "interactive": "prealgebra",
@@ -1314,6 +1629,26 @@ window.LESSONS.push(...[
       [
         "Negative bases and powers",
         "Parentheses determine whether the negative sign belongs to the base. Exponents have precedence over an ungrouped unary minus."
+      ],
+      [
+        "Absolute value with variables and distances",
+        "For real x, |x|=x if x≥0 and −x if x<0. |a−b|=|b−a| is distance between two points; |ab|=|a||b|; |a/b|=|a|/|b| (b≠0); |a+b|≤|a|+|b| (triangle inequality). −x can be positive, zero or negative."
+      ],
+      [
+        "Principal roots and simplifying radicals",
+        "√a is the nonnegative square root of a≥0. For even n, the principal nth root of nonnegative a is nonnegative; negative a has no real even root. Odd roots admit negative radicands. √(x²)=|x|; for odd n, nth root of x^n is x. Simplify by extracting perfect powers; radical product/quotient rules require real expressions and nonzero denominators."
+      ],
+      [
+        "Radical operations and rationalizing",
+        "Simplify radicals first and combine only matching indices and radicands. For a,b≥0, √a√b=√(ab); division requires b>0. Rationalize a one-term denominator by multiplying by a matching radical; for a two-term square-root denominator use its conjugate (a+b)(a−b)=a²−b². The same conjugate idea can rationalize a numerator when useful. Keep original domain conditions."
+      ],
+      [
+        "Rational exponents",
+        "For a>0, a^(m/n)=(nth root of a)^m=nth root of a^m for integers m and positive n. For negative bases, real roots with odd reduced denominator may exist; even denominators do not give real roots. Zero cannot have zero or negative powers under these rules. Apply exponent laws only when expressions are defined."
+      ],
+      [
+        "Complex numbers and conjugates",
+        "Define i by i²=−1. Complex numbers are a+bi with real a,b; equality requires equal real and imaginary parts. Add/subtract componentwise; multiply using distributivity and i²=−1. For division by nonzero c+di, multiply by c−di to make denominator c²+d². Powers of i cycle i,−1,−i,1. For real t>0, principal √(−t)=i√t."
       ]
     ],
     "quiz": {
@@ -1365,7 +1700,7 @@ window.LESSONS.push(...[
     "unit": "05 · Integers and coordinate geometry",
     "title": "12 · Integers, inequalities and probability",
     "description": "Signed algebra, number lines and introductory probability. Textbook pp. 298–319.",
-    "minutes": 12,
+    "minutes": 23,
     "objective": "Solve inequalities, graph their solution sets and compute equally likely probabilities.",
     "concepts": [
       {
@@ -1403,6 +1738,30 @@ window.LESSONS.push(...[
         "hook": "Estimate, not guarantee",
         "body": "Historical frequency estimates an event probability under appropriate assumptions; future probabilities may differ.",
         "example": "60 profitable trades in 100 gives an observed win rate of 60%."
+      },
+      {
+        "title": "Compound inequalities and interval notation",
+        "hook": "Describe entire solution regions",
+        "body": "Use (a,b) for a<x<b; [a,b] includes both ends; mixed brackets include only the closed endpoint. Infinity always uses parentheses. A compound AND means intersection; OR means union. For a>0, |x|<a means −a<x<a; |x|>a means x<−a or x>a. Handle ≤ and ≥ similarly.",
+        "example": "x≥−1 and x<3 ⇒ [−1,3); |x−2|≤3 ⇒ [−1,5].",
+        "source": "Kaufmann 3e interval reference and later §2.7; Blitzer P.1 sets and §1.7; Goldman §7.7.",
+        "priority": "Essential bridge practice"
+      },
+      {
+        "title": "Counting arrangements: permutations and combinations",
+        "hook": "Order changes the count",
+        "body": "n! = n(n−1)…1, with 0!=1. Ordered selections without replacement: P(n,r)=n!/(n−r)!; unordered selections: C(n,r)=n!/(r!(n−r)!) for 0≤r≤n. Ordered r choices with n options at each stage and repetition allowed: n^r. Use the relevant assumptions.",
+        "example": "Choose 2 from 4: P(4,2)=12 ordered; C(4,2)=6 unordered.",
+        "source": "Goldman §§12.1–12.2; later probability/counting in college algebra.",
+        "priority": "Preview — probability foundation"
+      },
+      {
+        "title": "Sampling, selection bias and misleading graphs",
+        "hook": "Question what the data represents",
+        "body": "A sample may fail to represent its target population through selection, nonresponse, survivorship or measurement bias. A probability sample requires a defined random selection process; convenience sampling is not automatically random. Correlation alone does not establish causation. Compare subgroup sizes, use appropriate weighted rates and examine graph scales.",
+        "example": "If 10 of 20 surviving systems win, 50% among survivors does not imply 50% across all originally tested systems.",
+        "source": "Goldman §§12.5–12.7; general statistical cautions (original examples).",
+        "priority": "Useful for quantitative finance"
       }
     ],
     "interactive": "prealgebra",
@@ -1443,6 +1802,18 @@ window.LESSONS.push(...[
       [
         "Observed frequency",
         "Historical frequency estimates an event probability under appropriate assumptions; future probabilities may differ."
+      ],
+      [
+        "Compound inequalities and interval notation",
+        "Use (a,b) for a<x<b; [a,b] includes both ends; mixed brackets include only the closed endpoint. Infinity always uses parentheses. A compound AND means intersection; OR means union. For a>0, |x|<a means −a<x<a; |x|>a means x<−a or x>a. Handle ≤ and ≥ similarly."
+      ],
+      [
+        "Counting arrangements: permutations and combinations",
+        "n! = n(n−1)…1, with 0!=1. Ordered selections without replacement: P(n,r)=n!/(n−r)!; unordered selections: C(n,r)=n!/(r!(n−r)!) for 0≤r≤n. Ordered r choices with n options at each stage and repetition allowed: n^r. Use the relevant assumptions."
+      ],
+      [
+        "Sampling, selection bias and misleading graphs",
+        "A sample may fail to represent its target population through selection, nonresponse, survivorship or measurement bias. A probability sample requires a defined random selection process; convenience sampling is not automatically random. Correlation alone does not establish causation. Compare subgroup sizes, use appropriate weighted rates and examine graph scales."
       ]
     ],
     "quiz": {
@@ -1494,7 +1865,7 @@ window.LESSONS.push(...[
     "unit": "05 · Integers and coordinate geometry",
     "title": "13 · Coordinate plane and slope",
     "description": "Ordered pairs, line graphs, slope and linear models. Textbook pp. 320–337.",
-    "minutes": 12,
+    "minutes": 18,
     "objective": "Plot coordinates, recognize graph solutions and interpret slope as a rate of change.",
     "concepts": [
       {
@@ -1520,6 +1891,30 @@ window.LESSONS.push(...[
         "hook": "Rate and starting value",
         "body": "For a nonvertical straight line y=mx+b, m is the slope and b is the y-intercept, where x=0. This is a preview of college algebra.",
         "example": "y=2x+1 has slope 2 and intercept (0,1)."
+      },
+      {
+        "title": "Similarity, Pythagoras and distance",
+        "hook": "Connect geometry and algebra",
+        "body": "Similar figures have matching angles and proportional corresponding lengths. In a right triangle a²+b²=c², where c is hypotenuse. Coordinate distance d=√((x₂−x₁)²+(y₂−y₁)²); midpoint=((x₁+x₂)/2,(y₁+y₂)/2).",
+        "example": "Between (1,2) and (4,6), d=5 and midpoint=(2.5,4).",
+        "source": "Goldman §§9.1–9.2, 9.7–9.8; Blitzer §2.8 (midpoint is later).",
+        "priority": "Useful geometry foundation"
+      },
+      {
+        "title": "Right-triangle trigonometry and transformations",
+        "hook": "Preview geometry for later functions",
+        "body": "For an acute angle θ of a right triangle: sin θ=opposite/hypotenuse, cos θ=adjacent/hypotenuse, tan θ=opposite/adjacent. A translation moves (x,y) to (x+a,y+b); reflection in x-axis gives (x,−y), y-axis (−x,y); 90° counterclockwise rotation about origin gives (−y,x). These rigid transformations preserve distances.",
+        "example": "For a 3-4-5 triangle with opposite side 3, sin θ=3/5, cos θ=4/5, tan θ=3/4.",
+        "source": "Goldman §§9.1–9.4, 9.9–9.10.",
+        "priority": "Preview — study fully with trigonometry"
+      },
+      {
+        "title": "Systems of two linear equations",
+        "hook": "Find where constraints meet",
+        "body": "A solution satisfies both equations. Graphing finds line intersections; substitution replaces one variable with an equivalent expression; elimination adds scaled equations to cancel a variable. Parallel distinct lines have no solution; coincident lines have infinitely many. For two equations ax+by=e, cx+dy=f with ad−bc≠0, Cramer's rule gives x=(ed−bf)/(ad−bc), y=(af−ec)/(ad−bc) (optional preview).",
+        "example": "x+y=10, x−y=4 ⇒ 2x=14 ⇒ x=7,y=3.",
+        "source": "Goldman §§7.3, 7.5–7.6, 7.8 optional; college algebra systems chapters.",
+        "priority": "Preview — full study in College Algebra"
       }
     ],
     "interactive": "prealgebra",
@@ -1556,6 +1951,18 @@ window.LESSONS.push(...[
       [
         "Linear equation",
         "For a nonvertical straight line y=mx+b, m is the slope and b is the y-intercept, where x=0. This is a preview of college algebra."
+      ],
+      [
+        "Similarity, Pythagoras and distance",
+        "Similar figures have matching angles and proportional corresponding lengths. In a right triangle a²+b²=c², where c is hypotenuse. Coordinate distance d=√((x₂−x₁)²+(y₂−y₁)²); midpoint=((x₁+x₂)/2,(y₁+y₂)/2)."
+      ],
+      [
+        "Right-triangle trigonometry and transformations",
+        "For an acute angle θ of a right triangle: sin θ=opposite/hypotenuse, cos θ=adjacent/hypotenuse, tan θ=opposite/adjacent. A translation moves (x,y) to (x+a,y+b); reflection in x-axis gives (x,−y), y-axis (−x,y); 90° counterclockwise rotation about origin gives (−y,x). These rigid transformations preserve distances."
+      ],
+      [
+        "Systems of two linear equations",
+        "A solution satisfies both equations. Graphing finds line intersections; substitution replaces one variable with an equivalent expression; elimination adds scaled equations to cancel a variable. Parallel distinct lines have no solution; coincident lines have infinitely many. For two equations ax+by=e, cx+dy=f with ad−bc≠0, Cramer's rule gives x=(ed−bf)/(ad−bc), y=(af−ec)/(ad−bc) (optional preview)."
       ]
     ],
     "quiz": {
