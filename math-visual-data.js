@@ -822,7 +822,7 @@ window.MATH_VISUAL_DATA = {
         ],
         "remember": "Leading term first; verify quotient times divisor plus remainder.",
         "source": "Goldman §6.5; Blitzer §P.5 fractional powers; college main polynomial division chapters.",
-        "priority": "Preview — full study in College Algebra"
+        "priority": "Mixed: fractional-power factoring is core in Blitzer P.5; long division is a preview"
       }
     },
     "exercises": [
@@ -2386,8 +2386,8 @@ window.MATH_VISUAL_DATA = {
           "(100−80)/80=25%."
         ],
         "real": [
-          "An electricity bill rises from ₹1,200 to ₹1,380",
-          "Increase ₹180; 180/1200=15%."
+          "Signed profit change",
+          "P&L improves from −₹100 to +₹50: absolute improvement ₹150; relative to |−100| it is +150%. Report the amounts too; this is not an ordinary investment return."
         ],
         "remember": "Change divided by original, not new."
       },
@@ -3084,6 +3084,46 @@ window.MATH_VISUAL_DATA = {
         "remember": "Ask who is missing, what denominator is used, and whether the graph is honest.",
         "source": "Goldman §§12.5–12.7; general statistical cautions (original examples).",
         "priority": "Useful for quantitative finance"
+      },
+      "Independent and dependent events": {
+        "feel": "Probability travels down branches of a tree: each new observation can change what remains possible.",
+        "visual": {
+          "kind": "table",
+          "data": [
+            [
+              "Draw",
+              "Without replacement",
+              "With replacement"
+            ],
+            [
+              "First red",
+              "3/5",
+              "3/5"
+            ],
+            [
+              "Second red given first red",
+              "2/4",
+              "3/5"
+            ],
+            [
+              "Both red",
+              "3/10",
+              "9/25"
+            ]
+          ]
+        },
+        "why": "Multiplication counts the fraction reaching each successive branch. The complement is often easier for at least one success.",
+        "traditional": [
+          "Three independent fair coin tosses: at least one head?",
+          "1−(1/2)³=7/8."
+        ],
+        "real": [
+          "Quality control",
+          "If independent units each have a 2% defect probability, ten units have at least one defect with probability 1−0.98¹⁰≈18.29%. Independence is a model assumption."
+        ],
+        "remember": "AND follows a branch; OR combines branches; at least one is 1 minus none.",
+        "priority": "Useful probability foundation",
+        "source": "Goldman §12.3; conditional notation and general union formula are supplementary."
       }
     },
     "exercises": [
@@ -3110,6 +3150,12 @@ window.MATH_VISUAL_DATA = {
         "Write solution of −3≤2x+1<7 in interval notation.",
         "Subtract 1 then divide by positive 2.",
         "[−2,3)."
+      ],
+      [
+        "Applied",
+        "A bag contains 4 green and 6 blue objects. Two are drawn uniformly without replacement. Find P(both green).",
+        "After a green draw, 3 green remain out of 9 objects.",
+        "4/10 × 3/9 = 2/15."
       ]
     ]
   },

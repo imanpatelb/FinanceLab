@@ -374,7 +374,7 @@ window.LESSONS.push(...[
         "body": "Polynomial long division: divide leading terms, multiply divisor by quotient term, subtract, repeat until remainder degree < divisor degree. P=DQ+R, D nonzero. Blitzer P.5 also factors expressions with rational exponents: extract the smallest exponent of a common positive base, e.g. x^(−1/2) from x^(1/2)+x^(−1/2) when x>0.",
         "example": "(x²+3x+2)÷(x+1)=x+2, remainder 0; x^(1/2)+x^(−1/2)=x^(−1/2)(x+1).",
         "source": "Goldman §6.5; Blitzer §P.5 fractional powers; college main polynomial division chapters.",
-        "priority": "Preview — full study in College Algebra"
+        "priority": "Mixed: fractional-power factoring is core in Blitzer P.5; long division is a preview"
       }
     ],
     "interactive": "prealgebra",
@@ -1401,7 +1401,7 @@ window.LESSONS.push(...[
       {
         "title": "Percentage change",
         "hook": "Always use original base",
-        "body": "Change%=(new−original)/original×100, for nonzero original. For a positive starting value and fractional rate r, increase multiplies by 1+r; decrease by 1−r.",
+        "body": "Change%=(new−original)/original×100, for nonzero original. For a positive starting value and fractional rate r, increase multiplies by 1+r; decrease by 1−r. For a negative original, ordinary relative return can be misleading. Goldman §12.4 uses |original| as the denominator for signed change relative to magnitude; explicitly name that convention. At zero, percentage change is undefined. Percentage comparisons on Celsius temperatures are not physically meaningful ratios because the zero point is arbitrary.",
         "example": "100000 rising 20% becomes 120000."
       },
       {
@@ -1419,7 +1419,7 @@ window.LESSONS.push(...[
       {
         "title": "Capture–recapture and model assumptions",
         "hook": "Estimate an unseen population",
-        "body": "If M items are marked in a population of unknown size N, a well-mixed second sample of C contains R marked items, the simple proportion R/C≈M/N gives N≈MC/R for R>0. This is an approximate estimator, not an exact count. Assumes a closed population, retained marks, representative mixing and comparable capture probability.",
+        "body": "If M items are marked in a population of unknown size N, a well-mixed second sample of C contains R marked items, the simple proportion R/C≈M/N gives N≈MC/R for R>0. This is an approximate estimator, not an exact count. Assumes a closed population, retained marks, representative mixing and comparable capture probability. The distinct observed count is M+C−R. Estimated coverage is (M+C−R)/N̂ ×100%; neither is a substitute for validating the sampling design.",
         "example": "Mark 40 fish; later sample 50, with 10 marked ⇒ estimate 200 fish.",
         "source": "Goldman §1.2.",
         "priority": "Useful modelling enrichment"
@@ -1462,7 +1462,7 @@ window.LESSONS.push(...[
       ],
       [
         "Percentage change",
-        "Change%=(new−original)/original×100, for nonzero original. For a positive starting value and fractional rate r, increase multiplies by 1+r; decrease by 1−r."
+        "Change%=(new−original)/original×100, for nonzero original. For a positive starting value and fractional rate r, increase multiplies by 1+r; decrease by 1−r. For a negative original, ordinary relative return can be misleading. Goldman §12.4 uses |original| as the denominator for signed change relative to magnitude; explicitly name that convention. At zero, percentage change is undefined. Percentage comparisons on Celsius temperatures are not physically meaningful ratios because the zero point is arbitrary."
       ],
       [
         "Successive changes",
@@ -1474,7 +1474,7 @@ window.LESSONS.push(...[
       ],
       [
         "Capture–recapture and model assumptions",
-        "If M items are marked in a population of unknown size N, a well-mixed second sample of C contains R marked items, the simple proportion R/C≈M/N gives N≈MC/R for R>0. This is an approximate estimator, not an exact count. Assumes a closed population, retained marks, representative mixing and comparable capture probability."
+        "If M items are marked in a population of unknown size N, a well-mixed second sample of C contains R marked items, the simple proportion R/C≈M/N gives N≈MC/R for R>0. This is an approximate estimator, not an exact count. Assumes a closed population, retained marks, representative mixing and comparable capture probability. The distinct observed count is M+C−R. Estimated coverage is (M+C−R)/N̂ ×100%; neither is a substitute for validating the sampling design."
       ],
       [
         "Rates, units and dimensional analysis",
@@ -1577,7 +1577,7 @@ window.LESSONS.push(...[
       {
         "title": "Radical operations and rationalizing",
         "hook": "Combine like radicals; remove root denominators",
-        "body": "Simplify radicals first and combine only matching indices and radicands. For a,b≥0, √a√b=√(ab); division requires b>0. Rationalize a one-term denominator by multiplying by a matching radical; for a two-term square-root denominator use its conjugate (a+b)(a−b)=a²−b². The same conjugate idea can rationalize a numerator when useful. Keep original domain conditions.",
+        "body": "Simplify radicals first and combine only matching indices and radicands. For a,b≥0, √a√b=√(ab); division requires b>0. Rationalize a one-term denominator by multiplying by a matching radical; for a two-term square-root denominator use its conjugate (a+b)(a−b)=a²−b². The same conjugate idea can rationalize a numerator when useful. Keep original domain conditions. For a positive nth-root denominator, multiply by a root that completes a perfect nth power: 1/∛2 = ∛4/2. For even roots, verify all sign/domain assumptions.",
         "example": "2√12+√27=7√3; 1/(3+√2)=(3−√2)/7.",
         "source": "Kaufmann–Schwitters §§0.6–0.7; Kaufmann §§1.6–1.7; Blitzer §P.3; Goldman Ch. 10",
         "priority": "Core prerequisite"
@@ -1640,7 +1640,7 @@ window.LESSONS.push(...[
       ],
       [
         "Radical operations and rationalizing",
-        "Simplify radicals first and combine only matching indices and radicands. For a,b≥0, √a√b=√(ab); division requires b>0. Rationalize a one-term denominator by multiplying by a matching radical; for a two-term square-root denominator use its conjugate (a+b)(a−b)=a²−b². The same conjugate idea can rationalize a numerator when useful. Keep original domain conditions."
+        "Simplify radicals first and combine only matching indices and radicands. For a,b≥0, √a√b=√(ab); division requires b>0. Rationalize a one-term denominator by multiplying by a matching radical; for a two-term square-root denominator use its conjugate (a+b)(a−b)=a²−b². The same conjugate idea can rationalize a numerator when useful. Keep original domain conditions. For a positive nth-root denominator, multiply by a root that completes a perfect nth power: 1/∛2 = ∛4/2. For even roots, verify all sign/domain assumptions."
       ],
       [
         "Rational exponents",
@@ -1700,7 +1700,7 @@ window.LESSONS.push(...[
     "unit": "05 · Integers and coordinate geometry",
     "title": "12 · Integers, inequalities and probability",
     "description": "Signed algebra, number lines and introductory probability. Textbook pp. 298–319.",
-    "minutes": 23,
+    "minutes": 25,
     "objective": "Solve inequalities, graph their solution sets and compute equally likely probabilities.",
     "concepts": [
       {
@@ -1762,6 +1762,14 @@ window.LESSONS.push(...[
         "example": "If 10 of 20 surviving systems win, 50% among survivors does not imply 50% across all originally tested systems.",
         "source": "Goldman §§12.5–12.7; general statistical cautions (original examples).",
         "priority": "Useful for quantitative finance"
+      },
+      {
+        "title": "Independent and dependent events",
+        "hook": "Follow the probability along each branch",
+        "body": "For events A and B with P(A)>0, P(A∩B)=P(A)P(B|A). If independent, P(B|A)=P(B), so multiply marginal probabilities. Without replacement, update the remaining counts. P(A∪B)=P(A)+P(B)−P(A∩B). For n independent trials with constant event probability p, P(at least one)=1−(1−p)^n.",
+        "example": "Two red draws from 3 red and 2 blue without replacement: 3/5×2/4=3/10. With replacement and independent draws: 9/25.",
+        "source": "Goldman §12.3; conditional notation and general union formula are supplementary.",
+        "priority": "Useful probability foundation"
       }
     ],
     "interactive": "prealgebra",
@@ -1814,6 +1822,10 @@ window.LESSONS.push(...[
       [
         "Sampling, selection bias and misleading graphs",
         "A sample may fail to represent its target population through selection, nonresponse, survivorship or measurement bias. A probability sample requires a defined random selection process; convenience sampling is not automatically random. Correlation alone does not establish causation. Compare subgroup sizes, use appropriate weighted rates and examine graph scales."
+      ],
+      [
+        "Independent and dependent events",
+        "For events A and B with P(A)>0, P(A∩B)=P(A)P(B|A). If independent, P(B|A)=P(B), so multiply marginal probabilities. Without replacement, update the remaining counts. P(A∪B)=P(A)+P(B)−P(A∩B). For n independent trials with constant event probability p, P(at least one)=1−(1−p)^n."
       ]
     ],
     "quiz": {
