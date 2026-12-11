@@ -32,3 +32,6 @@ The existing 13 Fearon chapter IDs are retained. New cards integrate original ex
 
 ## Expanded foundations pass
 Version 4.2 strengthens existing concepts with original worked procedures, additional examples and explicit error checks; includes optional square-root extraction, polygon/polyhedron and angle classifications, model comparison, graph reading, linear equation forms, and quadratic graphs. The prerequisite summaries and selected instructional pages were cross-checked in all four supplied books. This is a topic-level consolidation, not a reproduction of their pages or an exhaustive line-by-line verification; advanced previews remain optional until the relevant course. No copied exercise sets or illustrations are published.
+
+## Edition 5: editorial mathematics library
+The 13 stable topic IDs and all concept titles/content are retained for existing bookmarks, case notes and progress. Display names and groups are now thematic instead of book chapter numbers. The interface uses local UI sans, editorial serif, mathematical serif and monospace numerical fonts; no remote font or script dependency. Topic pages use a reading column, desktop concept index, mobile contents disclosure, persistent study/reference selection, restrained notes and distinct worked-example styling. Source references remain inside concept cards.

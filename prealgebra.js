@@ -3,10 +3,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-01",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "01 · Arithmetic and number properties",
-    "title": "01 · Whole numbers",
-    "description": "Arithmetic, estimation, exponents and logical reasoning. Textbook pp. 2–31.",
+    "module": "Mathematics Foundations",
+    "unit": "Number systems",
+    "title": "Numbers, sets & number sense",
+    "description": "Place value, estimation, arithmetic, set language and the real number system.",
     "minutes": 24,
     "objective": "Use arithmetic fluently, check estimates and express relationships without guessing blindly.",
     "concepts": [
@@ -161,10 +161,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-02",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "01 · Arithmetic and number properties",
-    "title": "02 · Expressions and mathematical properties",
-    "description": "Order of operations, equality and arithmetic laws. Textbook pp. 32–57.",
+    "module": "Mathematics Foundations",
+    "unit": "Number systems",
+    "title": "Arithmetic laws & powers",
+    "description": "Order of operations, mathematical properties, inverse operations and exponent laws.",
     "minutes": 21,
     "objective": "Apply the order of operations and explain the properties that justify simplification.",
     "concepts": [
@@ -307,10 +307,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-03",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "02 · Introduction to algebra",
-    "title": "03 · Variable expressions",
-    "description": "Variables, coefficients, like terms, evaluation and volume. Textbook pp. 60–81.",
+    "module": "Mathematics Foundations",
+    "unit": "Algebraic structure",
+    "title": "Expressions & polynomials",
+    "description": "Variables, polynomial operations, special products, geometry and mathematical models.",
     "minutes": 36,
     "objective": "Distinguish expressions from equations, combine like terms and evaluate using substitution.",
     "concepts": [
@@ -519,10 +519,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-04",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "02 · Introduction to algebra",
-    "title": "04 · Variable equations",
-    "description": "Equality, inverse operations, formulas and modelling. Textbook pp. 82–109.",
+    "module": "Mathematics Foundations",
+    "unit": "Algebraic structure",
+    "title": "Equations & mathematical modelling",
+    "description": "Linear and rational equations, quadratic and radical equations, and applied models.",
     "minutes": 27,
     "objective": "Isolate unknowns while preserving equivalent equations and verify the result.",
     "concepts": [
@@ -696,10 +696,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-05",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "02 · Introduction to algebra",
-    "title": "05 · Decimals and scientific notation",
-    "description": "Decimal arithmetic, powers of ten and frequency. Textbook pp. 110–141.",
+    "module": "Mathematics Foundations",
+    "unit": "Number systems",
+    "title": "Decimals & scientific notation",
+    "description": "Decimal arithmetic, powers of ten, scientific notation and frequency.",
     "minutes": 15,
     "objective": "Use place value to perform decimal operations and express large and small numbers.",
     "concepts": [
@@ -812,10 +812,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-06",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "03 · Factors and fractions",
-    "title": "06 · Factors and multiples",
-    "description": "Divisibility, prime factorization, GCF/HCF and LCM. Textbook pp. 144–163.",
+    "module": "Mathematics Foundations",
+    "unit": "Algebraic structure",
+    "title": "Factors, multiples & algebraic factoring",
+    "description": "Prime factorization, common factors, LCM, grouping and polynomial factorization.",
     "minutes": 24,
     "objective": "Distinguish factors from multiples and find GCF and LCM efficiently.",
     "concepts": [
@@ -969,10 +969,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-07",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "03 · Factors and fractions",
-    "title": "07 · Fractions and mixed numbers",
-    "description": "Equivalent fractions, conversion, counting and mean. Textbook pp. 164–189.",
+    "module": "Mathematics Foundations",
+    "unit": "Fractions and proportional reasoning",
+    "title": "Fractions & rational expressions",
+    "description": "Equivalent fractions, mixed numbers, repeating decimals and domain restrictions.",
     "minutes": 27,
     "objective": "Represent fractions in multiple forms, simplify and compare them.",
     "concepts": [
@@ -1136,10 +1136,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-08",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "04 · Fraction operations and percentages",
-    "title": "08 · Adding and subtracting fractions",
-    "description": "Common denominators, mixed numbers, median and mode. Textbook pp. 192–217.",
+    "module": "Mathematics Foundations",
+    "unit": "Fractions and proportional reasoning",
+    "title": "Addition & subtraction of fractions",
+    "description": "Numerical and algebraic fractions, common denominators, median and mode.",
     "minutes": 18,
     "objective": "Add or subtract fractions using equivalent representations; identify median and mode.",
     "concepts": [
@@ -1279,10 +1279,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-09",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "04 · Fraction operations and percentages",
-    "title": "09 · Multiplying and dividing fractions",
-    "description": "Reciprocals, cancellation and range. Textbook pp. 218–241.",
+    "module": "Mathematics Foundations",
+    "unit": "Fractions and proportional reasoning",
+    "title": "Multiplication & division of fractions",
+    "description": "Reciprocals, cancellation, complex fractions and the range of data.",
     "minutes": 15,
     "objective": "Multiply and divide fractions, simplify factors and calculate range.",
     "concepts": [
@@ -1412,10 +1412,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-10",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "04 · Fraction operations and percentages",
-    "title": "10 · Ratio, proportion and percent",
-    "description": "Percentage changes, compounding and loss recovery. Textbook pp. 242–271.",
+    "module": "Mathematics Foundations",
+    "unit": "Fractions and proportional reasoning",
+    "title": "Ratios, rates & percentage change",
+    "description": "Proportions, units, percentages, growth, drawdown and population estimation.",
     "minutes": 24,
     "objective": "Translate between ratios, decimals and percentages and correctly identify the comparison base.",
     "concepts": [
@@ -1566,10 +1566,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-11",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "05 · Integers and coordinate geometry",
-    "title": "11 · Integers",
-    "description": "Signed numbers, absolute value and sign rules. Textbook pp. 274–297.",
+    "module": "Mathematics Foundations",
+    "unit": "Number systems",
+    "title": "Signed numbers, radicals & complex numbers",
+    "description": "Signed arithmetic, absolute value, roots, rational exponents and complex numbers.",
     "minutes": 30,
     "objective": "Interpret positive and negative quantities and perform signed arithmetic.",
     "concepts": [
@@ -1747,10 +1747,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-12",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "05 · Integers and coordinate geometry",
-    "title": "12 · Integers, inequalities and probability",
-    "description": "Signed algebra, number lines and introductory probability. Textbook pp. 298–319.",
+    "module": "Mathematics Foundations",
+    "unit": "Reasoning and data",
+    "title": "Inequalities, statistics & probability",
+    "description": "Solution sets, counting, probability, graphs and statistical reasoning.",
     "minutes": 33,
     "objective": "Solve inequalities, graph their solution sets and compute equally likely probabilities.",
     "concepts": [
@@ -1936,10 +1936,10 @@ window.LESSONS.push(...[
   {
     "id": "pa-13",
     "subject": "Quantitative Methods",
-    "module": "Mathematics Foundations · Pre-Algebra",
-    "unit": "05 · Integers and coordinate geometry",
-    "title": "13 · Coordinate plane and slope",
-    "description": "Ordered pairs, line graphs, slope and linear models. Textbook pp. 320–337.",
+    "module": "Mathematics Foundations",
+    "unit": "Geometry and relationships",
+    "title": "Coordinates, geometry & linear systems",
+    "description": "Coordinate geometry, lines, transformations, systems and quadratic graphs.",
     "minutes": 27,
     "objective": "Plot coordinates, recognize graph solutions and interpret slope as a rate of change.",
     "concepts": [
